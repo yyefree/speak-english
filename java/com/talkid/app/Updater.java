@@ -406,42 +406,19 @@ public class Updater {
     // ---------------- 安装 ----------------
 
     public void install(Activity act, File apk) {
-        // 自己给自己升级：走 PackageInstaller 会话，系统会弹「更新」确认，
-        // 结果通过 InstallReceiver 回来；比 ACTION_VIEW 更可靠，也不依赖「未知来源」开关。
+        // 走系统安装器界面（ACTION_VIEW + FileProvider）。
+        // Android 13 起单靠 FLAG_GRANT_READ_URI_PERMISSION 不够，
+        // 还要挂一份 ClipData，否则安装器读不到文件，会出现「装完版本没变」。
         try {
-            android.content.pm.PackageInstaller pi = ctx.getPackageManager().getPackageInstaller();
-            android.content.pm.PackageInstaller.SessionParams params =
-                    new android.content.pm.PackageInstaller.SessionParams(
-                            android.content.pm.PackageInstaller.SessionParams.MODE_FULL_INSTALL);
-            params.setAppPackageName(ctx.getPackageName());
-            int id = pi.createSession(params);
-            android.content.pm.PackageInstaller.Session session = pi.openSession(id);
-            java.io.FileInputStream in = new java.io.FileInputStream(apk);
-            java.io.OutputStream out = session.openWrite("base.apk", 0, apk.length());
-            byte[] buf = new byte[64 * 1024];
-            int n;
-            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
-            out.flush();
-            session.fsync(out);
-            out.close();
-            in.close();
-            android.app.PendingIntent done = android.app.PendingIntent.getBroadcast(
-                    ctx, id, new Intent(ctx, InstallReceiver.class).setAction(InstallReceiver.ACTION_RESULT),
-                    android.app.PendingIntent.FLAG_UPDATE_CURRENT | android.app.PendingIntent.FLAG_IMMUTABLE);
-            session.commit(done.getIntentSender());
-            session.close();
-            Toast.makeText(act, "已在系统里排队安装，按提示点「更新」即可", Toast.LENGTH_LONG).show();
+            Uri uri = Uri.parse("content://" + PKG + ".fileprovider/" + apk.getName());
+            Intent i = new Intent(Intent.ACTION_VIEW);
+            i.setDataAndType(uri, "application/vnd.android.package-archive");
+            i.setClipData(android.content.ClipData.newRawUri("apk", uri));
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+            ctx.startActivity(i);
+            Toast.makeText(act, "按系统提示点「更新」即可，进度和收藏都会保留", Toast.LENGTH_LONG).show();
         } catch (Exception e) {
-            // 老设备兜底：走系统安装器
-            try {
-                Uri uri = Uri.parse("content://" + PKG + ".fileprovider/" + apk.getName());
-                Intent i = new Intent(Intent.ACTION_VIEW);
-                i.setDataAndType(uri, "application/vnd.android.package-archive");
-                i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
-                ctx.startActivity(i);
-            } catch (Exception e2) {
-                Toast.makeText(act, "安装失败：" + e.getMessage(), Toast.LENGTH_LONG).show();
-            }
+            Toast.makeText(act, "打不开系统安装器：" + e.getMessage(), Toast.LENGTH_LONG).show();
         }
     }
 
