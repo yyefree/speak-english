@@ -43,21 +43,21 @@ public class Updater {
     private static final String API =
             "https://api.github.com/repos/yyefree/speak-english/releases/latest";
     private static final String PKG = "com.talkid.app";
+    private static final long CHECK_INTERVAL_MS = 24L * 3600 * 1000;   // 自动检查一天最多一次
 
     /** 国内直连 GitHub 经常超时，检查更新依次尝试这几个清单地址（第一个是官方 API） */
     private static final String[] MANIFEST = {
             API,
-            "https://cdn.jsdelivr.net/gh/yyefree/speak-english@main/docs/version.json",
-            "https://ghproxy.net/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
+            "https://gh-proxy.com/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
+            "https://ghfast.top/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
             "https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json"
     };
     /** 给 GitHub 资产套的加速前缀，按顺序试 */
     private static final String[] PROXIES = {
-            "https://ghproxy.net/",
             "https://gh-proxy.com/",
-            "https://ghfast.top/"
+            "https://ghfast.top/",
+            "https://ghproxy.net/"
     };
-    private static final long CHECK_INTERVAL_MS = 24L * 3600 * 1000;   // 自动检查一天最多一次
 
     public interface CheckCb {
         void onNewer(Release r);
