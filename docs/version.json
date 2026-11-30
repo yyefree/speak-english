@@ -1,0 +1,11 @@
+{
+  "versionName": "1.5.0",
+  "versionCode": 18,
+  "size": 73715267,
+  "notes": "安装包 185MB → 71MB：示范音改 32kbps mp3，播放走 MediaPlayer，功能与识别全离线不变。",
+  "urls": [
+    "https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk",
+    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk",
+    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk"
+  ]
+}

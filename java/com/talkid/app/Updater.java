@@ -43,6 +43,20 @@ public class Updater {
     private static final String API =
             "https://api.github.com/repos/yyefree/speak-english/releases/latest";
     private static final String PKG = "com.talkid.app";
+
+    /** 国内直连 GitHub 经常超时，检查更新依次尝试这几个清单地址（第一个是官方 API） */
+    private static final String[] MANIFEST = {
+            API,
+            "https://cdn.jsdelivr.net/gh/yyefree/speak-english@main/docs/version.json",
+            "https://ghproxy.net/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
+            "https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json"
+    };
+    /** 给 GitHub 资产套的加速前缀，按顺序试 */
+    private static final String[] PROXIES = {
+            "https://ghproxy.net/",
+            "https://gh-proxy.com/",
+            "https://ghfast.top/"
+    };
     private static final long CHECK_INTERVAL_MS = 24L * 3600 * 1000;   // 自动检查一天最多一次
 
     public interface CheckCb {
@@ -62,7 +76,9 @@ public class Updater {
         public String name;       // v1.4.0
         public String notes;
         public long size;
-        public String url;
+        public String url;                     // 主地址（GitHub release 资产）
+        public java.util.List<String> urls = new java.util.ArrayList<>();   // 依次尝试的下载线路
+        public String source = "GitHub";                                   // 清单来源，用于界面提示
     }
 
     private final Context ctx;
@@ -133,15 +149,65 @@ public class Updater {
                 return;
             }
             ui.post(() -> {
-                if (r == null) { cb.onError("Release 里没找到 apk 资产"); return; }
+                if (r == null) { cb.onError("更新信息里没找到 apk 下载地址"); return; }
                 if (r.code > currentKey(ctx)) cb.onNewer(r);
                 else cb.onLatest();
             });
         }, "update-check").start();
     }
 
+    /** 依次尝试官方 API 和备用清单，第一个成功解析的就用 */
     private Release fetchLatest() throws Exception {
-        HttpURLConnection c = open(API);
+        Throwable last = null;
+        for (int i = 0; i < MANIFEST.length; i++) {
+            try {
+                Release r = MANIFEST[i].contains("api.github.com")
+                        ? parseGithubRelease(MANIFEST[i])
+                        : parseManifestJson(MANIFEST[i]);
+                if (r != null) {
+                    r.source = i == 0 ? "GitHub" : "备用线路";
+                    return r;
+                }
+            } catch (Throwable e) {
+                last = e;
+            }
+        }
+        if (last == null) throw new IOException("所有线路都没拿到更新信息");
+        throw new IOException("所有线路都不通：" + last.getMessage());
+    }
+
+    /** docs/version.json（jsDelivr / ghproxy 上的副本）：体积小，国内可直连 */
+    private Release parseManifestJson(String url) throws Exception {
+        HttpURLConnection c = open(url);
+        try {
+            int code = c.getResponseCode();
+            if (code != 200) throw new IOException("清单返回 " + code);
+            JSONObject o = new JSONObject(readAll(c.getInputStream()));
+            String tag = o.optString("versionName", "");
+            int vc = o.optInt("versionCode", 0);
+            if (parseCode(tag) <= 0) return null;
+            Release r = new Release();
+            r.name = tag.startsWith("v") ? tag : "v" + tag;
+            r.code = parseCode(tag);
+            r.size = o.optLong("size", 0);
+            r.notes = o.optString("notes", "");
+            JSONArray us = o.optJSONArray("urls");
+            if (us != null) for (int i = 0; i < us.length(); i++) {
+                String u = us.optString(i, "");
+                if (u != null && !u.isEmpty()) r.urls.add(u);
+            }
+            String primary = o.optString("url", "");
+            if (r.urls.isEmpty() && !primary.isEmpty()) r.urls.add(primary);
+            if (r.urls.isEmpty()) return null;
+            r.url = r.urls.get(0);
+            return r;
+        } finally {
+            c.disconnect();
+        }
+    }
+
+    private Release parseGithubRelease(String api) throws Exception {
+        HttpURLConnection c = open(api);
         try {
             int code = c.getResponseCode();
             if (code != 200) throw new IOException("GitHub 返回 " + code);
@@ -166,6 +232,8 @@ public class Updater {
             }
             if (r.url == null || r.url.isEmpty()) return null;
             if (r.code <= 0) throw new IOException("解析版本号失败：" + tag);
+            r.urls.add(r.url);
+            for (String p : PROXIES) r.urls.add(p + r.url);   // 直连不通时套加速前缀
             return r;
         } finally {
             c.disconnect();
@@ -226,11 +294,29 @@ public class Updater {
         }, "update-download").start();
     }
 
+    /** 依次尝试每条线路；某条太慢或报错就换下一条，已下载部分保留用于续传 */
     private void fetchTo(Release r, File f, ProgressCb cb) throws Exception {
+        Throwable last = null;
+        int total = r.urls.isEmpty() ? 1 : r.urls.size();
+        for (int i = 0; i < total; i++) {
+            String u = r.urls.isEmpty() ? r.url : r.urls.get(i);
+            try {
+                fetchFrom(u, r, f, cb, i, total);
+                return;
+            } catch (Throwable e) {
+                last = e;
+                // 太慢导致的更换不算失败，继续试下一条
+            }
+        }
+        if (last == null) throw new IOException("所有下载线路都不通");
+        throw new IOException("所有下载线路都不通：" + last.getMessage());
+    }
+
+    private void fetchFrom(String url, Release r, File f, ProgressCb cb, int idx, int routes) throws Exception {
         long have = f.exists() ? f.length() : 0;
         if (r.size > 0 && have == r.size) { cb.onProgress(have, r.size); return; }   // 上次下完了
         if (r.size > 0 && have > r.size) { f.delete(); have = 0; }
-        HttpURLConnection c = open(r.url);
+        HttpURLConnection c = open(url);
         try {
             if (have > 0) c.setRequestProperty("Range", "bytes=" + have + "-");
             int code = c.getResponseCode();
@@ -244,12 +330,19 @@ public class Updater {
             FileOutputStream out = new FileOutputStream(f, append);
             byte[] buf = new byte[64 * 1024];
             long done = append ? have : 0;
+            long startAt = System.currentTimeMillis();
+            long baseDone = done;
             long lastUi = 0;
             int n;
             while ((n = in.read(buf)) > 0) {
                 out.write(buf, 0, n);
                 done += n;
                 long now = System.currentTimeMillis();
+                // 8 秒还没跑到 250KB，说明这条线路基本不通，换下一条
+                if (now - startAt > 8000 && done - baseDone < 250 * 1024) {
+                    out.flush(); out.close(); in.close();
+                    throw new IOException("线路太慢（" + ((done - baseDone) / 1024) + "KB/8s），换源");
+                }
                 if (now - lastUi > 300 || done == total) {
                     lastUi = now;
                     final long d = done, t = total;
