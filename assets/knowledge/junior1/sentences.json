@@ -1,62 +1,192 @@
 [
- {
-  "id": "junior1_s001",
-  "type": "sentence",
-  "en": "My favorite subject is English.",
-  "cn": "我最喜欢的科目是英语。",
-  "tip": "favorite 修饰名词时放前面",
-  "grade": "junior1",
-  "audio_slow": "junior1_s001_slow.mp3",
-  "audio_normal": "junior1_s001_normal.mp3"
- },
- {
-  "id": "junior1_s002",
-  "type": "sentence",
-  "en": "I like it because it is interesting.",
-  "cn": "我喜欢它，因为它很有趣。",
-  "tip": "because 引导原因状语从句",
-  "grade": "junior1",
-  "audio_slow": "junior1_s002_slow.mp3",
-  "audio_normal": "junior1_s002_normal.mp3"
- },
- {
-  "id": "junior1_s003",
-  "type": "sentence",
-  "en": "How do you go to school every day?",
-  "cn": "你每天怎么去学校？",
-  "tip": "How 引导方式提问",
-  "grade": "junior1",
-  "audio_slow": "junior1_s003_slow.mp3",
-  "audio_normal": "junior1_s003_normal.mp3"
- },
- {
-  "id": "junior1_s004",
-  "type": "sentence",
-  "en": "I usually go to school by bike.",
-  "cn": "我通常骑自行车上学。",
-  "tip": "by + 交通工具，不加冠词",
-  "grade": "junior1",
-  "audio_slow": "junior1_s004_slow.mp3",
-  "audio_normal": "junior1_s004_normal.mp3"
- },
- {
-  "id": "junior1_s005",
-  "type": "sentence",
-  "en": "Let's meet at the library after class.",
-  "cn": "我们下课后在图书馆见吧。",
-  "tip": "Let's 后接动词原形",
-  "grade": "junior1",
-  "audio_slow": "junior1_s005_slow.mp3",
-  "audio_normal": "junior1_s005_normal.mp3"
- },
- {
-  "id": "junior1_s006",
-  "type": "sentence",
-  "en": "Don't be late for the first lesson.",
-  "cn": "第一节课别迟到。",
-  "tip": "be late for 是固定搭配",
-  "grade": "junior1",
-  "audio_slow": "junior1_s006_slow.mp3",
-  "audio_normal": "junior1_s006_normal.mp3"
- }
+  {
+    "id": "junior1_s001",
+    "type": "sentence",
+    "en": "My favorite subject is English.",
+    "cn": "我最喜欢的科目是英语。",
+    "tip": "favorite 修饰名词时放前面",
+    "grade": "junior1",
+    "audio_slow": "junior1_s001_slow.mp3",
+    "audio_normal": "junior1_s001_normal.mp3"
+  },
+  {
+    "id": "junior1_s002",
+    "type": "sentence",
+    "en": "I like it because it is interesting.",
+    "cn": "我喜欢它，因为它很有趣。",
+    "tip": "because 引导原因状语从句",
+    "grade": "junior1",
+    "audio_slow": "junior1_s002_slow.mp3",
+    "audio_normal": "junior1_s002_normal.mp3"
+  },
+  {
+    "id": "junior1_s003",
+    "type": "sentence",
+    "en": "How do you go to school every day?",
+    "cn": "你每天怎么去学校？",
+    "tip": "How 引导方式提问",
+    "grade": "junior1",
+    "audio_slow": "junior1_s003_slow.mp3",
+    "audio_normal": "junior1_s003_normal.mp3"
+  },
+  {
+    "id": "junior1_s004",
+    "type": "sentence",
+    "en": "I usually go to school by bike.",
+    "cn": "我通常骑自行车上学。",
+    "tip": "by + 交通工具，不加冠词",
+    "grade": "junior1",
+    "audio_slow": "junior1_s004_slow.mp3",
+    "audio_normal": "junior1_s004_normal.mp3"
+  },
+  {
+    "id": "junior1_s005",
+    "type": "sentence",
+    "en": "Let's meet at the library after class.",
+    "cn": "我们下课后在图书馆见吧。",
+    "tip": "Let's 后接动词原形",
+    "grade": "junior1",
+    "audio_slow": "junior1_s005_slow.mp3",
+    "audio_normal": "junior1_s005_normal.mp3"
+  },
+  {
+    "id": "junior1_s006",
+    "type": "sentence",
+    "en": "Don't be late for the first lesson.",
+    "cn": "第一节课别迟到。",
+    "tip": "be late for 是固定搭配",
+    "grade": "junior1",
+    "audio_slow": "junior1_s006_slow.mp3",
+    "audio_normal": "junior1_s006_normal.mp3"
+  },
+  {
+    "id": "junior1_s007",
+    "type": "sentence",
+    "en": "May I borrow your dictionary?",
+    "cn": "我可以借你的词典吗？",
+    "tip": "May I ... 客气请求",
+    "grade": "junior1",
+    "audio_slow": "junior1_s007_slow.mp3",
+    "audio_normal": "junior1_s007_normal.mp3"
+  },
+  {
+    "id": "junior1_s008",
+    "type": "sentence",
+    "en": "How far is it from here to the park?",
+    "cn": "从这里到公园有多远？",
+    "tip": "How far 问距离",
+    "grade": "junior1",
+    "audio_slow": "junior1_s008_slow.mp3",
+    "audio_normal": "junior1_s008_normal.mp3"
+  },
+  {
+    "id": "junior1_s009",
+    "type": "sentence",
+    "en": "It sounds like a good idea.",
+    "cn": "这听起来是个好主意。",
+    "tip": "sound like + 名词",
+    "grade": "junior1",
+    "audio_slow": "junior1_s009_slow.mp3",
+    "audio_normal": "junior1_s009_normal.mp3"
+  },
+  {
+    "id": "junior1_s010",
+    "type": "sentence",
+    "en": "Don't forget to bring your ticket.",
+    "cn": "别忘了带票。",
+    "tip": "forget to do 忘记要做",
+    "grade": "junior1",
+    "audio_slow": "junior1_s010_slow.mp3",
+    "audio_normal": "junior1_s010_normal.mp3"
+  },
+  {
+    "id": "junior1_s011",
+    "type": "sentence",
+    "en": "She often helps me with my English.",
+    "cn": "她常帮我学英语。",
+    "tip": "help sb with sth",
+    "grade": "junior1",
+    "audio_slow": "junior1_s011_slow.mp3",
+    "audio_normal": "junior1_s011_normal.mp3"
+  },
+  {
+    "id": "junior1_s012",
+    "type": "sentence",
+    "en": "What time does the film begin?",
+    "cn": "电影几点开始？",
+    "tip": "特殊疑问句用助动词 does",
+    "grade": "junior1",
+    "audio_slow": "junior1_s012_slow.mp3",
+    "audio_normal": "junior1_s012_normal.mp3"
+  },
+  {
+    "id": "junior1_s013",
+    "type": "sentence",
+    "en": "I am going to invite my friends to my birthday party.",
+    "cn": "我打算邀请朋友来我的生日聚会。",
+    "tip": "be going to + 动词原形",
+    "grade": "junior1",
+    "audio_slow": "junior1_s013_slow.mp3",
+    "audio_normal": "junior1_s013_normal.mp3"
+  },
+  {
+    "id": "junior1_s014",
+    "type": "sentence",
+    "en": "My favorite subject is history.",
+    "cn": "我最喜欢的科目是历史。",
+    "tip": "favorite 置于名词前",
+    "grade": "junior1",
+    "audio_slow": "junior1_s014_slow.mp3",
+    "audio_normal": "junior1_s014_normal.mp3"
+  },
+  {
+    "id": "junior1_s015",
+    "type": "sentence",
+    "en": "We had a good time at the beach.",
+    "cn": "我们在海边玩得很开心。",
+    "tip": "have a good time",
+    "grade": "junior1",
+    "audio_slow": "junior1_s015_slow.mp3",
+    "audio_normal": "junior1_s015_normal.mp3"
+  },
+  {
+    "id": "junior1_s016",
+    "type": "sentence",
+    "en": "He is different from his brother.",
+    "cn": "他和他哥哥不同。",
+    "tip": "be different from",
+    "grade": "junior1",
+    "audio_slow": "junior1_s016_slow.mp3",
+    "audio_normal": "junior1_s016_normal.mp3"
+  },
+  {
+    "id": "junior1_s017",
+    "type": "sentence",
+    "en": "You should finish your homework first.",
+    "cn": "你应该先完成作业。",
+    "tip": "should + 动词原形",
+    "grade": "junior1",
+    "audio_slow": "junior1_s017_slow.mp3",
+    "audio_normal": "junior1_s017_normal.mp3"
+  },
+  {
+    "id": "junior1_s018",
+    "type": "sentence",
+    "en": "I was very tired after the long walk.",
+    "cn": "走了很久后我很累。",
+    "tip": "after + 名词",
+    "grade": "junior1",
+    "audio_slow": "junior1_s018_slow.mp3",
+    "audio_normal": "junior1_s018_normal.mp3"
+  },
+  {
+    "id": "junior1_s019",
+    "type": "sentence",
+    "en": "Eating vegetables keeps us healthy.",
+    "cn": "吃蔬菜让我们保持健康。",
+    "tip": "keep sb + 形容词",
+    "grade": "junior1",
+    "audio_slow": "junior1_s019_slow.mp3",
+    "audio_normal": "junior1_s019_normal.mp3"
+  }
 ]

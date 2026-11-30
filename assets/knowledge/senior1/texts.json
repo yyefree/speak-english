@@ -1,12 +1,42 @@
 [
- {
-  "id": "senior1_t001",
-  "type": "text",
-  "en": "Traveling allows us to explore new places and different cultures. It broadens our horizons and helps us understand people who live in other parts of the world. However, traveling also requires planning and patience. In my opinion, the best journey is the one that changes the way we see the world.",
-  "cn": "旅行让我们探索新地方与不同文化，拓宽视野，理解世界其他地方的人。但旅行也需要计划与耐心。在我看来，最好的旅程是能改变我们看世界的方式的那一次。",
-  "tip": "高一议论文，含定语从句与插入语",
-  "grade": "senior1",
-  "audio_slow": "senior1_t001_slow.mp3",
-  "audio_normal": "senior1_t001_normal.mp3"
- }
+  {
+    "id": "senior1_t001",
+    "type": "text",
+    "en": "Traveling allows us to explore new places and different cultures. It broadens our horizons and helps us understand people who live in other parts of the world. However, traveling also requires planning and patience. In my opinion, the best journey is the one that changes the way we see the world.",
+    "cn": "旅行让我们探索新地方与不同文化，拓宽视野，理解世界其他地方的人。但旅行也需要计划与耐心。在我看来，最好的旅程是能改变我们看世界的方式的那一次。",
+    "tip": "高一议论文，含定语从句与插入语",
+    "grade": "senior1",
+    "audio_slow": "senior1_t001_slow.mp3",
+    "audio_normal": "senior1_t001_normal.mp3"
+  },
+  {
+    "id": "senior1_t002",
+    "type": "text",
+    "en": "The First Month of High School\nHigh school is different from middle school in many ways. The classes are longer, the subjects are harder, and the teachers expect more. In the first month, I often felt tired. But I learned to plan my evening carefully: homework first, then review, then sleep. Slowly, things became easier. High school is not only about marks; it is about learning to manage myself.",
+    "cn": "高中第一个月\n高中在很多方面与初中不同：课时更长、科目更难、老师要求更高。第一个月我常感到疲惫。但我学会仔细规划晚上：先做作业，再复习，然后睡觉。渐渐地一切变容易了。高中不只是分数，更是学会管理自己。",
+    "tip": "高一短文，校园适应",
+    "grade": "senior1",
+    "audio_slow": "senior1_t002_slow.mp3",
+    "audio_normal": "senior1_t002_normal.mp3"
+  },
+  {
+    "id": "senior1_t003",
+    "type": "text",
+    "en": "Why Reading Literature Matters\nLiterature lets us live more than one life. Through a novel we understand people we have never met; through a poem we notice feelings we could not name. Some students say literature is useless because it does not appear in exams. But the ability to understand others is exactly what the world needs. Literature is not a subject; it is a way of seeing.",
+    "cn": "为什么读文学\n文学让我们体验不止一种人生。通过小说我们理解从未见过的人，通过诗歌我们辨认无法命名的情感。有学生说文学无用，因为考试不考。但理解他人的能力正是世界所需要的。文学不是一门科目，而是一种看世界的方式。",
+    "tip": "高一短文，议论类",
+    "grade": "senior1",
+    "audio_slow": "senior1_t003_slow.mp3",
+    "audio_normal": "senior1_t003_normal.mp3"
+  },
+  {
+    "id": "senior1_t004",
+    "type": "text",
+    "en": "Learning from a Failure\nLast term I failed an important test. At first I blamed the difficult questions. Later I looked at my paper and found that most mistakes came from carelessness. I started a mistake notebook and reviewed it every week. This term my marks rose by twenty. The test did not change; my approach did.",
+    "cn": "从失败中学习\n上学期我一次重要考试没考好。起初我怪题目难，后来看卷子发现多数错误来自粗心。我开始记错题本，每周复习。这学期成绩提高了二十分。考试没变，变的是我的方法。",
+    "tip": "高一短文，叙事类",
+    "grade": "senior1",
+    "audio_slow": "senior1_t004_slow.mp3",
+    "audio_normal": "senior1_t004_normal.mp3"
+  }
 ]

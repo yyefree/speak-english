@@ -1,62 +1,322 @@
 [
- {
-  "id": "senior3_s001",
-  "type": "sentence",
-  "en": "We should view things from a long-term perspective.",
-  "cn": "我们应从长远角度看待事物。",
-  "tip": "from a … perspective 固定搭配",
-  "grade": "senior3",
-  "audio_slow": "senior3_s001_slow.mp3",
-  "audio_normal": "senior3_s001_normal.mp3"
- },
- {
-  "id": "senior3_s002",
-  "type": "sentence",
-  "en": "The task was difficult; nevertheless, we finished it on time.",
-  "cn": "任务很难，不过我们按时完成了。",
-  "tip": "nevertheless 表转折，书面语",
-  "grade": "senior3",
-  "audio_slow": "senior3_s002_slow.mp3",
-  "audio_normal": "senior3_s002_normal.mp3"
- },
- {
-  "id": "senior3_s003",
-  "type": "sentence",
-  "en": "It is inevitable that we will meet setbacks.",
-  "cn": "遇到挫折是不可避免的。",
-  "tip": "It is inevitable that 主语从句",
-  "grade": "senior3",
-  "audio_slow": "senior3_s003_slow.mp3",
-  "audio_normal": "senior3_s003_normal.mp3"
- },
- {
-  "id": "senior3_s004",
-  "type": "sentence",
-  "en": "Only by working together can we solve the problem.",
-  "cn": "只有合作才能解决问题。",
-  "tip": "Only by 置于句首需部分倒装",
-  "grade": "senior3",
-  "audio_slow": "senior3_s004_slow.mp3",
-  "audio_normal": "senior3_s004_normal.mp3"
- },
- {
-  "id": "senior3_s005",
-  "type": "sentence",
-  "en": "What we need is not complaint but action.",
-  "cn": "我们需要的不是抱怨而是行动。",
-  "tip": "not … but … 并列结构",
-  "grade": "senior3",
-  "audio_slow": "senior3_s005_slow.mp3",
-  "audio_normal": "senior3_s005_normal.mp3"
- },
- {
-  "id": "senior3_s006",
-  "type": "sentence",
-  "en": "Reading enables us to perceive the world differently.",
-  "cn": "阅读让我们以不同方式感知世界。",
-  "tip": "enable sb. to do sth.",
-  "grade": "senior3",
-  "audio_slow": "senior3_s006_slow.mp3",
-  "audio_normal": "senior3_s006_normal.mp3"
- }
+  {
+    "id": "senior3_s001",
+    "type": "sentence",
+    "en": "We should view things from a long-term perspective.",
+    "cn": "我们应从长远角度看待事物。",
+    "tip": "from a … perspective 固定搭配",
+    "grade": "senior3",
+    "audio_slow": "senior3_s001_slow.mp3",
+    "audio_normal": "senior3_s001_normal.mp3"
+  },
+  {
+    "id": "senior3_s002",
+    "type": "sentence",
+    "en": "The task was difficult; nevertheless, we finished it on time.",
+    "cn": "任务很难，不过我们按时完成了。",
+    "tip": "nevertheless 表转折，书面语",
+    "grade": "senior3",
+    "audio_slow": "senior3_s002_slow.mp3",
+    "audio_normal": "senior3_s002_normal.mp3"
+  },
+  {
+    "id": "senior3_s003",
+    "type": "sentence",
+    "en": "It is inevitable that we will meet setbacks.",
+    "cn": "遇到挫折是不可避免的。",
+    "tip": "It is inevitable that 主语从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s003_slow.mp3",
+    "audio_normal": "senior3_s003_normal.mp3"
+  },
+  {
+    "id": "senior3_s004",
+    "type": "sentence",
+    "en": "Only by working together can we solve the problem.",
+    "cn": "只有合作才能解决问题。",
+    "tip": "Only by 置于句首需部分倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s004_slow.mp3",
+    "audio_normal": "senior3_s004_normal.mp3"
+  },
+  {
+    "id": "senior3_s005",
+    "type": "sentence",
+    "en": "What we need is not complaint but action.",
+    "cn": "我们需要的不是抱怨而是行动。",
+    "tip": "not … but … 并列结构",
+    "grade": "senior3",
+    "audio_slow": "senior3_s005_slow.mp3",
+    "audio_normal": "senior3_s005_normal.mp3"
+  },
+  {
+    "id": "senior3_s006",
+    "type": "sentence",
+    "en": "Reading enables us to perceive the world differently.",
+    "cn": "阅读让我们以不同方式感知世界。",
+    "tip": "enable sb. to do sth.",
+    "grade": "senior3",
+    "audio_slow": "senior3_s006_slow.mp3",
+    "audio_normal": "senior3_s006_normal.mp3"
+  },
+  {
+    "id": "senior3_s007",
+    "type": "sentence",
+    "en": "It is not easy to justify a decision made in anger.",
+    "cn": "为气头上做的决定辩解并不容易。",
+    "tip": "过去分词作定语",
+    "grade": "senior3",
+    "audio_slow": "senior3_s007_slow.mp3",
+    "audio_normal": "senior3_s007_normal.mp3"
+  },
+  {
+    "id": "senior3_s008",
+    "type": "sentence",
+    "en": "Mutual trust is fundamental to any cooperation.",
+    "cn": "相互信任是任何合作的根本。",
+    "tip": "be fundamental to",
+    "grade": "senior3",
+    "audio_slow": "senior3_s008_slow.mp3",
+    "audio_normal": "senior3_s008_normal.mp3"
+  },
+  {
+    "id": "senior3_s009",
+    "type": "sentence",
+    "en": "We should not impose our opinions on others.",
+    "cn": "我们不应把观点强加于人。",
+    "tip": "impose sth on sb",
+    "grade": "senior3",
+    "audio_slow": "senior3_s009_slow.mp3",
+    "audio_normal": "senior3_s009_normal.mp3"
+  },
+  {
+    "id": "senior3_s010",
+    "type": "sentence",
+    "en": "Urbanization brings both opportunities and challenges.",
+    "cn": "城市化带来机遇也带来挑战。",
+    "tip": "both ... and",
+    "grade": "senior3",
+    "audio_slow": "senior3_s010_slow.mp3",
+    "audio_normal": "senior3_s010_normal.mp3"
+  },
+  {
+    "id": "senior3_s011",
+    "type": "sentence",
+    "en": "Prejudice often comes from a lack of communication.",
+    "cn": "偏见常源于缺乏交流。",
+    "tip": "a lack of",
+    "grade": "senior3",
+    "audio_slow": "senior3_s011_slow.mp3",
+    "audio_normal": "senior3_s011_normal.mp3"
+  },
+  {
+    "id": "senior3_s012",
+    "type": "sentence",
+    "en": "Whoever breaks the rule will face the consequences.",
+    "cn": "违反规则的人都要承担后果。",
+    "tip": "whoever 引导主语从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s012_slow.mp3",
+    "audio_normal": "senior3_s012_normal.mp3"
+  },
+  {
+    "id": "senior3_s013",
+    "type": "sentence",
+    "en": "She took the initiative to organize the discussion.",
+    "cn": "她主动组织了讨论。",
+    "tip": "take the initiative to do",
+    "grade": "senior3",
+    "audio_slow": "senior3_s013_slow.mp3",
+    "audio_normal": "senior3_s013_normal.mp3"
+  },
+  {
+    "id": "senior3_s014",
+    "type": "sentence",
+    "en": "A neutral attitude helps us judge fairly.",
+    "cn": "中立态度有助于公正判断。",
+    "tip": "helpsb do",
+    "grade": "senior3",
+    "audio_slow": "senior3_s014_slow.mp3",
+    "audio_normal": "senior3_s014_normal.mp3"
+  },
+  {
+    "id": "senior3_s015",
+    "type": "sentence",
+    "en": "Time constraints compel us to make choices.",
+    "cn": "时间限制迫使我们做选择。",
+    "tip": "compel sb to do",
+    "grade": "senior3",
+    "audio_slow": "senior3_s015_slow.mp3",
+    "audio_normal": "senior3_s015_normal.mp3"
+  },
+  {
+    "id": "senior3_s016",
+    "type": "sentence",
+    "en": "The evidence exceeds what we expected.",
+    "cn": "证据超出了我们的预期。",
+    "tip": "exceed + 名词/从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s016_slow.mp3",
+    "audio_normal": "senior3_s016_normal.mp3"
+  },
+  {
+    "id": "senior3_s017",
+    "type": "sentence",
+    "en": "Diverse opinions enhance the quality of a decision.",
+    "cn": "不同的意见提升决策质量。",
+    "tip": "enhance + 名词",
+    "grade": "senior3",
+    "audio_slow": "senior3_s017_slow.mp3",
+    "audio_normal": "senior3_s017_normal.mp3"
+  },
+  {
+    "id": "senior3_s018",
+    "type": "sentence",
+    "en": "We must pursue our goals without undermining others.",
+    "cn": "我们追求目标时不能损害他人。",
+    "tip": "without + doing",
+    "grade": "senior3",
+    "audio_slow": "senior3_s018_slow.mp3",
+    "audio_normal": "senior3_s018_normal.mp3"
+  },
+  {
+    "id": "senior3_s019",
+    "type": "sentence",
+    "en": "Repeated practice reinforces memory.",
+    "cn": "反复练习强化记忆。",
+    "tip": "reinforce + 名词",
+    "grade": "senior3",
+    "audio_slow": "senior3_s019_slow.mp3",
+    "audio_normal": "senior3_s019_normal.mp3"
+  },
+  {
+    "id": "senior3_s020",
+    "type": "sentence",
+    "en": "The new rules restrict the use of plastic bags.",
+    "cn": "新规限制塑料袋的使用。",
+    "tip": "restrict + 名词",
+    "grade": "senior3",
+    "audio_slow": "senior3_s020_slow.mp3",
+    "audio_normal": "senior3_s020_normal.mp3"
+  },
+  {
+    "id": "senior3_s021",
+    "type": "sentence",
+    "en": "Should the plan fail, we would need a backup.",
+    "cn": "若计划失败，我们需要备选方案。",
+    "tip": "should 条件句倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s021_slow.mp3",
+    "audio_normal": "senior3_s021_normal.mp3"
+  },
+  {
+    "id": "senior3_s022",
+    "type": "sentence",
+    "en": "The extent to which technology shapes us cannot be overstated.",
+    "cn": "技术塑造我们的程度不容夸大。",
+    "tip": "to which 定语从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s022_slow.mp3",
+    "audio_normal": "senior3_s022_normal.mp3"
+  },
+  {
+    "id": "senior3_s023",
+    "type": "sentence",
+    "en": "It is the very difficulty that teaches us patience.",
+    "cn": "正是困难教会我们耐心。",
+    "tip": "强调句 it is ... that",
+    "grade": "senior3",
+    "audio_slow": "senior3_s023_slow.mp3",
+    "audio_normal": "senior3_s023_normal.mp3"
+  },
+  {
+    "id": "senior3_s024",
+    "type": "sentence",
+    "en": "Rather than complain, we should seek alternatives.",
+    "cn": "与其抱怨，我们不如寻找替代方案。",
+    "tip": "rather than 置于句首",
+    "grade": "senior3",
+    "audio_slow": "senior3_s024_slow.mp3",
+    "audio_normal": "senior3_s024_normal.mp3"
+  },
+  {
+    "id": "senior3_s025",
+    "type": "sentence",
+    "en": "What matters is not the result but the process.",
+    "cn": "重要的不是结果而是过程。",
+    "tip": "not ... but 结构",
+    "grade": "senior3",
+    "audio_slow": "senior3_s025_slow.mp3",
+    "audio_normal": "senior3_s025_normal.mp3"
+  },
+  {
+    "id": "senior3_s026",
+    "type": "sentence",
+    "en": "Not only did she finish the task, but she also improved it.",
+    "cn": "她不仅完成任务，还改进了它。",
+    "tip": "not only 倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s026_slow.mp3",
+    "audio_normal": "senior3_s026_normal.mp3"
+  },
+  {
+    "id": "senior3_s027",
+    "type": "sentence",
+    "en": "Far from being useless, theory guides practice.",
+    "cn": "理论绝非无用，它指导实践。",
+    "tip": "far from 表否定",
+    "grade": "senior3",
+    "audio_slow": "senior3_s027_slow.mp3",
+    "audio_normal": "senior3_s027_normal.mp3"
+  },
+  {
+    "id": "senior3_s028",
+    "type": "sentence",
+    "en": "Little did we know that the decision would change everything.",
+    "cn": "我们几乎不知道那个决定会改变一切。",
+    "tip": "little 置句首倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s028_slow.mp3",
+    "audio_normal": "senior3_s028_normal.mp3"
+  },
+  {
+    "id": "senior3_s029",
+    "type": "sentence",
+    "en": "It stands to reason that effort brings rewards.",
+    "cn": "努力带来回报是合情合理的。",
+    "tip": "it stands to reason that",
+    "grade": "senior3",
+    "audio_slow": "senior3_s029_slow.mp3",
+    "audio_normal": "senior3_s029_normal.mp3"
+  },
+  {
+    "id": "senior3_s030",
+    "type": "sentence",
+    "en": "No sooner had the rain stopped than we went out.",
+    "cn": "雨一停我们就出去了。",
+    "tip": "no sooner ... than 倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s030_slow.mp3",
+    "audio_normal": "senior3_s030_normal.mp3"
+  },
+  {
+    "id": "senior3_s031",
+    "type": "sentence",
+    "en": "Whichever route we take, the destination stays the same.",
+    "cn": "无论走哪条路，目的地不变。",
+    "tip": "whichever 引导让步",
+    "grade": "senior3",
+    "audio_slow": "senior3_s031_slow.mp3",
+    "audio_normal": "senior3_s031_normal.mp3"
+  },
+  {
+    "id": "senior3_s032",
+    "type": "sentence",
+    "en": "The assumption that talent is fixed has been challenged.",
+    "cn": "天赋固定不变这一假设已受到挑战。",
+    "tip": "that 引导同位语从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s032_slow.mp3",
+    "audio_normal": "senior3_s032_normal.mp3"
+  }
 ]

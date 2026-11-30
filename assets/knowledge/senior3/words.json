@@ -1,402 +1,782 @@
 [
- {
-  "id": "senior3_w001",
-  "type": "word",
-  "en": "sacrifice",
-  "cn": "n./v. 牺牲",
-  "tip": "/ˈsækrɪfaɪs/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w001_slow.mp3",
-  "audio_normal": "senior3_w001_normal.mp3"
- },
- {
-  "id": "senior3_w002",
-  "type": "word",
-  "en": "perspective",
-  "cn": "n. 视角",
-  "tip": "/pəˈspektɪv/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w002_slow.mp3",
-  "audio_normal": "senior3_w002_normal.mp3"
- },
- {
-  "id": "senior3_w003",
-  "type": "word",
-  "en": "nevertheless",
-  "cn": "adv. 然而",
-  "tip": "/ˌnevəðəˈles/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w003_slow.mp3",
-  "audio_normal": "senior3_w003_normal.mp3"
- },
- {
-  "id": "senior3_w004",
-  "type": "word",
-  "en": "inevitable",
-  "cn": "adj. 不可避免的",
-  "tip": "/ɪnˈevɪtəbl/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w004_slow.mp3",
-  "audio_normal": "senior3_w004_normal.mp3"
- },
- {
-  "id": "senior3_w005",
-  "type": "word",
-  "en": "sustainable",
-  "cn": "adj. 可持续的",
-  "tip": "/səˈsteɪnəbl/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w005_slow.mp3",
-  "audio_normal": "senior3_w005_normal.mp3"
- },
- {
-  "id": "senior3_w006",
-  "type": "word",
-  "en": "advocate",
-  "cn": "v. 提倡",
-  "tip": "/ˈædvəkeɪt/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w006_slow.mp3",
-  "audio_normal": "senior3_w006_normal.mp3"
- },
- {
-  "id": "senior3_w007",
-  "type": "word",
-  "en": "acknowledge",
-  "cn": "v. 承认",
-  "tip": "/əkˈnɒlɪdʒ/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w007_slow.mp3",
-  "audio_normal": "senior3_w007_normal.mp3"
- },
- {
-  "id": "senior3_w008",
-  "type": "word",
-  "en": "priority",
-  "cn": "n. 优先",
-  "tip": "/praɪˈɒrəti/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w008_slow.mp3",
-  "audio_normal": "senior3_w008_normal.mp3"
- },
- {
-  "id": "senior3_w009",
-  "type": "word",
-  "en": "fundamental",
-  "cn": "adj. 根本的",
-  "tip": "/ˌfʌndəˈmentl/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w009_slow.mp3",
-  "audio_normal": "senior3_w009_normal.mp3"
- },
- {
-  "id": "senior3_w010",
-  "type": "word",
-  "en": "dilemma",
-  "cn": "n. 两难",
-  "tip": "/dɪˈlemə/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w010_slow.mp3",
-  "audio_normal": "senior3_w010_normal.mp3"
- },
- {
-  "id": "senior3_w011",
-  "type": "word",
-  "en": "compromise",
-  "cn": "n./v. 妥协",
-  "tip": "/ˈkɒmprəmaɪz/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w011_slow.mp3",
-  "audio_normal": "senior3_w011_normal.mp3"
- },
- {
-  "id": "senior3_w012",
-  "type": "word",
-  "en": "essential",
-  "cn": "adj. 必要的",
-  "tip": "/ɪˈsenʃl/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w012_slow.mp3",
-  "audio_normal": "senior3_w012_normal.mp3"
- },
- {
-  "id": "senior3_w013",
-  "type": "word",
-  "en": "motivate",
-  "cn": "v. 激励",
-  "tip": "/ˈməʊtɪveɪt/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w013_slow.mp3",
-  "audio_normal": "senior3_w013_normal.mp3"
- },
- {
-  "id": "senior3_w014",
-  "type": "word",
-  "en": "perceive",
-  "cn": "v. 察觉，认为",
-  "tip": "/pəˈsiːv/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w014_slow.mp3",
-  "audio_normal": "senior3_w014_normal.mp3"
- },
- {
-  "id": "senior3_w015",
-  "type": "word",
-  "en": "resilient",
-  "cn": "adj. 有韧性的",
-  "tip": "/rɪˈzɪliənt/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w015_slow.mp3",
-  "audio_normal": "senior3_w015_normal.mp3"
- },
- {
-  "id": "senior3_w016",
-  "type": "word",
-  "en": "outcome",
-  "cn": "n. 结果",
-  "tip": "/ˈaʊtkʌm/",
-  "grade": "senior3",
-  "audio_slow": "senior3_w016_slow.mp3",
-  "audio_normal": "senior3_w016_normal.mp3"
- },
- {
-  "id": "senior3_w017",
-  "grade": "senior3",
-  "type": "word",
-  "en": "abandon",
-  "cn": "v. 放弃",
-  "tip": "动词",
-  "audio_slow": "senior3_w017_slow.mp3",
-  "audio_normal": "senior3_w017_normal.mp3"
- },
- {
-  "id": "senior3_w018",
-  "grade": "senior3",
-  "type": "word",
-  "en": "absorb",
-  "cn": "v. 吸收",
-  "tip": "动词",
-  "audio_slow": "senior3_w018_slow.mp3",
-  "audio_normal": "senior3_w018_normal.mp3"
- },
- {
-  "id": "senior3_w019",
-  "grade": "senior3",
-  "type": "word",
-  "en": "academic",
-  "cn": "adj. 学术的",
-  "tip": "形容词",
-  "audio_slow": "senior3_w019_slow.mp3",
-  "audio_normal": "senior3_w019_normal.mp3"
- },
- {
-  "id": "senior3_w020",
-  "grade": "senior3",
-  "type": "word",
-  "en": "access",
-  "cn": "n./v. 通道；获取",
-  "tip": "access to",
-  "audio_slow": "senior3_w020_slow.mp3",
-  "audio_normal": "senior3_w020_normal.mp3"
- },
- {
-  "id": "senior3_w021",
-  "grade": "senior3",
-  "type": "word",
-  "en": "accommodate",
-  "cn": "v. 容纳",
-  "tip": "动词",
-  "audio_slow": "senior3_w021_slow.mp3",
-  "audio_normal": "senior3_w021_normal.mp3"
- },
- {
-  "id": "senior3_w022",
-  "grade": "senior3",
-  "type": "word",
-  "en": "accumulate",
-  "cn": "v. 积累",
-  "tip": "动词",
-  "audio_slow": "senior3_w022_slow.mp3",
-  "audio_normal": "senior3_w022_normal.mp3"
- },
- {
-  "id": "senior3_w023",
-  "grade": "senior3",
-  "type": "word",
-  "en": "adaptation",
-  "cn": "n. 适应",
-  "tip": "名词",
-  "audio_slow": "senior3_w023_slow.mp3",
-  "audio_normal": "senior3_w023_normal.mp3"
- },
- {
-  "id": "senior3_w024",
-  "grade": "senior3",
-  "type": "word",
-  "en": "adequate",
-  "cn": "adj. 充足的",
-  "tip": "形容词",
-  "audio_slow": "senior3_w024_slow.mp3",
-  "audio_normal": "senior3_w024_normal.mp3"
- },
- {
-  "id": "senior3_w025",
-  "grade": "senior3",
-  "type": "word",
-  "en": "alternative",
-  "cn": "n./adj. 替代方案",
-  "tip": "名词/形容词",
-  "audio_slow": "senior3_w025_slow.mp3",
-  "audio_normal": "senior3_w025_normal.mp3"
- },
- {
-  "id": "senior3_w026",
-  "grade": "senior3",
-  "type": "word",
-  "en": "ambition",
-  "cn": "n. 雄心",
-  "tip": "名词",
-  "audio_slow": "senior3_w026_slow.mp3",
-  "audio_normal": "senior3_w026_normal.mp3"
- },
- {
-  "id": "senior3_w027",
-  "grade": "senior3",
-  "type": "word",
-  "en": "analyse",
-  "cn": "v. 分析",
-  "tip": "英式",
-  "audio_slow": "senior3_w027_slow.mp3",
-  "audio_normal": "senior3_w027_normal.mp3"
- },
- {
-  "id": "senior3_w028",
-  "grade": "senior3",
-  "type": "word",
-  "en": "anticipate",
-  "cn": "v. 预料",
-  "tip": "动词",
-  "audio_slow": "senior3_w028_slow.mp3",
-  "audio_normal": "senior3_w028_normal.mp3"
- },
- {
-  "id": "senior3_w029",
-  "grade": "senior3",
-  "type": "word",
-  "en": "appeal",
-  "cn": "v./n. 呼吁；吸引",
-  "tip": "appeal to",
-  "audio_slow": "senior3_w029_slow.mp3",
-  "audio_normal": "senior3_w029_normal.mp3"
- },
- {
-  "id": "senior3_w030",
-  "grade": "senior3",
-  "type": "word",
-  "en": "appreciate",
-  "cn": "v. 感激；欣赏",
-  "tip": "动词",
-  "audio_slow": "senior3_w030_slow.mp3",
-  "audio_normal": "senior3_w030_normal.mp3"
- },
- {
-  "id": "senior3_w031",
-  "grade": "senior3",
-  "type": "word",
-  "en": "assess",
-  "cn": "v. 评估",
-  "tip": "动词",
-  "audio_slow": "senior3_w031_slow.mp3",
-  "audio_normal": "senior3_w031_normal.mp3"
- },
- {
-  "id": "senior3_w032",
-  "grade": "senior3",
-  "type": "word",
-  "en": "assume",
-  "cn": "v. 假设",
-  "tip": "动词",
-  "audio_slow": "senior3_w032_slow.mp3",
-  "audio_normal": "senior3_w032_normal.mp3"
- },
- {
-  "id": "senior3_w033",
-  "grade": "senior3",
-  "type": "word",
-  "en": "attitude",
-  "cn": "n. 态度",
-  "tip": "名词",
-  "audio_slow": "senior3_w033_slow.mp3",
-  "audio_normal": "senior3_w033_normal.mp3"
- },
- {
-  "id": "senior3_w034",
-  "grade": "senior3",
-  "type": "word",
-  "en": "authority",
-  "cn": "n. 权威",
-  "tip": "名词",
-  "audio_slow": "senior3_w034_slow.mp3",
-  "audio_normal": "senior3_w034_normal.mp3"
- },
- {
-  "id": "senior3_w035",
-  "grade": "senior3",
-  "type": "word",
-  "en": "available",
-  "cn": "adj. 可用的",
-  "tip": "形容词",
-  "audio_slow": "senior3_w035_slow.mp3",
-  "audio_normal": "senior3_w035_normal.mp3"
- },
- {
-  "id": "senior3_w036",
-  "grade": "senior3",
-  "type": "word",
-  "en": "awareness",
-  "cn": "n. 意识",
-  "tip": "名词",
-  "audio_slow": "senior3_w036_slow.mp3",
-  "audio_normal": "senior3_w036_normal.mp3"
- },
- {
-  "id": "senior3_w037",
-  "grade": "senior3",
-  "type": "word",
-  "en": "capable",
-  "cn": "adj. 有能力的",
-  "tip": "be capable of",
-  "audio_slow": "senior3_w037_slow.mp3",
-  "audio_normal": "senior3_w037_normal.mp3"
- },
- {
-  "id": "senior3_w038",
-  "grade": "senior3",
-  "type": "word",
-  "en": "challenge",
-  "cn": "n./v. 挑战",
-  "tip": "动词/名词",
-  "audio_slow": "senior3_w038_slow.mp3",
-  "audio_normal": "senior3_w038_normal.mp3"
- },
- {
-  "id": "senior3_w039",
-  "grade": "senior3",
-  "type": "word",
-  "en": "commit",
-  "cn": "v. 承诺；犯（错）",
-  "tip": "commit to",
-  "audio_slow": "senior3_w039_slow.mp3",
-  "audio_normal": "senior3_w039_normal.mp3"
- },
- {
-  "id": "senior3_w040",
-  "grade": "senior3",
-  "type": "word",
-  "en": "consequence",
-  "cn": "n. 后果",
-  "tip": "名词",
-  "audio_slow": "senior3_w040_slow.mp3",
-  "audio_normal": "senior3_w040_normal.mp3"
- }
+  {
+    "id": "senior3_w001",
+    "type": "word",
+    "en": "sacrifice",
+    "cn": "n./v. 牺牲",
+    "tip": "/ˈsækrɪfaɪs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w001_slow.mp3",
+    "audio_normal": "senior3_w001_normal.mp3"
+  },
+  {
+    "id": "senior3_w002",
+    "type": "word",
+    "en": "perspective",
+    "cn": "n. 视角",
+    "tip": "/pəˈspektɪv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w002_slow.mp3",
+    "audio_normal": "senior3_w002_normal.mp3"
+  },
+  {
+    "id": "senior3_w003",
+    "type": "word",
+    "en": "nevertheless",
+    "cn": "adv. 然而",
+    "tip": "/ˌnevəðəˈles/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w003_slow.mp3",
+    "audio_normal": "senior3_w003_normal.mp3"
+  },
+  {
+    "id": "senior3_w004",
+    "type": "word",
+    "en": "inevitable",
+    "cn": "adj. 不可避免的",
+    "tip": "/ɪnˈevɪtəbl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w004_slow.mp3",
+    "audio_normal": "senior3_w004_normal.mp3"
+  },
+  {
+    "id": "senior3_w005",
+    "type": "word",
+    "en": "sustainable",
+    "cn": "adj. 可持续的",
+    "tip": "/səˈsteɪnəbl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w005_slow.mp3",
+    "audio_normal": "senior3_w005_normal.mp3"
+  },
+  {
+    "id": "senior3_w006",
+    "type": "word",
+    "en": "advocate",
+    "cn": "v. 提倡",
+    "tip": "/ˈædvəkeɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w006_slow.mp3",
+    "audio_normal": "senior3_w006_normal.mp3"
+  },
+  {
+    "id": "senior3_w007",
+    "type": "word",
+    "en": "acknowledge",
+    "cn": "v. 承认",
+    "tip": "/əkˈnɒlɪdʒ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w007_slow.mp3",
+    "audio_normal": "senior3_w007_normal.mp3"
+  },
+  {
+    "id": "senior3_w008",
+    "type": "word",
+    "en": "priority",
+    "cn": "n. 优先",
+    "tip": "/praɪˈɒrəti/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w008_slow.mp3",
+    "audio_normal": "senior3_w008_normal.mp3"
+  },
+  {
+    "id": "senior3_w009",
+    "type": "word",
+    "en": "fundamental",
+    "cn": "adj. 根本的",
+    "tip": "/ˌfʌndəˈmentl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w009_slow.mp3",
+    "audio_normal": "senior3_w009_normal.mp3"
+  },
+  {
+    "id": "senior3_w010",
+    "type": "word",
+    "en": "dilemma",
+    "cn": "n. 两难",
+    "tip": "/dɪˈlemə/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w010_slow.mp3",
+    "audio_normal": "senior3_w010_normal.mp3"
+  },
+  {
+    "id": "senior3_w011",
+    "type": "word",
+    "en": "compromise",
+    "cn": "n./v. 妥协",
+    "tip": "/ˈkɒmprəmaɪz/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w011_slow.mp3",
+    "audio_normal": "senior3_w011_normal.mp3"
+  },
+  {
+    "id": "senior3_w012",
+    "type": "word",
+    "en": "essential",
+    "cn": "adj. 必要的",
+    "tip": "/ɪˈsenʃl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w012_slow.mp3",
+    "audio_normal": "senior3_w012_normal.mp3"
+  },
+  {
+    "id": "senior3_w013",
+    "type": "word",
+    "en": "motivate",
+    "cn": "v. 激励",
+    "tip": "/ˈməʊtɪveɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w013_slow.mp3",
+    "audio_normal": "senior3_w013_normal.mp3"
+  },
+  {
+    "id": "senior3_w014",
+    "type": "word",
+    "en": "perceive",
+    "cn": "v. 察觉，认为",
+    "tip": "/pəˈsiːv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w014_slow.mp3",
+    "audio_normal": "senior3_w014_normal.mp3"
+  },
+  {
+    "id": "senior3_w015",
+    "type": "word",
+    "en": "resilient",
+    "cn": "adj. 有韧性的",
+    "tip": "/rɪˈzɪliənt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w015_slow.mp3",
+    "audio_normal": "senior3_w015_normal.mp3"
+  },
+  {
+    "id": "senior3_w016",
+    "type": "word",
+    "en": "outcome",
+    "cn": "n. 结果",
+    "tip": "/ˈaʊtkʌm/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w016_slow.mp3",
+    "audio_normal": "senior3_w016_normal.mp3"
+  },
+  {
+    "id": "senior3_w017",
+    "grade": "senior3",
+    "type": "word",
+    "en": "abandon",
+    "cn": "v. 放弃",
+    "tip": "动词",
+    "audio_slow": "senior3_w017_slow.mp3",
+    "audio_normal": "senior3_w017_normal.mp3"
+  },
+  {
+    "id": "senior3_w018",
+    "grade": "senior3",
+    "type": "word",
+    "en": "absorb",
+    "cn": "v. 吸收",
+    "tip": "动词",
+    "audio_slow": "senior3_w018_slow.mp3",
+    "audio_normal": "senior3_w018_normal.mp3"
+  },
+  {
+    "id": "senior3_w019",
+    "grade": "senior3",
+    "type": "word",
+    "en": "academic",
+    "cn": "adj. 学术的",
+    "tip": "形容词",
+    "audio_slow": "senior3_w019_slow.mp3",
+    "audio_normal": "senior3_w019_normal.mp3"
+  },
+  {
+    "id": "senior3_w020",
+    "grade": "senior3",
+    "type": "word",
+    "en": "access",
+    "cn": "n./v. 通道；获取",
+    "tip": "access to",
+    "audio_slow": "senior3_w020_slow.mp3",
+    "audio_normal": "senior3_w020_normal.mp3"
+  },
+  {
+    "id": "senior3_w021",
+    "grade": "senior3",
+    "type": "word",
+    "en": "accommodate",
+    "cn": "v. 容纳",
+    "tip": "动词",
+    "audio_slow": "senior3_w021_slow.mp3",
+    "audio_normal": "senior3_w021_normal.mp3"
+  },
+  {
+    "id": "senior3_w022",
+    "grade": "senior3",
+    "type": "word",
+    "en": "accumulate",
+    "cn": "v. 积累",
+    "tip": "动词",
+    "audio_slow": "senior3_w022_slow.mp3",
+    "audio_normal": "senior3_w022_normal.mp3"
+  },
+  {
+    "id": "senior3_w023",
+    "grade": "senior3",
+    "type": "word",
+    "en": "adaptation",
+    "cn": "n. 适应",
+    "tip": "名词",
+    "audio_slow": "senior3_w023_slow.mp3",
+    "audio_normal": "senior3_w023_normal.mp3"
+  },
+  {
+    "id": "senior3_w024",
+    "grade": "senior3",
+    "type": "word",
+    "en": "adequate",
+    "cn": "adj. 充足的",
+    "tip": "形容词",
+    "audio_slow": "senior3_w024_slow.mp3",
+    "audio_normal": "senior3_w024_normal.mp3"
+  },
+  {
+    "id": "senior3_w025",
+    "grade": "senior3",
+    "type": "word",
+    "en": "alternative",
+    "cn": "n./adj. 替代方案",
+    "tip": "名词/形容词",
+    "audio_slow": "senior3_w025_slow.mp3",
+    "audio_normal": "senior3_w025_normal.mp3"
+  },
+  {
+    "id": "senior3_w026",
+    "grade": "senior3",
+    "type": "word",
+    "en": "ambition",
+    "cn": "n. 雄心",
+    "tip": "名词",
+    "audio_slow": "senior3_w026_slow.mp3",
+    "audio_normal": "senior3_w026_normal.mp3"
+  },
+  {
+    "id": "senior3_w027",
+    "grade": "senior3",
+    "type": "word",
+    "en": "analyse",
+    "cn": "v. 分析",
+    "tip": "英式",
+    "audio_slow": "senior3_w027_slow.mp3",
+    "audio_normal": "senior3_w027_normal.mp3"
+  },
+  {
+    "id": "senior3_w028",
+    "grade": "senior3",
+    "type": "word",
+    "en": "anticipate",
+    "cn": "v. 预料",
+    "tip": "动词",
+    "audio_slow": "senior3_w028_slow.mp3",
+    "audio_normal": "senior3_w028_normal.mp3"
+  },
+  {
+    "id": "senior3_w029",
+    "grade": "senior3",
+    "type": "word",
+    "en": "appeal",
+    "cn": "v./n. 呼吁；吸引",
+    "tip": "appeal to",
+    "audio_slow": "senior3_w029_slow.mp3",
+    "audio_normal": "senior3_w029_normal.mp3"
+  },
+  {
+    "id": "senior3_w030",
+    "grade": "senior3",
+    "type": "word",
+    "en": "appreciate",
+    "cn": "v. 感激；欣赏",
+    "tip": "动词",
+    "audio_slow": "senior3_w030_slow.mp3",
+    "audio_normal": "senior3_w030_normal.mp3"
+  },
+  {
+    "id": "senior3_w031",
+    "grade": "senior3",
+    "type": "word",
+    "en": "assess",
+    "cn": "v. 评估",
+    "tip": "动词",
+    "audio_slow": "senior3_w031_slow.mp3",
+    "audio_normal": "senior3_w031_normal.mp3"
+  },
+  {
+    "id": "senior3_w032",
+    "grade": "senior3",
+    "type": "word",
+    "en": "assume",
+    "cn": "v. 假设",
+    "tip": "动词",
+    "audio_slow": "senior3_w032_slow.mp3",
+    "audio_normal": "senior3_w032_normal.mp3"
+  },
+  {
+    "id": "senior3_w033",
+    "grade": "senior3",
+    "type": "word",
+    "en": "attitude",
+    "cn": "n. 态度",
+    "tip": "名词",
+    "audio_slow": "senior3_w033_slow.mp3",
+    "audio_normal": "senior3_w033_normal.mp3"
+  },
+  {
+    "id": "senior3_w034",
+    "grade": "senior3",
+    "type": "word",
+    "en": "authority",
+    "cn": "n. 权威",
+    "tip": "名词",
+    "audio_slow": "senior3_w034_slow.mp3",
+    "audio_normal": "senior3_w034_normal.mp3"
+  },
+  {
+    "id": "senior3_w035",
+    "grade": "senior3",
+    "type": "word",
+    "en": "available",
+    "cn": "adj. 可用的",
+    "tip": "形容词",
+    "audio_slow": "senior3_w035_slow.mp3",
+    "audio_normal": "senior3_w035_normal.mp3"
+  },
+  {
+    "id": "senior3_w036",
+    "grade": "senior3",
+    "type": "word",
+    "en": "awareness",
+    "cn": "n. 意识",
+    "tip": "名词",
+    "audio_slow": "senior3_w036_slow.mp3",
+    "audio_normal": "senior3_w036_normal.mp3"
+  },
+  {
+    "id": "senior3_w037",
+    "grade": "senior3",
+    "type": "word",
+    "en": "capable",
+    "cn": "adj. 有能力的",
+    "tip": "be capable of",
+    "audio_slow": "senior3_w037_slow.mp3",
+    "audio_normal": "senior3_w037_normal.mp3"
+  },
+  {
+    "id": "senior3_w038",
+    "grade": "senior3",
+    "type": "word",
+    "en": "challenge",
+    "cn": "n./v. 挑战",
+    "tip": "动词/名词",
+    "audio_slow": "senior3_w038_slow.mp3",
+    "audio_normal": "senior3_w038_normal.mp3"
+  },
+  {
+    "id": "senior3_w039",
+    "grade": "senior3",
+    "type": "word",
+    "en": "commit",
+    "cn": "v. 承诺；犯（错）",
+    "tip": "commit to",
+    "audio_slow": "senior3_w039_slow.mp3",
+    "audio_normal": "senior3_w039_normal.mp3"
+  },
+  {
+    "id": "senior3_w040",
+    "grade": "senior3",
+    "type": "word",
+    "en": "consequence",
+    "cn": "n. 后果",
+    "tip": "名词",
+    "audio_slow": "senior3_w040_slow.mp3",
+    "audio_normal": "senior3_w040_normal.mp3"
+  },
+  {
+    "id": "senior3_w041",
+    "type": "word",
+    "en": "abundant",
+    "cn": "adj. 丰富的",
+    "tip": "/əˈbʌndənt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w041_slow.mp3",
+    "audio_normal": "senior3_w041_normal.mp3"
+  },
+  {
+    "id": "senior3_w042",
+    "type": "word",
+    "en": "attain",
+    "cn": "v. 达到",
+    "tip": "/əˈteɪn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w042_slow.mp3",
+    "audio_normal": "senior3_w042_normal.mp3"
+  },
+  {
+    "id": "senior3_w043",
+    "type": "word",
+    "en": "compel",
+    "cn": "v. 迫使",
+    "tip": "/kəmˈpel/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w043_slow.mp3",
+    "audio_normal": "senior3_w043_normal.mp3"
+  },
+  {
+    "id": "senior3_w044",
+    "type": "word",
+    "en": "comprehensive",
+    "cn": "adj. 全面的",
+    "tip": "/ˌkɑːmprɪˈhensɪv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w044_slow.mp3",
+    "audio_normal": "senior3_w044_normal.mp3"
+  },
+  {
+    "id": "senior3_w045",
+    "type": "word",
+    "en": "constrain",
+    "cn": "v. 限制",
+    "tip": "/kənˈstreɪn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w045_slow.mp3",
+    "audio_normal": "senior3_w045_normal.mp3"
+  },
+  {
+    "id": "senior3_w046",
+    "type": "word",
+    "en": "diminish",
+    "cn": "v. 减少",
+    "tip": "/dɪˈmɪnɪʃ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w046_slow.mp3",
+    "audio_normal": "senior3_w046_normal.mp3"
+  },
+  {
+    "id": "senior3_w047",
+    "type": "word",
+    "en": "diverse",
+    "cn": "adj. 多样的",
+    "tip": "/daɪˈvɜːrs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w047_slow.mp3",
+    "audio_normal": "senior3_w047_normal.mp3"
+  },
+  {
+    "id": "senior3_w048",
+    "type": "word",
+    "en": "enhance",
+    "cn": "v. 增强",
+    "tip": "/ɪnˈhæns/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w048_slow.mp3",
+    "audio_normal": "senior3_w048_normal.mp3"
+  },
+  {
+    "id": "senior3_w049",
+    "type": "word",
+    "en": "exceed",
+    "cn": "v. 超过",
+    "tip": "/ɪkˈsiːd/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w049_slow.mp3",
+    "audio_normal": "senior3_w049_normal.mp3"
+  },
+  {
+    "id": "senior3_w050",
+    "type": "word",
+    "en": "hypothesis",
+    "cn": "n. 假设",
+    "tip": "/haɪˈpɑːθəsɪs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w050_slow.mp3",
+    "audio_normal": "senior3_w050_normal.mp3"
+  },
+  {
+    "id": "senior3_w051",
+    "type": "word",
+    "en": "impose",
+    "cn": "v. 强加",
+    "tip": "/ɪmˈpoʊz/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w051_slow.mp3",
+    "audio_normal": "senior3_w051_normal.mp3"
+  },
+  {
+    "id": "senior3_w052",
+    "type": "word",
+    "en": "initiative",
+    "cn": "n. 主动性；倡议",
+    "tip": "/ɪˈnɪʃətɪv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w052_slow.mp3",
+    "audio_normal": "senior3_w052_normal.mp3"
+  },
+  {
+    "id": "senior3_w053",
+    "type": "word",
+    "en": "justify",
+    "cn": "v. 证明正当",
+    "tip": "/ˈdʒʌstɪfaɪ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w053_slow.mp3",
+    "audio_normal": "senior3_w053_normal.mp3"
+  },
+  {
+    "id": "senior3_w054",
+    "type": "word",
+    "en": "mutual",
+    "cn": "adj. 相互的",
+    "tip": "/ˈmjuːtʃuəl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w054_slow.mp3",
+    "audio_normal": "senior3_w054_normal.mp3"
+  },
+  {
+    "id": "senior3_w055",
+    "type": "word",
+    "en": "neutral",
+    "cn": "adj. 中立的",
+    "tip": "/ˈnuːtrəl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w055_slow.mp3",
+    "audio_normal": "senior3_w055_normal.mp3"
+  },
+  {
+    "id": "senior3_w056",
+    "type": "word",
+    "en": "prejudice",
+    "cn": "n. 偏见",
+    "tip": "/ˈpredʒudɪs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w056_slow.mp3",
+    "audio_normal": "senior3_w056_normal.mp3"
+  },
+  {
+    "id": "senior3_w057",
+    "type": "word",
+    "en": "pursue",
+    "cn": "v. 追求",
+    "tip": "/pərˈsuː/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w057_slow.mp3",
+    "audio_normal": "senior3_w057_normal.mp3"
+  },
+  {
+    "id": "senior3_w058",
+    "type": "word",
+    "en": "reinforce",
+    "cn": "v. 强化",
+    "tip": "/rɪnˈfɔːrs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w058_slow.mp3",
+    "audio_normal": "senior3_w058_normal.mp3"
+  },
+  {
+    "id": "senior3_w059",
+    "type": "word",
+    "en": "restrict",
+    "cn": "v. 限制",
+    "tip": "/rɪˈstrɪkt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w059_slow.mp3",
+    "audio_normal": "senior3_w059_normal.mp3"
+  },
+  {
+    "id": "senior3_w060",
+    "type": "word",
+    "en": "undermine",
+    "cn": "v. 削弱",
+    "tip": "/ˌʌndərˈmaɪn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w060_slow.mp3",
+    "audio_normal": "senior3_w060_normal.mp3"
+  },
+  {
+    "id": "senior3_w061",
+    "type": "word",
+    "en": "urbanization",
+    "cn": "n. 城市化",
+    "tip": "/ˌɜːrbənɪˈzeɪʃən/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w061_slow.mp3",
+    "audio_normal": "senior3_w061_normal.mp3"
+  },
+  {
+    "id": "senior3_w062",
+    "type": "word",
+    "en": "illustration",
+    "cn": "n. 例证；插图",
+    "tip": "/ˌɪləˈstreɪʃn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w062_slow.mp3",
+    "audio_normal": "senior3_w062_normal.mp3"
+  },
+  {
+    "id": "senior3_w063",
+    "type": "word",
+    "en": "imply",
+    "cn": "v. 暗含",
+    "tip": "/ɪmˈplaɪ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w063_slow.mp3",
+    "audio_normal": "senior3_w063_normal.mp3"
+  },
+  {
+    "id": "senior3_w064",
+    "type": "word",
+    "en": "indicate",
+    "cn": "v. 表明",
+    "tip": "/ˈɪndɪkeɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w064_slow.mp3",
+    "audio_normal": "senior3_w064_normal.mp3"
+  },
+  {
+    "id": "senior3_w065",
+    "type": "word",
+    "en": "integrate",
+    "cn": "v. 整合",
+    "tip": "/ˈɪntɪɡreɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w065_slow.mp3",
+    "audio_normal": "senior3_w065_normal.mp3"
+  },
+  {
+    "id": "senior3_w066",
+    "type": "word",
+    "en": "interpret",
+    "cn": "v. 解释",
+    "tip": "/ɪnˈtɜːrprət/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w066_slow.mp3",
+    "audio_normal": "senior3_w066_normal.mp3"
+  },
+  {
+    "id": "senior3_w067",
+    "type": "word",
+    "en": "investigate",
+    "cn": "v. 调查",
+    "tip": "/ɪnˈvestɪɡeɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w067_slow.mp3",
+    "audio_normal": "senior3_w067_normal.mp3"
+  },
+  {
+    "id": "senior3_w068",
+    "type": "word",
+    "en": "maintain",
+    "cn": "v. 维持；主张",
+    "tip": "/meɪnˈteɪn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w068_slow.mp3",
+    "audio_normal": "senior3_w068_normal.mp3"
+  },
+  {
+    "id": "senior3_w069",
+    "type": "word",
+    "en": "modify",
+    "cn": "v. 修改",
+    "tip": "/ˈmɑːdɪfaɪ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w069_slow.mp3",
+    "audio_normal": "senior3_w069_normal.mp3"
+  },
+  {
+    "id": "senior3_w070",
+    "type": "word",
+    "en": "obtain",
+    "cn": "v. 获得",
+    "tip": "/əbˈteɪn/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w070_slow.mp3",
+    "audio_normal": "senior3_w070_normal.mp3"
+  },
+  {
+    "id": "senior3_w071",
+    "type": "word",
+    "en": "occur",
+    "cn": "v. 发生",
+    "tip": "/əˈkɜːr/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w071_slow.mp3",
+    "audio_normal": "senior3_w071_normal.mp3"
+  },
+  {
+    "id": "senior3_w072",
+    "type": "word",
+    "en": "participate",
+    "cn": "v. 参与",
+    "tip": "/pɑːrˈtɪsɪpeɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w072_slow.mp3",
+    "audio_normal": "senior3_w072_normal.mp3"
+  },
+  {
+    "id": "senior3_w073",
+    "type": "word",
+    "en": "potential",
+    "cn": "adj. 潜在的",
+    "tip": "/pəˈtenʃl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w073_slow.mp3",
+    "audio_normal": "senior3_w073_normal.mp3"
+  },
+  {
+    "id": "senior3_w074",
+    "type": "word",
+    "en": "predict",
+    "cn": "v. 预测",
+    "tip": "/prɪˈdɪkt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w074_slow.mp3",
+    "audio_normal": "senior3_w074_normal.mp3"
+  },
+  {
+    "id": "senior3_w075",
+    "type": "word",
+    "en": "promote",
+    "cn": "v. 促进；推广",
+    "tip": "/prəˈmoʊt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w075_slow.mp3",
+    "audio_normal": "senior3_w075_normal.mp3"
+  },
+  {
+    "id": "senior3_w076",
+    "type": "word",
+    "en": "reflect",
+    "cn": "v. 反映；反思",
+    "tip": "/rɪˈflekt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w076_slow.mp3",
+    "audio_normal": "senior3_w076_normal.mp3"
+  },
+  {
+    "id": "senior3_w077",
+    "type": "word",
+    "en": "reveal",
+    "cn": "v. 揭示",
+    "tip": "/rɪˈviːl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w077_slow.mp3",
+    "audio_normal": "senior3_w077_normal.mp3"
+  },
+  {
+    "id": "senior3_w078",
+    "type": "word",
+    "en": "significant",
+    "cn": "adj. 显著的",
+    "tip": "/sɪɡˈnɪfɪkənt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w078_slow.mp3",
+    "audio_normal": "senior3_w078_normal.mp3"
+  }
 ]

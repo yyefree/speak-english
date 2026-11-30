@@ -1,402 +1,1212 @@
 [
- {
-  "id": "cet6_w001",
-  "type": "word",
-  "en": "ambiguous",
-  "cn": "adj. 模棱两可的",
-  "tip": "/æmˈbɪɡjuəs/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w001_slow.mp3",
-  "audio_normal": "cet6_w001_normal.mp3"
- },
- {
-  "id": "cet6_w002",
-  "type": "word",
-  "en": "dilemma",
-  "cn": "n. 两难境地",
-  "tip": "/dɪˈlemə/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w002_slow.mp3",
-  "audio_normal": "cet6_w002_normal.mp3"
- },
- {
-  "id": "cet6_w003",
-  "type": "word",
-  "en": "facilitate",
-  "cn": "v. 促进，使便利",
-  "tip": "/fəˈsɪlɪteɪt/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w003_slow.mp3",
-  "audio_normal": "cet6_w003_normal.mp3"
- },
- {
-  "id": "cet6_w004",
-  "type": "word",
-  "en": "coherent",
-  "cn": "adj. 连贯的",
-  "tip": "/kəʊˈhɪərənt/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w004_slow.mp3",
-  "audio_normal": "cet6_w004_normal.mp3"
- },
- {
-  "id": "cet6_w005",
-  "type": "word",
-  "en": "comprehensive",
-  "cn": "adj. 全面的",
-  "tip": "/ˌkɒmprɪˈhensɪv/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w005_slow.mp3",
-  "audio_normal": "cet6_w005_normal.mp3"
- },
- {
-  "id": "cet6_w006",
-  "type": "word",
-  "en": "constitute",
-  "cn": "v. 构成",
-  "tip": "/ˈkɒnstɪtjuːt/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w006_slow.mp3",
-  "audio_normal": "cet6_w006_normal.mp3"
- },
- {
-  "id": "cet6_w007",
-  "type": "word",
-  "en": "diminish",
-  "cn": "v. 减少，削弱",
-  "tip": "/dɪˈmɪnɪʃ/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w007_slow.mp3",
-  "audio_normal": "cet6_w007_normal.mp3"
- },
- {
-  "id": "cet6_w008",
-  "type": "word",
-  "en": "elaborate",
-  "cn": "adj./v. 详尽的；阐述",
-  "tip": "/ɪˈlæbərət/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w008_slow.mp3",
-  "audio_normal": "cet6_w008_normal.mp3"
- },
- {
-  "id": "cet6_w009",
-  "type": "word",
-  "en": "inevitable",
-  "cn": "adj. 不可避免的",
-  "tip": "/ɪnˈevɪtəbl/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w009_slow.mp3",
-  "audio_normal": "cet6_w009_normal.mp3"
- },
- {
-  "id": "cet6_w010",
-  "type": "word",
-  "en": "integrate",
-  "cn": "v. 整合",
-  "tip": "/ˈɪntɪɡreɪt/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w010_slow.mp3",
-  "audio_normal": "cet6_w010_normal.mp3"
- },
- {
-  "id": "cet6_w011",
-  "type": "word",
-  "en": "perceive",
-  "cn": "v. 感知，认为",
-  "tip": "/pəˈsiːv/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w011_slow.mp3",
-  "audio_normal": "cet6_w011_normal.mp3"
- },
- {
-  "id": "cet6_w012",
-  "type": "word",
-  "en": "preliminary",
-  "cn": "adj. 初步的",
-  "tip": "/prɪˈlɪmɪnəri/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w012_slow.mp3",
-  "audio_normal": "cet6_w012_normal.mp3"
- },
- {
-  "id": "cet6_w013",
-  "type": "word",
-  "en": "sustain",
-  "cn": "v. 维持",
-  "tip": "/səˈsteɪn/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w013_slow.mp3",
-  "audio_normal": "cet6_w013_normal.mp3"
- },
- {
-  "id": "cet6_w014",
-  "type": "word",
-  "en": "transmit",
-  "cn": "v. 传输",
-  "tip": "/trænzˈmɪt/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w014_slow.mp3",
-  "audio_normal": "cet6_w014_normal.mp3"
- },
- {
-  "id": "cet6_w015",
-  "type": "word",
-  "en": "underlying",
-  "cn": "adj. 潜在的，根本的",
-  "tip": "/ˌʌndəˈlaɪɪŋ/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w015_slow.mp3",
-  "audio_normal": "cet6_w015_normal.mp3"
- },
- {
-  "id": "cet6_w016",
-  "type": "word",
-  "en": "viable",
-  "cn": "adj. 可行的",
-  "tip": "/ˈvaɪəbl/",
-  "grade": "cet6",
-  "audio_slow": "cet6_w016_slow.mp3",
-  "audio_normal": "cet6_w016_normal.mp3"
- },
- {
-  "id": "cet6_w017",
-  "grade": "cet6",
-  "type": "word",
-  "en": "abide",
-  "cn": "v. 遵守；忍受",
-  "tip": "abide by",
-  "audio_slow": "cet6_w017_slow.mp3",
-  "audio_normal": "cet6_w017_normal.mp3"
- },
- {
-  "id": "cet6_w018",
-  "grade": "cet6",
-  "type": "word",
-  "en": "abolish",
-  "cn": "v. 废除",
-  "tip": "动词",
-  "audio_slow": "cet6_w018_slow.mp3",
-  "audio_normal": "cet6_w018_normal.mp3"
- },
- {
-  "id": "cet6_w019",
-  "grade": "cet6",
-  "type": "word",
-  "en": "abrupt",
-  "cn": "adj. 突然的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w019_slow.mp3",
-  "audio_normal": "cet6_w019_normal.mp3"
- },
- {
-  "id": "cet6_w020",
-  "grade": "cet6",
-  "type": "word",
-  "en": "absurd",
-  "cn": "adj. 荒谬的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w020_slow.mp3",
-  "audio_normal": "cet6_w020_normal.mp3"
- },
- {
-  "id": "cet6_w021",
-  "grade": "cet6",
-  "type": "word",
-  "en": "abundant",
-  "cn": "adj. 丰富的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w021_slow.mp3",
-  "audio_normal": "cet6_w021_normal.mp3"
- },
- {
-  "id": "cet6_w022",
-  "grade": "cet6",
-  "type": "word",
-  "en": "accessible",
-  "cn": "adj. 可接近的",
-  "tip": "accessible to",
-  "audio_slow": "cet6_w022_slow.mp3",
-  "audio_normal": "cet6_w022_normal.mp3"
- },
- {
-  "id": "cet6_w023",
-  "grade": "cet6",
-  "type": "word",
-  "en": "accustomed",
-  "cn": "adj. 习惯的",
-  "tip": "be accustomed to",
-  "audio_slow": "cet6_w023_slow.mp3",
-  "audio_normal": "cet6_w023_normal.mp3"
- },
- {
-  "id": "cet6_w024",
-  "grade": "cet6",
-  "type": "word",
-  "en": "advocate",
-  "cn": "v. 提倡",
-  "tip": "advocate doing",
-  "audio_slow": "cet6_w024_slow.mp3",
-  "audio_normal": "cet6_w024_normal.mp3"
- },
- {
-  "id": "cet6_w025",
-  "grade": "cet6",
-  "type": "word",
-  "en": "aesthetic",
-  "cn": "adj. 审美的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w025_slow.mp3",
-  "audio_normal": "cet6_w025_normal.mp3"
- },
- {
-  "id": "cet6_w026",
-  "grade": "cet6",
-  "type": "word",
-  "en": "affiliate",
-  "cn": "v. 使隶属",
-  "tip": "动词",
-  "audio_slow": "cet6_w026_slow.mp3",
-  "audio_normal": "cet6_w026_normal.mp3"
- },
- {
-  "id": "cet6_w027",
-  "grade": "cet6",
-  "type": "word",
-  "en": "aggravate",
-  "cn": "v. 加剧",
-  "tip": "动词",
-  "audio_slow": "cet6_w027_slow.mp3",
-  "audio_normal": "cet6_w027_normal.mp3"
- },
- {
-  "id": "cet6_w028",
-  "grade": "cet6",
-  "type": "word",
-  "en": "alleviate",
-  "cn": "v. 缓解",
-  "tip": "动词",
-  "audio_slow": "cet6_w028_slow.mp3",
-  "audio_normal": "cet6_w028_normal.mp3"
- },
- {
-  "id": "cet6_w029",
-  "grade": "cet6",
-  "type": "word",
-  "en": "allocate",
-  "cn": "v. 分配",
-  "tip": "动词",
-  "audio_slow": "cet6_w029_slow.mp3",
-  "audio_normal": "cet6_w029_normal.mp3"
- },
- {
-  "id": "cet6_w030",
-  "grade": "cet6",
-  "type": "word",
-  "en": "alter",
-  "cn": "v. 改变",
-  "tip": "动词",
-  "audio_slow": "cet6_w030_slow.mp3",
-  "audio_normal": "cet6_w030_normal.mp3"
- },
- {
-  "id": "cet6_w031",
-  "grade": "cet6",
-  "type": "word",
-  "en": "analogy",
-  "cn": "n. 类比",
-  "tip": "名词",
-  "audio_slow": "cet6_w031_slow.mp3",
-  "audio_normal": "cet6_w031_normal.mp3"
- },
- {
-  "id": "cet6_w032",
-  "grade": "cet6",
-  "type": "word",
-  "en": "anticipate",
-  "cn": "v. 预期",
-  "tip": "动词",
-  "audio_slow": "cet6_w032_slow.mp3",
-  "audio_normal": "cet6_w032_normal.mp3"
- },
- {
-  "id": "cet6_w033",
-  "grade": "cet6",
-  "type": "word",
-  "en": "arbitrary",
-  "cn": "adj. 任意的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w033_slow.mp3",
-  "audio_normal": "cet6_w033_normal.mp3"
- },
- {
-  "id": "cet6_w034",
-  "grade": "cet6",
-  "type": "word",
-  "en": "articulate",
-  "cn": "v./adj. 清晰表达",
-  "tip": "动词/形容词",
-  "audio_slow": "cet6_w034_slow.mp3",
-  "audio_normal": "cet6_w034_normal.mp3"
- },
- {
-  "id": "cet6_w035",
-  "grade": "cet6",
-  "type": "word",
-  "en": "assert",
-  "cn": "v. 断言",
-  "tip": "动词",
-  "audio_slow": "cet6_w035_slow.mp3",
-  "audio_normal": "cet6_w035_normal.mp3"
- },
- {
-  "id": "cet6_w036",
-  "grade": "cet6",
-  "type": "word",
-  "en": "assess",
-  "cn": "v. 评估",
-  "tip": "动词",
-  "audio_slow": "cet6_w036_slow.mp3",
-  "audio_normal": "cet6_w036_normal.mp3"
- },
- {
-  "id": "cet6_w037",
-  "grade": "cet6",
-  "type": "word",
-  "en": "attain",
-  "cn": "v. 达到",
-  "tip": "动词",
-  "audio_slow": "cet6_w037_slow.mp3",
-  "audio_normal": "cet6_w037_normal.mp3"
- },
- {
-  "id": "cet6_w038",
-  "grade": "cet6",
-  "type": "word",
-  "en": "attribute",
-  "cn": "v. 归因于",
-  "tip": "attribute A to B",
-  "audio_slow": "cet6_w038_slow.mp3",
-  "audio_normal": "cet6_w038_normal.mp3"
- },
- {
-  "id": "cet6_w039",
-  "grade": "cet6",
-  "type": "word",
-  "en": "autonomous",
-  "cn": "adj. 自主的",
-  "tip": "形容词",
-  "audio_slow": "cet6_w039_slow.mp3",
-  "audio_normal": "cet6_w039_normal.mp3"
- },
- {
-  "id": "cet6_w040",
-  "grade": "cet6",
-  "type": "word",
-  "en": "bewilder",
-  "cn": "v. 使迷惑",
-  "tip": "动词",
-  "audio_slow": "cet6_w040_slow.mp3",
-  "audio_normal": "cet6_w040_normal.mp3"
- }
+  {
+    "id": "cet6_w001",
+    "type": "word",
+    "en": "ambiguous",
+    "cn": "adj. 模棱两可的",
+    "tip": "/æmˈbɪɡjuəs/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w001_slow.mp3",
+    "audio_normal": "cet6_w001_normal.mp3"
+  },
+  {
+    "id": "cet6_w002",
+    "type": "word",
+    "en": "dilemma",
+    "cn": "n. 两难境地",
+    "tip": "/dɪˈlemə/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w002_slow.mp3",
+    "audio_normal": "cet6_w002_normal.mp3"
+  },
+  {
+    "id": "cet6_w003",
+    "type": "word",
+    "en": "facilitate",
+    "cn": "v. 促进，使便利",
+    "tip": "/fəˈsɪlɪteɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w003_slow.mp3",
+    "audio_normal": "cet6_w003_normal.mp3"
+  },
+  {
+    "id": "cet6_w004",
+    "type": "word",
+    "en": "coherent",
+    "cn": "adj. 连贯的",
+    "tip": "/kəʊˈhɪərənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w004_slow.mp3",
+    "audio_normal": "cet6_w004_normal.mp3"
+  },
+  {
+    "id": "cet6_w005",
+    "type": "word",
+    "en": "comprehensive",
+    "cn": "adj. 全面的",
+    "tip": "/ˌkɒmprɪˈhensɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w005_slow.mp3",
+    "audio_normal": "cet6_w005_normal.mp3"
+  },
+  {
+    "id": "cet6_w006",
+    "type": "word",
+    "en": "constitute",
+    "cn": "v. 构成",
+    "tip": "/ˈkɒnstɪtjuːt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w006_slow.mp3",
+    "audio_normal": "cet6_w006_normal.mp3"
+  },
+  {
+    "id": "cet6_w007",
+    "type": "word",
+    "en": "diminish",
+    "cn": "v. 减少，削弱",
+    "tip": "/dɪˈmɪnɪʃ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w007_slow.mp3",
+    "audio_normal": "cet6_w007_normal.mp3"
+  },
+  {
+    "id": "cet6_w008",
+    "type": "word",
+    "en": "elaborate",
+    "cn": "adj./v. 详尽的；阐述",
+    "tip": "/ɪˈlæbərət/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w008_slow.mp3",
+    "audio_normal": "cet6_w008_normal.mp3"
+  },
+  {
+    "id": "cet6_w009",
+    "type": "word",
+    "en": "inevitable",
+    "cn": "adj. 不可避免的",
+    "tip": "/ɪnˈevɪtəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w009_slow.mp3",
+    "audio_normal": "cet6_w009_normal.mp3"
+  },
+  {
+    "id": "cet6_w010",
+    "type": "word",
+    "en": "integrate",
+    "cn": "v. 整合",
+    "tip": "/ˈɪntɪɡreɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w010_slow.mp3",
+    "audio_normal": "cet6_w010_normal.mp3"
+  },
+  {
+    "id": "cet6_w011",
+    "type": "word",
+    "en": "perceive",
+    "cn": "v. 感知，认为",
+    "tip": "/pəˈsiːv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w011_slow.mp3",
+    "audio_normal": "cet6_w011_normal.mp3"
+  },
+  {
+    "id": "cet6_w012",
+    "type": "word",
+    "en": "preliminary",
+    "cn": "adj. 初步的",
+    "tip": "/prɪˈlɪmɪnəri/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w012_slow.mp3",
+    "audio_normal": "cet6_w012_normal.mp3"
+  },
+  {
+    "id": "cet6_w013",
+    "type": "word",
+    "en": "sustain",
+    "cn": "v. 维持",
+    "tip": "/səˈsteɪn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w013_slow.mp3",
+    "audio_normal": "cet6_w013_normal.mp3"
+  },
+  {
+    "id": "cet6_w014",
+    "type": "word",
+    "en": "transmit",
+    "cn": "v. 传输",
+    "tip": "/trænzˈmɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w014_slow.mp3",
+    "audio_normal": "cet6_w014_normal.mp3"
+  },
+  {
+    "id": "cet6_w015",
+    "type": "word",
+    "en": "underlying",
+    "cn": "adj. 潜在的，根本的",
+    "tip": "/ˌʌndəˈlaɪɪŋ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w015_slow.mp3",
+    "audio_normal": "cet6_w015_normal.mp3"
+  },
+  {
+    "id": "cet6_w016",
+    "type": "word",
+    "en": "viable",
+    "cn": "adj. 可行的",
+    "tip": "/ˈvaɪəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w016_slow.mp3",
+    "audio_normal": "cet6_w016_normal.mp3"
+  },
+  {
+    "id": "cet6_w017",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abide",
+    "cn": "v. 遵守；忍受",
+    "tip": "abide by",
+    "audio_slow": "cet6_w017_slow.mp3",
+    "audio_normal": "cet6_w017_normal.mp3"
+  },
+  {
+    "id": "cet6_w018",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abolish",
+    "cn": "v. 废除",
+    "tip": "动词",
+    "audio_slow": "cet6_w018_slow.mp3",
+    "audio_normal": "cet6_w018_normal.mp3"
+  },
+  {
+    "id": "cet6_w019",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abrupt",
+    "cn": "adj. 突然的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w019_slow.mp3",
+    "audio_normal": "cet6_w019_normal.mp3"
+  },
+  {
+    "id": "cet6_w020",
+    "grade": "cet6",
+    "type": "word",
+    "en": "absurd",
+    "cn": "adj. 荒谬的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w020_slow.mp3",
+    "audio_normal": "cet6_w020_normal.mp3"
+  },
+  {
+    "id": "cet6_w021",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abundant",
+    "cn": "adj. 丰富的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w021_slow.mp3",
+    "audio_normal": "cet6_w021_normal.mp3"
+  },
+  {
+    "id": "cet6_w022",
+    "grade": "cet6",
+    "type": "word",
+    "en": "accessible",
+    "cn": "adj. 可接近的",
+    "tip": "accessible to",
+    "audio_slow": "cet6_w022_slow.mp3",
+    "audio_normal": "cet6_w022_normal.mp3"
+  },
+  {
+    "id": "cet6_w023",
+    "grade": "cet6",
+    "type": "word",
+    "en": "accustomed",
+    "cn": "adj. 习惯的",
+    "tip": "be accustomed to",
+    "audio_slow": "cet6_w023_slow.mp3",
+    "audio_normal": "cet6_w023_normal.mp3"
+  },
+  {
+    "id": "cet6_w024",
+    "grade": "cet6",
+    "type": "word",
+    "en": "advocate",
+    "cn": "v. 提倡",
+    "tip": "advocate doing",
+    "audio_slow": "cet6_w024_slow.mp3",
+    "audio_normal": "cet6_w024_normal.mp3"
+  },
+  {
+    "id": "cet6_w025",
+    "grade": "cet6",
+    "type": "word",
+    "en": "aesthetic",
+    "cn": "adj. 审美的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w025_slow.mp3",
+    "audio_normal": "cet6_w025_normal.mp3"
+  },
+  {
+    "id": "cet6_w026",
+    "grade": "cet6",
+    "type": "word",
+    "en": "affiliate",
+    "cn": "v. 使隶属",
+    "tip": "动词",
+    "audio_slow": "cet6_w026_slow.mp3",
+    "audio_normal": "cet6_w026_normal.mp3"
+  },
+  {
+    "id": "cet6_w027",
+    "grade": "cet6",
+    "type": "word",
+    "en": "aggravate",
+    "cn": "v. 加剧",
+    "tip": "动词",
+    "audio_slow": "cet6_w027_slow.mp3",
+    "audio_normal": "cet6_w027_normal.mp3"
+  },
+  {
+    "id": "cet6_w028",
+    "grade": "cet6",
+    "type": "word",
+    "en": "alleviate",
+    "cn": "v. 缓解",
+    "tip": "动词",
+    "audio_slow": "cet6_w028_slow.mp3",
+    "audio_normal": "cet6_w028_normal.mp3"
+  },
+  {
+    "id": "cet6_w029",
+    "grade": "cet6",
+    "type": "word",
+    "en": "allocate",
+    "cn": "v. 分配",
+    "tip": "动词",
+    "audio_slow": "cet6_w029_slow.mp3",
+    "audio_normal": "cet6_w029_normal.mp3"
+  },
+  {
+    "id": "cet6_w030",
+    "grade": "cet6",
+    "type": "word",
+    "en": "alter",
+    "cn": "v. 改变",
+    "tip": "动词",
+    "audio_slow": "cet6_w030_slow.mp3",
+    "audio_normal": "cet6_w030_normal.mp3"
+  },
+  {
+    "id": "cet6_w031",
+    "grade": "cet6",
+    "type": "word",
+    "en": "analogy",
+    "cn": "n. 类比",
+    "tip": "名词",
+    "audio_slow": "cet6_w031_slow.mp3",
+    "audio_normal": "cet6_w031_normal.mp3"
+  },
+  {
+    "id": "cet6_w032",
+    "grade": "cet6",
+    "type": "word",
+    "en": "anticipate",
+    "cn": "v. 预期",
+    "tip": "动词",
+    "audio_slow": "cet6_w032_slow.mp3",
+    "audio_normal": "cet6_w032_normal.mp3"
+  },
+  {
+    "id": "cet6_w033",
+    "grade": "cet6",
+    "type": "word",
+    "en": "arbitrary",
+    "cn": "adj. 任意的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w033_slow.mp3",
+    "audio_normal": "cet6_w033_normal.mp3"
+  },
+  {
+    "id": "cet6_w034",
+    "grade": "cet6",
+    "type": "word",
+    "en": "articulate",
+    "cn": "v./adj. 清晰表达",
+    "tip": "动词/形容词",
+    "audio_slow": "cet6_w034_slow.mp3",
+    "audio_normal": "cet6_w034_normal.mp3"
+  },
+  {
+    "id": "cet6_w035",
+    "grade": "cet6",
+    "type": "word",
+    "en": "assert",
+    "cn": "v. 断言",
+    "tip": "动词",
+    "audio_slow": "cet6_w035_slow.mp3",
+    "audio_normal": "cet6_w035_normal.mp3"
+  },
+  {
+    "id": "cet6_w036",
+    "grade": "cet6",
+    "type": "word",
+    "en": "assess",
+    "cn": "v. 评估",
+    "tip": "动词",
+    "audio_slow": "cet6_w036_slow.mp3",
+    "audio_normal": "cet6_w036_normal.mp3"
+  },
+  {
+    "id": "cet6_w037",
+    "grade": "cet6",
+    "type": "word",
+    "en": "attain",
+    "cn": "v. 达到",
+    "tip": "动词",
+    "audio_slow": "cet6_w037_slow.mp3",
+    "audio_normal": "cet6_w037_normal.mp3"
+  },
+  {
+    "id": "cet6_w038",
+    "grade": "cet6",
+    "type": "word",
+    "en": "attribute",
+    "cn": "v. 归因于",
+    "tip": "attribute A to B",
+    "audio_slow": "cet6_w038_slow.mp3",
+    "audio_normal": "cet6_w038_normal.mp3"
+  },
+  {
+    "id": "cet6_w039",
+    "grade": "cet6",
+    "type": "word",
+    "en": "autonomous",
+    "cn": "adj. 自主的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w039_slow.mp3",
+    "audio_normal": "cet6_w039_normal.mp3"
+  },
+  {
+    "id": "cet6_w040",
+    "grade": "cet6",
+    "type": "word",
+    "en": "bewilder",
+    "cn": "v. 使迷惑",
+    "tip": "动词",
+    "audio_slow": "cet6_w040_slow.mp3",
+    "audio_normal": "cet6_w040_normal.mp3"
+  },
+  {
+    "id": "cet6_w041",
+    "type": "word",
+    "en": "abate",
+    "cn": "v. 减弱",
+    "tip": "/əˈbeɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w041_slow.mp3",
+    "audio_normal": "cet6_w041_normal.mp3"
+  },
+  {
+    "id": "cet6_w042",
+    "type": "word",
+    "en": "accessibility",
+    "cn": "n. 可及性",
+    "tip": "/ˌækseˈsɪbɪləti/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w042_slow.mp3",
+    "audio_normal": "cet6_w042_normal.mp3"
+  },
+  {
+    "id": "cet6_w043",
+    "type": "word",
+    "en": "acclaim",
+    "cn": "v. 称赞",
+    "tip": "/əˈkleɪm/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w043_slow.mp3",
+    "audio_normal": "cet6_w043_normal.mp3"
+  },
+  {
+    "id": "cet6_w044",
+    "type": "word",
+    "en": "accumulate",
+    "cn": "v. 积累",
+    "tip": "/əˈkjuːmjəleɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w044_slow.mp3",
+    "audio_normal": "cet6_w044_normal.mp3"
+  },
+  {
+    "id": "cet6_w045",
+    "type": "word",
+    "en": "autonomy",
+    "cn": "n. 自主权",
+    "tip": "/ɔːˈtɑːnəmi/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w045_slow.mp3",
+    "audio_normal": "cet6_w045_normal.mp3"
+  },
+  {
+    "id": "cet6_w046",
+    "type": "word",
+    "en": "bias",
+    "cn": "n. 偏见",
+    "tip": "/baɪəs/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w046_slow.mp3",
+    "audio_normal": "cet6_w046_normal.mp3"
+  },
+  {
+    "id": "cet6_w047",
+    "type": "word",
+    "en": "collaborate",
+    "cn": "v. 合作",
+    "tip": "/kəˈlæbəreɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w047_slow.mp3",
+    "audio_normal": "cet6_w047_normal.mp3"
+  },
+  {
+    "id": "cet6_w048",
+    "type": "word",
+    "en": "compelling",
+    "cn": "adj. 令人信服的",
+    "tip": "/kəmˈpelɪŋ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w048_slow.mp3",
+    "audio_normal": "cet6_w048_normal.mp3"
+  },
+  {
+    "id": "cet6_w049",
+    "type": "word",
+    "en": "comply",
+    "cn": "v. 遵从",
+    "tip": "/kəmˈplaɪ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w049_slow.mp3",
+    "audio_normal": "cet6_w049_normal.mp3"
+  },
+  {
+    "id": "cet6_w050",
+    "type": "word",
+    "en": "conform",
+    "cn": "v. 符合；顺从",
+    "tip": "/kənˈfɔːrm/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w050_slow.mp3",
+    "audio_normal": "cet6_w050_normal.mp3"
+  },
+  {
+    "id": "cet6_w051",
+    "type": "word",
+    "en": "consolidate",
+    "cn": "v. 巩固",
+    "tip": "/kənˈsɑːlɪdeɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w051_slow.mp3",
+    "audio_normal": "cet6_w051_normal.mp3"
+  },
+  {
+    "id": "cet6_w052",
+    "type": "word",
+    "en": "contradict",
+    "cn": "v. 反驳；矛盾",
+    "tip": "/ˌkɑːntrəˈdɪkt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w052_slow.mp3",
+    "audio_normal": "cet6_w052_normal.mp3"
+  },
+  {
+    "id": "cet6_w053",
+    "type": "word",
+    "en": "conventional",
+    "cn": "adj. 传统的",
+    "tip": "/kənˈvenʃənl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w053_slow.mp3",
+    "audio_normal": "cet6_w053_normal.mp3"
+  },
+  {
+    "id": "cet6_w054",
+    "type": "word",
+    "en": "counterpart",
+    "cn": "n. 对应的人或物",
+    "tip": "/ˈkaʊntərpɑːrt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w054_slow.mp3",
+    "audio_normal": "cet6_w054_normal.mp3"
+  },
+  {
+    "id": "cet6_w055",
+    "type": "word",
+    "en": "deteriorate",
+    "cn": "v. 恶化",
+    "tip": "/dɪˈteriəreɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w055_slow.mp3",
+    "audio_normal": "cet6_w055_normal.mp3"
+  },
+  {
+    "id": "cet6_w056",
+    "type": "word",
+    "en": "discrepancy",
+    "cn": "n. 差异，不一致",
+    "tip": "/dɪˈskrepənsi/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w056_slow.mp3",
+    "audio_normal": "cet6_w056_normal.mp3"
+  },
+  {
+    "id": "cet6_w057",
+    "type": "word",
+    "en": "distort",
+    "cn": "v. 扭曲",
+    "tip": "/dɪˈstɔːrt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w057_slow.mp3",
+    "audio_normal": "cet6_w057_normal.mp3"
+  },
+  {
+    "id": "cet6_w058",
+    "type": "word",
+    "en": "elevate",
+    "cn": "v. 提升",
+    "tip": "/ˈelɪveɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w058_slow.mp3",
+    "audio_normal": "cet6_w058_normal.mp3"
+  },
+  {
+    "id": "cet6_w059",
+    "type": "word",
+    "en": "empirical",
+    "cn": "adj. 经验的，实证的",
+    "tip": "/ɪmˈpɪrɪkl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w059_slow.mp3",
+    "audio_normal": "cet6_w059_normal.mp3"
+  },
+  {
+    "id": "cet6_w060",
+    "type": "word",
+    "en": "endeavor",
+    "cn": "n. 努力；v. 努力",
+    "tip": "/ɪnˈdevər/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w060_slow.mp3",
+    "audio_normal": "cet6_w060_normal.mp3"
+  },
+  {
+    "id": "cet6_w061",
+    "type": "word",
+    "en": "enhance",
+    "cn": "v. 增强",
+    "tip": "/ɪnˈhæns/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w061_slow.mp3",
+    "audio_normal": "cet6_w061_normal.mp3"
+  },
+  {
+    "id": "cet6_w062",
+    "type": "word",
+    "en": "evoke",
+    "cn": "v. 唤起",
+    "tip": "/ɪˈvoʊk/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w062_slow.mp3",
+    "audio_normal": "cet6_w062_normal.mp3"
+  },
+  {
+    "id": "cet6_w063",
+    "type": "word",
+    "en": "explicit",
+    "cn": "adj. 明确的",
+    "tip": "/ɪkˈsplɪsɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w063_slow.mp3",
+    "audio_normal": "cet6_w063_normal.mp3"
+  },
+  {
+    "id": "cet6_w064",
+    "type": "word",
+    "en": "feasibility",
+    "cn": "n. 可行性",
+    "tip": "/ˌfiːzəˈbɪləti/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w064_slow.mp3",
+    "audio_normal": "cet6_w064_normal.mp3"
+  },
+  {
+    "id": "cet6_w065",
+    "type": "word",
+    "en": "fluctuate",
+    "cn": "v. 波动",
+    "tip": "/ˈflʌktʃueɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w065_slow.mp3",
+    "audio_normal": "cet6_w065_normal.mp3"
+  },
+  {
+    "id": "cet6_w066",
+    "type": "word",
+    "en": "formulate",
+    "cn": "v. 制定；表述",
+    "tip": "/ˈfɔːrmjuleɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w066_slow.mp3",
+    "audio_normal": "cet6_w066_normal.mp3"
+  },
+  {
+    "id": "cet6_w067",
+    "type": "word",
+    "en": "hierarchy",
+    "cn": "n. 等级制度",
+    "tip": "/ˈhaɪərɑːrki/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w067_slow.mp3",
+    "audio_normal": "cet6_w067_normal.mp3"
+  },
+  {
+    "id": "cet6_w068",
+    "type": "word",
+    "en": "implicit",
+    "cn": "adj. 含蓄的",
+    "tip": "/ɪmˈplɪsɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w068_slow.mp3",
+    "audio_normal": "cet6_w068_normal.mp3"
+  },
+  {
+    "id": "cet6_w069",
+    "type": "word",
+    "en": "incentive",
+    "cn": "n. 激励",
+    "tip": "/ɪnˈsentɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w069_slow.mp3",
+    "audio_normal": "cet6_w069_normal.mp3"
+  },
+  {
+    "id": "cet6_w070",
+    "type": "word",
+    "en": "indispensable",
+    "cn": "adj. 不可缺少的",
+    "tip": "/ˌɪndɪˈspensəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w070_slow.mp3",
+    "audio_normal": "cet6_w070_normal.mp3"
+  },
+  {
+    "id": "cet6_w071",
+    "type": "word",
+    "en": "justify",
+    "cn": "v. 证明正当",
+    "tip": "/ˈdʒʌstɪfaɪ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w071_slow.mp3",
+    "audio_normal": "cet6_w071_normal.mp3"
+  },
+  {
+    "id": "cet6_w072",
+    "type": "word",
+    "en": "legitimate",
+    "cn": "adj. 合法的；合理的",
+    "tip": "/ləˈɡɪtɪmət/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w072_slow.mp3",
+    "audio_normal": "cet6_w072_normal.mp3"
+  },
+  {
+    "id": "cet6_w073",
+    "type": "word",
+    "en": "mitigate",
+    "cn": "v. 减轻",
+    "tip": "/ˈmɪtɪɡeɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w073_slow.mp3",
+    "audio_normal": "cet6_w073_normal.mp3"
+  },
+  {
+    "id": "cet6_w074",
+    "type": "word",
+    "en": "nuance",
+    "cn": "n. 细微差别",
+    "tip": "/ˈnuːɑːns/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w074_slow.mp3",
+    "audio_normal": "cet6_w074_normal.mp3"
+  },
+  {
+    "id": "cet6_w075",
+    "type": "word",
+    "en": "perception",
+    "cn": "n. 认知",
+    "tip": "/pərˈsepʃən/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w075_slow.mp3",
+    "audio_normal": "cet6_w075_normal.mp3"
+  },
+  {
+    "id": "cet6_w076",
+    "type": "word",
+    "en": "perspective",
+    "cn": "n. 视角",
+    "tip": "/pərˈspektɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w076_slow.mp3",
+    "audio_normal": "cet6_w076_normal.mp3"
+  },
+  {
+    "id": "cet6_w077",
+    "type": "word",
+    "en": "premise",
+    "cn": "n. 前提",
+    "tip": "/prɪˈmaɪz/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w077_slow.mp3",
+    "audio_normal": "cet6_w077_normal.mp3"
+  },
+  {
+    "id": "cet6_w078",
+    "type": "word",
+    "en": "accumulation",
+    "cn": "n. 积累",
+    "tip": "/əˌkjuːmjəˈleɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w078_slow.mp3",
+    "audio_normal": "cet6_w078_normal.mp3"
+  },
+  {
+    "id": "cet6_w079",
+    "type": "word",
+    "en": "advent",
+    "cn": "n. 到来",
+    "tip": "/ˈædvənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w079_slow.mp3",
+    "audio_normal": "cet6_w079_normal.mp3"
+  },
+  {
+    "id": "cet6_w080",
+    "type": "word",
+    "en": "beneficial",
+    "cn": "adj. 有益的",
+    "tip": "/ˌbenɪˈfɪʃl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w080_slow.mp3",
+    "audio_normal": "cet6_w080_normal.mp3"
+  },
+  {
+    "id": "cet6_w081",
+    "type": "word",
+    "en": "collaboration",
+    "cn": "n. 合作",
+    "tip": "/kəˌlæbəˈreɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w081_slow.mp3",
+    "audio_normal": "cet6_w081_normal.mp3"
+  },
+  {
+    "id": "cet6_w082",
+    "type": "word",
+    "en": "compensation",
+    "cn": "n. 补偿",
+    "tip": "/kəmpenˈseɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w082_slow.mp3",
+    "audio_normal": "cet6_w082_normal.mp3"
+  },
+  {
+    "id": "cet6_w083",
+    "type": "word",
+    "en": "comprise",
+    "cn": "v. 包含",
+    "tip": "/kəmˈpraɪz/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w083_slow.mp3",
+    "audio_normal": "cet6_w083_normal.mp3"
+  },
+  {
+    "id": "cet6_w084",
+    "type": "word",
+    "en": "conceive",
+    "cn": "v. 构想",
+    "tip": "/kənˈsiːv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w084_slow.mp3",
+    "audio_normal": "cet6_w084_normal.mp3"
+  },
+  {
+    "id": "cet6_w085",
+    "type": "word",
+    "en": "confront",
+    "cn": "v. 面对",
+    "tip": "/kənˈfrʌnt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w085_slow.mp3",
+    "audio_normal": "cet6_w085_normal.mp3"
+  },
+  {
+    "id": "cet6_w086",
+    "type": "word",
+    "en": "constraint",
+    "cn": "n. 限制",
+    "tip": "/kənˈstreɪnt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w086_slow.mp3",
+    "audio_normal": "cet6_w086_normal.mp3"
+  },
+  {
+    "id": "cet6_w087",
+    "type": "word",
+    "en": "controversy",
+    "cn": "n. 争议",
+    "tip": "/ˈkɑːntrəvɜːrsi/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w087_slow.mp3",
+    "audio_normal": "cet6_w087_normal.mp3"
+  },
+  {
+    "id": "cet6_w088",
+    "type": "word",
+    "en": "crucial",
+    "cn": "adj. 至关重要的",
+    "tip": "/ˈkruːʃl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w088_slow.mp3",
+    "audio_normal": "cet6_w088_normal.mp3"
+  },
+  {
+    "id": "cet6_w089",
+    "type": "word",
+    "en": "cumulative",
+    "cn": "adj. 累积的",
+    "tip": "/ˈkjuːmjələtɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w089_slow.mp3",
+    "audio_normal": "cet6_w089_normal.mp3"
+  },
+  {
+    "id": "cet6_w090",
+    "type": "word",
+    "en": "deficiency",
+    "cn": "n. 缺乏",
+    "tip": "/dɪˈfɪʃnsi/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w090_slow.mp3",
+    "audio_normal": "cet6_w090_normal.mp3"
+  },
+  {
+    "id": "cet6_w091",
+    "type": "word",
+    "en": "devastate",
+    "cn": "v. 破坏",
+    "tip": "/ˈdevəsteɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w091_slow.mp3",
+    "audio_normal": "cet6_w091_normal.mp3"
+  },
+  {
+    "id": "cet6_w092",
+    "type": "word",
+    "en": "disparity",
+    "cn": "n. 差距",
+    "tip": "/dɪˈspærəti/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w092_slow.mp3",
+    "audio_normal": "cet6_w092_normal.mp3"
+  },
+  {
+    "id": "cet6_w093",
+    "type": "word",
+    "en": "diverse",
+    "cn": "adj. 多样的",
+    "tip": "/daɪˈvɜːrs/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w093_slow.mp3",
+    "audio_normal": "cet6_w093_normal.mp3"
+  },
+  {
+    "id": "cet6_w094",
+    "type": "word",
+    "en": "enhancement",
+    "cn": "n. 提升",
+    "tip": "/ɪnˈhænsmənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w094_slow.mp3",
+    "audio_normal": "cet6_w094_normal.mp3"
+  },
+  {
+    "id": "cet6_w095",
+    "type": "word",
+    "en": "ethical",
+    "cn": "adj. 道德的",
+    "tip": "/ˈeθɪkl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w095_slow.mp3",
+    "audio_normal": "cet6_w095_normal.mp3"
+  },
+  {
+    "id": "cet6_w096",
+    "type": "word",
+    "en": "exclusion",
+    "cn": "n. 排斥",
+    "tip": "/ɪkˈskluːʒn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w096_slow.mp3",
+    "audio_normal": "cet6_w096_normal.mp3"
+  },
+  {
+    "id": "cet6_w097",
+    "type": "word",
+    "en": "formulation",
+    "cn": "n. 形成；表述",
+    "tip": "/ˌfɔːrmjuˈleɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w097_slow.mp3",
+    "audio_normal": "cet6_w097_normal.mp3"
+  },
+  {
+    "id": "cet6_w098",
+    "type": "word",
+    "en": "imperative",
+    "cn": "adj. 迫切的；n. 必要的事",
+    "tip": "/ɪmˈperətɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w098_slow.mp3",
+    "audio_normal": "cet6_w098_normal.mp3"
+  },
+  {
+    "id": "cet6_w099",
+    "type": "word",
+    "en": "indicate",
+    "cn": "v. 暗示；表明",
+    "tip": "/ˈɪndɪkeɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w099_slow.mp3",
+    "audio_normal": "cet6_w099_normal.mp3"
+  },
+  {
+    "id": "cet6_w100",
+    "type": "word",
+    "en": "inherent",
+    "cn": "adj. 内在的",
+    "tip": "/ɪnˈhɪrənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w100_slow.mp3",
+    "audio_normal": "cet6_w100_normal.mp3"
+  },
+  {
+    "id": "cet6_w101",
+    "type": "word",
+    "en": "innovation",
+    "cn": "n. 创新",
+    "tip": "/ˌɪnəˈveɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w101_slow.mp3",
+    "audio_normal": "cet6_w101_normal.mp3"
+  },
+  {
+    "id": "cet6_w102",
+    "type": "word",
+    "en": "integrity",
+    "cn": "n. 正直；完整",
+    "tip": "/ɪnˈteɡrəti/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w102_slow.mp3",
+    "audio_normal": "cet6_w102_normal.mp3"
+  },
+  {
+    "id": "cet6_w103",
+    "type": "word",
+    "en": "intervention",
+    "cn": "n. 干预",
+    "tip": "/ˌɪntərˈvenʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w103_slow.mp3",
+    "audio_normal": "cet6_w103_normal.mp3"
+  },
+  {
+    "id": "cet6_w104",
+    "type": "word",
+    "en": "mainstream",
+    "cn": "n. 主流",
+    "tip": "/ˈmeɪnstriːm/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w104_slow.mp3",
+    "audio_normal": "cet6_w104_normal.mp3"
+  },
+  {
+    "id": "cet6_w105",
+    "type": "word",
+    "en": "manipulate",
+    "cn": "v. 操纵",
+    "tip": "/məˈnɪpjuleɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w105_slow.mp3",
+    "audio_normal": "cet6_w105_normal.mp3"
+  },
+  {
+    "id": "cet6_w106",
+    "type": "word",
+    "en": "notion",
+    "cn": "n. 观念",
+    "tip": "/ˈnoʊʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w106_slow.mp3",
+    "audio_normal": "cet6_w106_normal.mp3"
+  },
+  {
+    "id": "cet6_w107",
+    "type": "word",
+    "en": "outcome",
+    "cn": "n. 结果",
+    "tip": "/ˈaʊtkʌm/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w107_slow.mp3",
+    "audio_normal": "cet6_w107_normal.mp3"
+  },
+  {
+    "id": "cet6_w108",
+    "type": "word",
+    "en": "paradox",
+    "cn": "n. 悖论",
+    "tip": "/ˈpærədɑːks/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w108_slow.mp3",
+    "audio_normal": "cet6_w108_normal.mp3"
+  },
+  {
+    "id": "cet6_w109",
+    "type": "word",
+    "en": "plausible",
+    "cn": "adj. 貌似合理的",
+    "tip": "/ˈplɔːzəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w109_slow.mp3",
+    "audio_normal": "cet6_w109_normal.mp3"
+  },
+  {
+    "id": "cet6_w110",
+    "type": "word",
+    "en": "profound",
+    "cn": "adj. 深刻的",
+    "tip": "/prəˈfaʊnd/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w110_slow.mp3",
+    "audio_normal": "cet6_w110_normal.mp3"
+  },
+  {
+    "id": "cet6_w111",
+    "type": "word",
+    "en": "prolong",
+    "cn": "v. 延长",
+    "tip": "/prəˈlɔːŋ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w111_slow.mp3",
+    "audio_normal": "cet6_w111_normal.mp3"
+  },
+  {
+    "id": "cet6_w112",
+    "type": "word",
+    "en": "rationale",
+    "cn": "n. 理由",
+    "tip": "/ˈræʃənɑːl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w112_slow.mp3",
+    "audio_normal": "cet6_w112_normal.mp3"
+  },
+  {
+    "id": "cet6_w113",
+    "type": "word",
+    "en": "reconcile",
+    "cn": "v. 调和",
+    "tip": "/rɪˈkɑːnsaɪl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w113_slow.mp3",
+    "audio_normal": "cet6_w113_normal.mp3"
+  },
+  {
+    "id": "cet6_w114",
+    "type": "word",
+    "en": "reinforce",
+    "cn": "v. 加强",
+    "tip": "/rɪnˈfɔːrs/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w114_slow.mp3",
+    "audio_normal": "cet6_w114_normal.mp3"
+  },
+  {
+    "id": "cet6_w115",
+    "type": "word",
+    "en": "resilience",
+    "cn": "n. 韧性",
+    "tip": "/rɪˈzɪliəns/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w115_slow.mp3",
+    "audio_normal": "cet6_w115_normal.mp3"
+  },
+  {
+    "id": "cet6_w116",
+    "type": "word",
+    "en": "scrutiny",
+    "cn": "n. 仔细审查",
+    "tip": "/ˈskruːtəni/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w116_slow.mp3",
+    "audio_normal": "cet6_w116_normal.mp3"
+  },
+  {
+    "id": "cet6_w117",
+    "type": "word",
+    "en": "subsequent",
+    "cn": "adj. 随后的",
+    "tip": "/ˈsʌbsɪkwənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w117_slow.mp3",
+    "audio_normal": "cet6_w117_normal.mp3"
+  },
+  {
+    "id": "cet6_w118",
+    "type": "word",
+    "en": "tolerance",
+    "cn": "n. 容忍",
+    "tip": "/ˈtɑːlərəns/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w118_slow.mp3",
+    "audio_normal": "cet6_w118_normal.mp3"
+  },
+  {
+    "id": "cet6_w119",
+    "type": "word",
+    "en": "transition",
+    "cn": "n. 过渡",
+    "tip": "/trænˈzɪʃn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w119_slow.mp3",
+    "audio_normal": "cet6_w119_normal.mp3"
+  },
+  {
+    "id": "cet6_w120",
+    "type": "word",
+    "en": "undermine",
+    "cn": "v. 削弱",
+    "tip": "/ˌʌndərˈmaɪn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w120_slow.mp3",
+    "audio_normal": "cet6_w120_normal.mp3"
+  },
+  {
+    "id": "cet6_w121",
+    "type": "word",
+    "en": "vulnerable",
+    "cn": "adj. 脆弱的",
+    "tip": "/ˈvʌlnərəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w121_slow.mp3",
+    "audio_normal": "cet6_w121_normal.mp3"
+  }
 ]

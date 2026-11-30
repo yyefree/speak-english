@@ -1,242 +1,442 @@
 [
- {
-  "id": "grade5_w001",
-  "type": "word",
-  "en": "festival",
-  "cn": "n. 节日",
-  "tip": "/ˈfestɪvl/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w001_slow.mp3",
-  "audio_normal": "grade5_w001_normal.mp3"
- },
- {
-  "id": "grade5_w002",
-  "type": "word",
-  "en": "country",
-  "cn": "n. 国家",
-  "tip": "/ˈkʌntri/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w002_slow.mp3",
-  "audio_normal": "grade5_w002_normal.mp3"
- },
- {
-  "id": "grade5_w003",
-  "type": "word",
-  "en": "visit",
-  "cn": "v. 参观",
-  "tip": "/ˈvɪzɪt/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w003_slow.mp3",
-  "audio_normal": "grade5_w003_normal.mp3"
- },
- {
-  "id": "grade5_w004",
-  "type": "word",
-  "en": "museum",
-  "cn": "n. 博物馆",
-  "tip": "/mjuˈziːəm/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w004_slow.mp3",
-  "audio_normal": "grade5_w004_normal.mp3"
- },
- {
-  "id": "grade5_w005",
-  "type": "word",
-  "en": "weekend",
-  "cn": "n. 周末",
-  "tip": "/ˌwiːkˈend/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w005_slow.mp3",
-  "audio_normal": "grade5_w005_normal.mp3"
- },
- {
-  "id": "grade5_w006",
-  "type": "word",
-  "en": "delicious",
-  "cn": "adj. 美味的",
-  "tip": "/dɪˈlɪʃəs/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w006_slow.mp3",
-  "audio_normal": "grade5_w006_normal.mp3"
- },
- {
-  "id": "grade5_w007",
-  "type": "word",
-  "en": "travel",
-  "cn": "v./n. 旅行",
-  "tip": "/ˈtrævl/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w007_slow.mp3",
-  "audio_normal": "grade5_w007_normal.mp3"
- },
- {
-  "id": "grade5_w008",
-  "type": "word",
-  "en": "ticket",
-  "cn": "n. 票",
-  "tip": "/ˈtɪkɪt/",
-  "grade": "grade5",
-  "audio_slow": "grade5_w008_slow.mp3",
-  "audio_normal": "grade5_w008_normal.mp3"
- },
- {
-  "id": "grade5_w009",
-  "grade": "grade5",
-  "type": "word",
-  "en": "train",
-  "cn": "n. 火车",
-  "tip": "出行方式",
-  "audio_slow": "grade5_w009_slow.mp3",
-  "audio_normal": "grade5_w009_normal.mp3"
- },
- {
-  "id": "grade5_w010",
-  "grade": "grade5",
-  "type": "word",
-  "en": "plane",
-  "cn": "n. 飞机",
-  "tip": "出行方式",
-  "audio_slow": "grade5_w010_slow.mp3",
-  "audio_normal": "grade5_w010_normal.mp3"
- },
- {
-  "id": "grade5_w011",
-  "grade": "grade5",
-  "type": "word",
-  "en": "station",
-  "cn": "n. 车站",
-  "tip": "地点",
-  "audio_slow": "grade5_w011_slow.mp3",
-  "audio_normal": "grade5_w011_normal.mp3"
- },
- {
-  "id": "grade5_w012",
-  "grade": "grade5",
-  "type": "word",
-  "en": "hospital",
-  "cn": "n. 医院",
-  "tip": "地点",
-  "audio_slow": "grade5_w012_slow.mp3",
-  "audio_normal": "grade5_w012_normal.mp3"
- },
- {
-  "id": "grade5_w013",
-  "grade": "grade5",
-  "type": "word",
-  "en": "post office",
-  "cn": "n. 邮局",
-  "tip": "地点",
-  "audio_slow": "grade5_w013_slow.mp3",
-  "audio_normal": "grade5_w013_normal.mp3"
- },
- {
-  "id": "grade5_w014",
-  "grade": "grade5",
-  "type": "word",
-  "en": "restaurant",
-  "cn": "n. 餐馆",
-  "tip": "地点",
-  "audio_slow": "grade5_w014_slow.mp3",
-  "audio_normal": "grade5_w014_normal.mp3"
- },
- {
-  "id": "grade5_w015",
-  "grade": "grade5",
-  "type": "word",
-  "en": "tomato",
-  "cn": "n. 西红柿",
-  "tip": "食物",
-  "audio_slow": "grade5_w015_slow.mp3",
-  "audio_normal": "grade5_w015_normal.mp3"
- },
- {
-  "id": "grade5_w016",
-  "grade": "grade5",
-  "type": "word",
-  "en": "potato",
-  "cn": "n. 土豆",
-  "tip": "食物",
-  "audio_slow": "grade5_w016_slow.mp3",
-  "audio_normal": "grade5_w016_normal.mp3"
- },
- {
-  "id": "grade5_w017",
-  "grade": "grade5",
-  "type": "word",
-  "en": "sweet",
-  "cn": "adj. 甜的",
-  "tip": "味道",
-  "audio_slow": "grade5_w017_slow.mp3",
-  "audio_normal": "grade5_w017_normal.mp3"
- },
- {
-  "id": "grade5_w018",
-  "grade": "grade5",
-  "type": "word",
-  "en": "healthy",
-  "cn": "adj. 健康的",
-  "tip": "健康话题",
-  "audio_slow": "grade5_w018_slow.mp3",
-  "audio_normal": "grade5_w018_normal.mp3"
- },
- {
-  "id": "grade5_w019",
-  "grade": "grade5",
-  "type": "word",
-  "en": "exercise",
-  "cn": "n./v. 锻炼",
-  "tip": "健康话题",
-  "audio_slow": "grade5_w019_slow.mp3",
-  "audio_normal": "grade5_w019_normal.mp3"
- },
- {
-  "id": "grade5_w020",
-  "grade": "grade5",
-  "type": "word",
-  "en": "sometimes",
-  "cn": "adv. 有时",
-  "tip": "频度副词",
-  "audio_slow": "grade5_w020_slow.mp3",
-  "audio_normal": "grade5_w020_normal.mp3"
- },
- {
-  "id": "grade5_w021",
-  "grade": "grade5",
-  "type": "word",
-  "en": "always",
-  "cn": "adv. 总是",
-  "tip": "频度副词",
-  "audio_slow": "grade5_w021_slow.mp3",
-  "audio_normal": "grade5_w021_normal.mp3"
- },
- {
-  "id": "grade5_w022",
-  "grade": "grade5",
-  "type": "word",
-  "en": "never",
-  "cn": "adv. 从不",
-  "tip": "频度副词",
-  "audio_slow": "grade5_w022_slow.mp3",
-  "audio_normal": "grade5_w022_normal.mp3"
- },
- {
-  "id": "grade5_w023",
-  "grade": "grade5",
-  "type": "word",
-  "en": "buy",
-  "cn": "v. 买",
-  "tip": "购物",
-  "audio_slow": "grade5_w023_slow.mp3",
-  "audio_normal": "grade5_w023_normal.mp3"
- },
- {
-  "id": "grade5_w024",
-  "grade": "grade5",
-  "type": "word",
-  "en": "cheap",
-  "cn": "adj. 便宜的",
-  "tip": "购物",
-  "audio_slow": "grade5_w024_slow.mp3",
-  "audio_normal": "grade5_w024_normal.mp3"
- }
+  {
+    "id": "grade5_w001",
+    "type": "word",
+    "en": "festival",
+    "cn": "n. 节日",
+    "tip": "/ˈfestɪvl/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w001_slow.mp3",
+    "audio_normal": "grade5_w001_normal.mp3"
+  },
+  {
+    "id": "grade5_w002",
+    "type": "word",
+    "en": "country",
+    "cn": "n. 国家",
+    "tip": "/ˈkʌntri/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w002_slow.mp3",
+    "audio_normal": "grade5_w002_normal.mp3"
+  },
+  {
+    "id": "grade5_w003",
+    "type": "word",
+    "en": "visit",
+    "cn": "v. 参观",
+    "tip": "/ˈvɪzɪt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w003_slow.mp3",
+    "audio_normal": "grade5_w003_normal.mp3"
+  },
+  {
+    "id": "grade5_w004",
+    "type": "word",
+    "en": "museum",
+    "cn": "n. 博物馆",
+    "tip": "/mjuˈziːəm/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w004_slow.mp3",
+    "audio_normal": "grade5_w004_normal.mp3"
+  },
+  {
+    "id": "grade5_w005",
+    "type": "word",
+    "en": "weekend",
+    "cn": "n. 周末",
+    "tip": "/ˌwiːkˈend/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w005_slow.mp3",
+    "audio_normal": "grade5_w005_normal.mp3"
+  },
+  {
+    "id": "grade5_w006",
+    "type": "word",
+    "en": "delicious",
+    "cn": "adj. 美味的",
+    "tip": "/dɪˈlɪʃəs/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w006_slow.mp3",
+    "audio_normal": "grade5_w006_normal.mp3"
+  },
+  {
+    "id": "grade5_w007",
+    "type": "word",
+    "en": "travel",
+    "cn": "v./n. 旅行",
+    "tip": "/ˈtrævl/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w007_slow.mp3",
+    "audio_normal": "grade5_w007_normal.mp3"
+  },
+  {
+    "id": "grade5_w008",
+    "type": "word",
+    "en": "ticket",
+    "cn": "n. 票",
+    "tip": "/ˈtɪkɪt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w008_slow.mp3",
+    "audio_normal": "grade5_w008_normal.mp3"
+  },
+  {
+    "id": "grade5_w009",
+    "grade": "grade5",
+    "type": "word",
+    "en": "train",
+    "cn": "n. 火车",
+    "tip": "出行方式",
+    "audio_slow": "grade5_w009_slow.mp3",
+    "audio_normal": "grade5_w009_normal.mp3"
+  },
+  {
+    "id": "grade5_w010",
+    "grade": "grade5",
+    "type": "word",
+    "en": "plane",
+    "cn": "n. 飞机",
+    "tip": "出行方式",
+    "audio_slow": "grade5_w010_slow.mp3",
+    "audio_normal": "grade5_w010_normal.mp3"
+  },
+  {
+    "id": "grade5_w011",
+    "grade": "grade5",
+    "type": "word",
+    "en": "station",
+    "cn": "n. 车站",
+    "tip": "地点",
+    "audio_slow": "grade5_w011_slow.mp3",
+    "audio_normal": "grade5_w011_normal.mp3"
+  },
+  {
+    "id": "grade5_w012",
+    "grade": "grade5",
+    "type": "word",
+    "en": "hospital",
+    "cn": "n. 医院",
+    "tip": "地点",
+    "audio_slow": "grade5_w012_slow.mp3",
+    "audio_normal": "grade5_w012_normal.mp3"
+  },
+  {
+    "id": "grade5_w013",
+    "grade": "grade5",
+    "type": "word",
+    "en": "post office",
+    "cn": "n. 邮局",
+    "tip": "地点",
+    "audio_slow": "grade5_w013_slow.mp3",
+    "audio_normal": "grade5_w013_normal.mp3"
+  },
+  {
+    "id": "grade5_w014",
+    "grade": "grade5",
+    "type": "word",
+    "en": "restaurant",
+    "cn": "n. 餐馆",
+    "tip": "地点",
+    "audio_slow": "grade5_w014_slow.mp3",
+    "audio_normal": "grade5_w014_normal.mp3"
+  },
+  {
+    "id": "grade5_w015",
+    "grade": "grade5",
+    "type": "word",
+    "en": "tomato",
+    "cn": "n. 西红柿",
+    "tip": "食物",
+    "audio_slow": "grade5_w015_slow.mp3",
+    "audio_normal": "grade5_w015_normal.mp3"
+  },
+  {
+    "id": "grade5_w016",
+    "grade": "grade5",
+    "type": "word",
+    "en": "potato",
+    "cn": "n. 土豆",
+    "tip": "食物",
+    "audio_slow": "grade5_w016_slow.mp3",
+    "audio_normal": "grade5_w016_normal.mp3"
+  },
+  {
+    "id": "grade5_w017",
+    "grade": "grade5",
+    "type": "word",
+    "en": "sweet",
+    "cn": "adj. 甜的",
+    "tip": "味道",
+    "audio_slow": "grade5_w017_slow.mp3",
+    "audio_normal": "grade5_w017_normal.mp3"
+  },
+  {
+    "id": "grade5_w018",
+    "grade": "grade5",
+    "type": "word",
+    "en": "healthy",
+    "cn": "adj. 健康的",
+    "tip": "健康话题",
+    "audio_slow": "grade5_w018_slow.mp3",
+    "audio_normal": "grade5_w018_normal.mp3"
+  },
+  {
+    "id": "grade5_w019",
+    "grade": "grade5",
+    "type": "word",
+    "en": "exercise",
+    "cn": "n./v. 锻炼",
+    "tip": "健康话题",
+    "audio_slow": "grade5_w019_slow.mp3",
+    "audio_normal": "grade5_w019_normal.mp3"
+  },
+  {
+    "id": "grade5_w020",
+    "grade": "grade5",
+    "type": "word",
+    "en": "sometimes",
+    "cn": "adv. 有时",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w020_slow.mp3",
+    "audio_normal": "grade5_w020_normal.mp3"
+  },
+  {
+    "id": "grade5_w021",
+    "grade": "grade5",
+    "type": "word",
+    "en": "always",
+    "cn": "adv. 总是",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w021_slow.mp3",
+    "audio_normal": "grade5_w021_normal.mp3"
+  },
+  {
+    "id": "grade5_w022",
+    "grade": "grade5",
+    "type": "word",
+    "en": "never",
+    "cn": "adv. 从不",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w022_slow.mp3",
+    "audio_normal": "grade5_w022_normal.mp3"
+  },
+  {
+    "id": "grade5_w023",
+    "grade": "grade5",
+    "type": "word",
+    "en": "buy",
+    "cn": "v. 买",
+    "tip": "购物",
+    "audio_slow": "grade5_w023_slow.mp3",
+    "audio_normal": "grade5_w023_normal.mp3"
+  },
+  {
+    "id": "grade5_w024",
+    "grade": "grade5",
+    "type": "word",
+    "en": "cheap",
+    "cn": "adj. 便宜的",
+    "tip": "购物",
+    "audio_slow": "grade5_w024_slow.mp3",
+    "audio_normal": "grade5_w024_normal.mp3"
+  },
+  {
+    "id": "grade5_w025",
+    "type": "word",
+    "en": "important",
+    "cn": "adj. 重要的",
+    "tip": "/ɪmˈpɔːrtnt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w025_slow.mp3",
+    "audio_normal": "grade5_w025_normal.mp3"
+  },
+  {
+    "id": "grade5_w026",
+    "type": "word",
+    "en": "difficult",
+    "cn": "adj. 困难的",
+    "tip": "/ˈdɪfɪkəlt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w026_slow.mp3",
+    "audio_normal": "grade5_w026_normal.mp3"
+  },
+  {
+    "id": "grade5_w027",
+    "type": "word",
+    "en": "careful",
+    "cn": "adj. 仔细的",
+    "tip": "/ˈkerfl/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w027_slow.mp3",
+    "audio_normal": "grade5_w027_normal.mp3"
+  },
+  {
+    "id": "grade5_w028",
+    "type": "word",
+    "en": "dangerous",
+    "cn": "adj. 危险的",
+    "tip": "/ˈdeɪndʒərəs/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w028_slow.mp3",
+    "audio_normal": "grade5_w028_normal.mp3"
+  },
+  {
+    "id": "grade5_w029",
+    "type": "word",
+    "en": "excited",
+    "cn": "adj. 兴奋的",
+    "tip": "/ɪkˈsaɪtɪd/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w029_slow.mp3",
+    "audio_normal": "grade5_w029_normal.mp3"
+  },
+  {
+    "id": "grade5_w030",
+    "type": "word",
+    "en": "surprised",
+    "cn": "adj. 惊讶的",
+    "tip": "/sərˈpraɪzd/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w030_slow.mp3",
+    "audio_normal": "grade5_w030_normal.mp3"
+  },
+  {
+    "id": "grade5_w031",
+    "type": "word",
+    "en": "remember",
+    "cn": "v. 记得",
+    "tip": "/rɪˈmembər/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w031_slow.mp3",
+    "audio_normal": "grade5_w031_normal.mp3"
+  },
+  {
+    "id": "grade5_w032",
+    "type": "word",
+    "en": "practice",
+    "cn": "v. 练习",
+    "tip": "/ˈpræktɪs/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w032_slow.mp3",
+    "audio_normal": "grade5_w032_normal.mp3"
+  },
+  {
+    "id": "grade5_w033",
+    "type": "word",
+    "en": "improve",
+    "cn": "v. 提高",
+    "tip": "/ɪmˈpruːv/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w033_slow.mp3",
+    "audio_normal": "grade5_w033_normal.mp3"
+  },
+  {
+    "id": "grade5_w034",
+    "type": "word",
+    "en": "prepare",
+    "cn": "v. 准备",
+    "tip": "/prɪˈper/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w034_slow.mp3",
+    "audio_normal": "grade5_w034_normal.mp3"
+  },
+  {
+    "id": "grade5_w035",
+    "type": "word",
+    "en": "decide",
+    "cn": "v. 决定",
+    "tip": "/dɪˈsaɪd/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w035_slow.mp3",
+    "audio_normal": "grade5_w035_normal.mp3"
+  },
+  {
+    "id": "grade5_w036",
+    "type": "word",
+    "en": "describe",
+    "cn": "v. 描述",
+    "tip": "/dɪˈskraɪb/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w036_slow.mp3",
+    "audio_normal": "grade5_w036_normal.mp3"
+  },
+  {
+    "id": "grade5_w037",
+    "type": "word",
+    "en": "protect",
+    "cn": "v. 保护",
+    "tip": "/prəˈtekt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w037_slow.mp3",
+    "audio_normal": "grade5_w037_normal.mp3"
+  },
+  {
+    "id": "grade5_w038",
+    "type": "word",
+    "en": "environment",
+    "cn": "n. 环境",
+    "tip": "/ɪnˈvaɪrənmənt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w038_slow.mp3",
+    "audio_normal": "grade5_w038_normal.mp3"
+  },
+  {
+    "id": "grade5_w039",
+    "type": "word",
+    "en": "volunteer",
+    "cn": "n. 志愿者",
+    "tip": "/ˌvɑːlənˈtɪr/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w039_slow.mp3",
+    "audio_normal": "grade5_w039_normal.mp3"
+  },
+  {
+    "id": "grade5_w040",
+    "type": "word",
+    "en": "competition",
+    "cn": "n. 比赛",
+    "tip": "/ˌkɑːmpəˈtɪʃən/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w040_slow.mp3",
+    "audio_normal": "grade5_w040_normal.mp3"
+  },
+  {
+    "id": "grade5_w041",
+    "type": "word",
+    "en": "knowledge",
+    "cn": "n. 知识",
+    "tip": "/ˈnɑːlɪdʒ/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w041_slow.mp3",
+    "audio_normal": "grade5_w041_normal.mp3"
+  },
+  {
+    "id": "grade5_w042",
+    "type": "word",
+    "en": "experience",
+    "cn": "n. 经历",
+    "tip": "/ɪkˈspɪriəns/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w042_slow.mp3",
+    "audio_normal": "grade5_w042_normal.mp3"
+  },
+  {
+    "id": "grade5_w043",
+    "type": "word",
+    "en": "progress",
+    "cn": "n. 进步",
+    "tip": "/ˈprɑːɡres/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w043_slow.mp3",
+    "audio_normal": "grade5_w043_normal.mp3"
+  },
+  {
+    "id": "grade5_w044",
+    "type": "word",
+    "en": "habit",
+    "cn": "n. 习惯",
+    "tip": "/ˈhæbɪt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w044_slow.mp3",
+    "audio_normal": "grade5_w044_normal.mp3"
+  }
 ]

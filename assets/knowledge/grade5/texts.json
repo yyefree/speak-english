@@ -1,12 +1,42 @@
 [
- {
-  "id": "grade5_t001",
-  "type": "text",
-  "en": "Last weekend, I visited a museum with my family. There were many old things. We had a wonderful time.",
-  "cn": "上周末，我和家人参观了博物馆。那里有很多古老的东西。我们度过了愉快的时光。",
-  "tip": "一般过去时，过去式动词注意",
-  "grade": "grade5",
-  "audio_slow": "grade5_t001_slow.mp3",
-  "audio_normal": "grade5_t001_normal.mp3"
- }
+  {
+    "id": "grade5_t001",
+    "type": "text",
+    "en": "Last weekend, I visited a museum with my family. There were many old things. We had a wonderful time.",
+    "cn": "上周末，我和家人参观了博物馆。那里有很多古老的东西。我们度过了愉快的时光。",
+    "tip": "一般过去时，过去式动词注意",
+    "grade": "grade5",
+    "audio_slow": "grade5_t001_slow.mp3",
+    "audio_normal": "grade5_t001_normal.mp3"
+  },
+  {
+    "id": "grade5_t002",
+    "type": "text",
+    "en": "How I Learn English\nI learn English in three ways. First, I listen to English songs and read after them. Second, I keep a small notebook and write down new words every day. Third, I talk with my classmates in simple English. Little by little, I find English easier and more interesting.",
+    "cn": "我怎样学英语\n我用三种方式学英语。第一，听英文歌并跟着读；第二，准备小本子，每天记下新单词；第三，和同学用简单英语交谈。渐渐地，我发现英语更容易、更有趣了。",
+    "tip": "五年级短文，学习方法",
+    "grade": "grade5",
+    "audio_slow": "grade5_t002_slow.mp3",
+    "audio_normal": "grade5_t002_normal.mp3"
+  },
+  {
+    "id": "grade5_t003",
+    "type": "text",
+    "en": "A Helpful Volunteer\nLast summer, I worked as a volunteer in the community library. I helped children find books and taught them how to read new words. Although I was busy every day, I felt very happy. I learned that helping others is also helping ourselves.",
+    "cn": "热心的志愿者\n去年夏天，我在社区图书馆当志愿者，帮孩子们找书、教他们读新单词。虽然每天很忙，我却很开心。我明白了帮助别人也是帮助自己。",
+    "tip": "五年级短文，志愿服务",
+    "grade": "grade5",
+    "audio_slow": "grade5_t003_slow.mp3",
+    "audio_normal": "grade5_t003_normal.mp3"
+  },
+  {
+    "id": "grade5_t004",
+    "type": "text",
+    "en": "Protect Our Earth\nOur earth is in trouble. Too much rubbish makes rivers and soil dirty. We can do small things to help: use both sides of paper, take a cloth bag when shopping, and turn off the lights when we leave a room. If everyone does a little, the earth will be much better.",
+    "cn": "保护我们的地球\n我们的地球遇到了麻烦，太多垃圾让河流和土壤变脏。我们可以做小事来帮忙：纸两面用、购物带布袋、离开房间关灯。如果每个人都做一点，地球会好很多。",
+    "tip": "五年级短文，环保主题",
+    "grade": "grade5",
+    "audio_slow": "grade5_t004_slow.mp3",
+    "audio_normal": "grade5_t004_normal.mp3"
+  }
 ]

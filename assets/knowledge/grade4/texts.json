@@ -1,12 +1,42 @@
 [
- {
-  "id": "grade4_t001",
-  "type": "text",
-  "en": "This is my school. It is big and beautiful. I have many friends here. We play together every day.",
-  "cn": "这是我的学校。它又大又漂亮。我在这里有很多朋友。我们每天一起玩。",
-  "tip": "介绍学校，一般现在时",
-  "grade": "grade4",
-  "audio_slow": "grade4_t001_slow.mp3",
-  "audio_normal": "grade4_t001_normal.mp3"
- }
+  {
+    "id": "grade4_t001",
+    "type": "text",
+    "en": "This is my school. It is big and beautiful. I have many friends here. We play together every day.",
+    "cn": "这是我的学校。它又大又漂亮。我在这里有很多朋友。我们每天一起玩。",
+    "tip": "介绍学校，一般现在时",
+    "grade": "grade4",
+    "audio_slow": "grade4_t001_slow.mp3",
+    "audio_normal": "grade4_t001_normal.mp3"
+  },
+  {
+    "id": "grade4_t002",
+    "type": "text",
+    "en": "A Busy Weekend\nLast weekend I was very busy. On Saturday morning, I cleaned my room and watered the flowers. In the afternoon, I went shopping with my mother. On Sunday, I visited my grandparents and helped them cook dinner. I was tired but happy.",
+    "cn": "忙碌的周末\n上个周末我很忙。周六上午我打扫房间、给花浇水；下午和妈妈去购物。周日我去看爷爷奶奶，还帮他们做晚饭。我很累但很开心。",
+    "tip": "四年级短文，一般过去时",
+    "grade": "grade4",
+    "audio_slow": "grade4_t002_slow.mp3",
+    "audio_normal": "grade4_t002_normal.mp3"
+  },
+  {
+    "id": "grade4_t003",
+    "type": "text",
+    "en": "My Good Friend\nMy good friend is Tom. He is eleven years old. He is tall and has short hair. He likes playing basketball and reading stories. He is friendly to everyone. We often do homework together.",
+    "cn": "我的好朋友\n我的好朋友是汤姆，他十一岁，个子高，短头发。他喜欢打篮球和读故事。他对每个人都很友好。我们常一起做作业。",
+    "tip": "四年级短文，人物描写",
+    "grade": "grade4",
+    "audio_slow": "grade4_t003_slow.mp3",
+    "audio_normal": "grade4_t003_normal.mp3"
+  },
+  {
+    "id": "grade4_t004",
+    "type": "text",
+    "en": "The Four Seasons\nThere are four seasons in a year. Spring is warm and the flowers are beautiful. Summer is hot, and we can swim. Autumn is cool and the leaves turn yellow. Winter is cold, and we can make snowmen.",
+    "cn": "四季\n一年有四季。春天温暖，花儿很美；夏天炎热，我们可以游泳；秋天凉爽，树叶变黄；冬天寒冷，我们可以堆雪人。",
+    "tip": "四年级短文，季节主题",
+    "grade": "grade4",
+    "audio_slow": "grade4_t004_slow.mp3",
+    "audio_normal": "grade4_t004_normal.mp3"
+  }
 ]

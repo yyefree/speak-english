@@ -1,232 +1,432 @@
 [
- {
-  "id": "grade6_w001",
-  "type": "word",
-  "en": "hobby",
-  "cn": "n. 爱好",
-  "tip": "/ˈhɒbi/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w001_slow.mp3",
-  "audio_normal": "grade6_w001_normal.mp3"
- },
- {
-  "id": "grade6_w002",
-  "type": "word",
-  "en": "collect",
-  "cn": "v. 收集",
-  "tip": "/kəˈlekt/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w002_slow.mp3",
-  "audio_normal": "grade6_w002_normal.mp3"
- },
- {
-  "id": "grade6_w003",
-  "type": "word",
-  "en": "environment",
-  "cn": "n. 环境",
-  "tip": "/ɪnˈvaɪrənmənt/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w003_slow.mp3",
-  "audio_normal": "grade6_w003_normal.mp3"
- },
- {
-  "id": "grade6_w004",
-  "type": "word",
-  "en": "protect",
-  "cn": "v. 保护",
-  "tip": "/prəˈtekt/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w004_slow.mp3",
-  "audio_normal": "grade6_w004_normal.mp3"
- },
- {
-  "id": "grade6_w005",
-  "type": "word",
-  "en": "future",
-  "cn": "n. 未来",
-  "tip": "/ˈfjuːtʃə/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w005_slow.mp3",
-  "audio_normal": "grade6_w005_normal.mp3"
- },
- {
-  "id": "grade6_w006",
-  "type": "word",
-  "en": "plan",
-  "cn": "n./v. 计划",
-  "tip": "/plæn/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w006_slow.mp3",
-  "audio_normal": "grade6_w006_normal.mp3"
- },
- {
-  "id": "grade6_w007",
-  "type": "word",
-  "en": "different",
-  "cn": "adj. 不同的",
-  "tip": "/ˈdɪfrənt/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w007_slow.mp3",
-  "audio_normal": "grade6_w007_normal.mp3"
- },
- {
-  "id": "grade6_w008",
-  "type": "word",
-  "en": "together",
-  "cn": "adv. 一起",
-  "tip": "/təˈɡeðə/",
-  "grade": "grade6",
-  "audio_slow": "grade6_w008_slow.mp3",
-  "audio_normal": "grade6_w008_normal.mp3"
- },
- {
-  "id": "grade6_w010",
-  "grade": "grade6",
-  "type": "word",
-  "en": "dream",
-  "cn": "n. 梦想",
-  "tip": "职业话题",
-  "audio_slow": "grade6_w010_slow.mp3",
-  "audio_normal": "grade6_w010_normal.mp3"
- },
- {
-  "id": "grade6_w011",
-  "grade": "grade6",
-  "type": "word",
-  "en": "engineer",
-  "cn": "n. 工程师",
-  "tip": "职业",
-  "audio_slow": "grade6_w011_slow.mp3",
-  "audio_normal": "grade6_w011_normal.mp3"
- },
- {
-  "id": "grade6_w012",
-  "grade": "grade6",
-  "type": "word",
-  "en": "doctor",
-  "cn": "n. 医生",
-  "tip": "职业",
-  "audio_slow": "grade6_w012_slow.mp3",
-  "audio_normal": "grade6_w012_normal.mp3"
- },
- {
-  "id": "grade6_w013",
-  "grade": "grade6",
-  "type": "word",
-  "en": "save",
-  "cn": "v. 节省；救",
-  "tip": "环保话题",
-  "audio_slow": "grade6_w013_slow.mp3",
-  "audio_normal": "grade6_w013_normal.mp3"
- },
- {
-  "id": "grade6_w014",
-  "grade": "grade6",
-  "type": "word",
-  "en": "recycle",
-  "cn": "v. 回收",
-  "tip": "环保",
-  "audio_slow": "grade6_w014_slow.mp3",
-  "audio_normal": "grade6_w014_normal.mp3"
- },
- {
-  "id": "grade6_w015",
-  "grade": "grade6",
-  "type": "word",
-  "en": "waste",
-  "cn": "v./n. 浪费",
-  "tip": "环保",
-  "audio_slow": "grade6_w015_slow.mp3",
-  "audio_normal": "grade6_w015_normal.mp3"
- },
- {
-  "id": "grade6_w016",
-  "grade": "grade6",
-  "type": "word",
-  "en": "energy",
-  "cn": "n. 能源",
-  "tip": "环保",
-  "audio_slow": "grade6_w016_slow.mp3",
-  "audio_normal": "grade6_w016_normal.mp3"
- },
- {
-  "id": "grade6_w017",
-  "grade": "grade6",
-  "type": "word",
-  "en": "trip",
-  "cn": "n. 旅行",
-  "tip": "旅行话题",
-  "audio_slow": "grade6_w017_slow.mp3",
-  "audio_normal": "grade6_w017_normal.mp3"
- },
- {
-  "id": "grade6_w018",
-  "grade": "grade6",
-  "type": "word",
-  "en": "guide",
-  "cn": "n. 导游；指南",
-  "tip": "旅行",
-  "audio_slow": "grade6_w018_slow.mp3",
-  "audio_normal": "grade6_w018_normal.mp3"
- },
- {
-  "id": "grade6_w019",
-  "grade": "grade6",
-  "type": "word",
-  "en": "camera",
-  "cn": "n. 相机",
-  "tip": "旅行",
-  "audio_slow": "grade6_w019_slow.mp3",
-  "audio_normal": "grade6_w019_normal.mp3"
- },
- {
-  "id": "grade6_w020",
-  "grade": "grade6",
-  "type": "word",
-  "en": "interesting",
-  "cn": "adj. 有趣的",
-  "tip": "评价",
-  "audio_slow": "grade6_w020_slow.mp3",
-  "audio_normal": "grade6_w020_normal.mp3"
- },
- {
-  "id": "grade6_w021",
-  "grade": "grade6",
-  "type": "word",
-  "en": "excited",
-  "cn": "adj. 兴奋的",
-  "tip": "-ed 修饰人",
-  "audio_slow": "grade6_w021_slow.mp3",
-  "audio_normal": "grade6_w021_normal.mp3"
- },
- {
-  "id": "grade6_w022",
-  "grade": "grade6",
-  "type": "word",
-  "en": "worried",
-  "cn": "adj. 担心的",
-  "tip": "-ed 修饰人",
-  "audio_slow": "grade6_w022_slow.mp3",
-  "audio_normal": "grade6_w022_normal.mp3"
- },
- {
-  "id": "grade6_w023",
-  "grade": "grade6",
-  "type": "word",
-  "en": "decide",
-  "cn": "v. 决定",
-  "tip": "decide to do",
-  "audio_slow": "grade6_w023_slow.mp3",
-  "audio_normal": "grade6_w023_normal.mp3"
- },
- {
-  "id": "grade6_w024",
-  "grade": "grade6",
-  "type": "word",
-  "en": "promise",
-  "cn": "v./n. 承诺",
-  "tip": "promise to do",
-  "audio_slow": "grade6_w024_slow.mp3",
-  "audio_normal": "grade6_w024_normal.mp3"
- }
+  {
+    "id": "grade6_w001",
+    "type": "word",
+    "en": "hobby",
+    "cn": "n. 爱好",
+    "tip": "/ˈhɒbi/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w001_slow.mp3",
+    "audio_normal": "grade6_w001_normal.mp3"
+  },
+  {
+    "id": "grade6_w002",
+    "type": "word",
+    "en": "collect",
+    "cn": "v. 收集",
+    "tip": "/kəˈlekt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w002_slow.mp3",
+    "audio_normal": "grade6_w002_normal.mp3"
+  },
+  {
+    "id": "grade6_w003",
+    "type": "word",
+    "en": "environment",
+    "cn": "n. 环境",
+    "tip": "/ɪnˈvaɪrənmənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w003_slow.mp3",
+    "audio_normal": "grade6_w003_normal.mp3"
+  },
+  {
+    "id": "grade6_w004",
+    "type": "word",
+    "en": "protect",
+    "cn": "v. 保护",
+    "tip": "/prəˈtekt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w004_slow.mp3",
+    "audio_normal": "grade6_w004_normal.mp3"
+  },
+  {
+    "id": "grade6_w005",
+    "type": "word",
+    "en": "future",
+    "cn": "n. 未来",
+    "tip": "/ˈfjuːtʃə/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w005_slow.mp3",
+    "audio_normal": "grade6_w005_normal.mp3"
+  },
+  {
+    "id": "grade6_w006",
+    "type": "word",
+    "en": "plan",
+    "cn": "n./v. 计划",
+    "tip": "/plæn/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w006_slow.mp3",
+    "audio_normal": "grade6_w006_normal.mp3"
+  },
+  {
+    "id": "grade6_w007",
+    "type": "word",
+    "en": "different",
+    "cn": "adj. 不同的",
+    "tip": "/ˈdɪfrənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w007_slow.mp3",
+    "audio_normal": "grade6_w007_normal.mp3"
+  },
+  {
+    "id": "grade6_w008",
+    "type": "word",
+    "en": "together",
+    "cn": "adv. 一起",
+    "tip": "/təˈɡeðə/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w008_slow.mp3",
+    "audio_normal": "grade6_w008_normal.mp3"
+  },
+  {
+    "id": "grade6_w010",
+    "grade": "grade6",
+    "type": "word",
+    "en": "dream",
+    "cn": "n. 梦想",
+    "tip": "职业话题",
+    "audio_slow": "grade6_w010_slow.mp3",
+    "audio_normal": "grade6_w010_normal.mp3"
+  },
+  {
+    "id": "grade6_w011",
+    "grade": "grade6",
+    "type": "word",
+    "en": "engineer",
+    "cn": "n. 工程师",
+    "tip": "职业",
+    "audio_slow": "grade6_w011_slow.mp3",
+    "audio_normal": "grade6_w011_normal.mp3"
+  },
+  {
+    "id": "grade6_w012",
+    "grade": "grade6",
+    "type": "word",
+    "en": "doctor",
+    "cn": "n. 医生",
+    "tip": "职业",
+    "audio_slow": "grade6_w012_slow.mp3",
+    "audio_normal": "grade6_w012_normal.mp3"
+  },
+  {
+    "id": "grade6_w013",
+    "grade": "grade6",
+    "type": "word",
+    "en": "save",
+    "cn": "v. 节省；救",
+    "tip": "环保话题",
+    "audio_slow": "grade6_w013_slow.mp3",
+    "audio_normal": "grade6_w013_normal.mp3"
+  },
+  {
+    "id": "grade6_w014",
+    "grade": "grade6",
+    "type": "word",
+    "en": "recycle",
+    "cn": "v. 回收",
+    "tip": "环保",
+    "audio_slow": "grade6_w014_slow.mp3",
+    "audio_normal": "grade6_w014_normal.mp3"
+  },
+  {
+    "id": "grade6_w015",
+    "grade": "grade6",
+    "type": "word",
+    "en": "waste",
+    "cn": "v./n. 浪费",
+    "tip": "环保",
+    "audio_slow": "grade6_w015_slow.mp3",
+    "audio_normal": "grade6_w015_normal.mp3"
+  },
+  {
+    "id": "grade6_w016",
+    "grade": "grade6",
+    "type": "word",
+    "en": "energy",
+    "cn": "n. 能源",
+    "tip": "环保",
+    "audio_slow": "grade6_w016_slow.mp3",
+    "audio_normal": "grade6_w016_normal.mp3"
+  },
+  {
+    "id": "grade6_w017",
+    "grade": "grade6",
+    "type": "word",
+    "en": "trip",
+    "cn": "n. 旅行",
+    "tip": "旅行话题",
+    "audio_slow": "grade6_w017_slow.mp3",
+    "audio_normal": "grade6_w017_normal.mp3"
+  },
+  {
+    "id": "grade6_w018",
+    "grade": "grade6",
+    "type": "word",
+    "en": "guide",
+    "cn": "n. 导游；指南",
+    "tip": "旅行",
+    "audio_slow": "grade6_w018_slow.mp3",
+    "audio_normal": "grade6_w018_normal.mp3"
+  },
+  {
+    "id": "grade6_w019",
+    "grade": "grade6",
+    "type": "word",
+    "en": "camera",
+    "cn": "n. 相机",
+    "tip": "旅行",
+    "audio_slow": "grade6_w019_slow.mp3",
+    "audio_normal": "grade6_w019_normal.mp3"
+  },
+  {
+    "id": "grade6_w020",
+    "grade": "grade6",
+    "type": "word",
+    "en": "interesting",
+    "cn": "adj. 有趣的",
+    "tip": "评价",
+    "audio_slow": "grade6_w020_slow.mp3",
+    "audio_normal": "grade6_w020_normal.mp3"
+  },
+  {
+    "id": "grade6_w021",
+    "grade": "grade6",
+    "type": "word",
+    "en": "excited",
+    "cn": "adj. 兴奋的",
+    "tip": "-ed 修饰人",
+    "audio_slow": "grade6_w021_slow.mp3",
+    "audio_normal": "grade6_w021_normal.mp3"
+  },
+  {
+    "id": "grade6_w022",
+    "grade": "grade6",
+    "type": "word",
+    "en": "worried",
+    "cn": "adj. 担心的",
+    "tip": "-ed 修饰人",
+    "audio_slow": "grade6_w022_slow.mp3",
+    "audio_normal": "grade6_w022_normal.mp3"
+  },
+  {
+    "id": "grade6_w023",
+    "grade": "grade6",
+    "type": "word",
+    "en": "decide",
+    "cn": "v. 决定",
+    "tip": "decide to do",
+    "audio_slow": "grade6_w023_slow.mp3",
+    "audio_normal": "grade6_w023_normal.mp3"
+  },
+  {
+    "id": "grade6_w024",
+    "grade": "grade6",
+    "type": "word",
+    "en": "promise",
+    "cn": "v./n. 承诺",
+    "tip": "promise to do",
+    "audio_slow": "grade6_w024_slow.mp3",
+    "audio_normal": "grade6_w024_normal.mp3"
+  },
+  {
+    "id": "grade6_w025",
+    "type": "word",
+    "en": "achieve",
+    "cn": "v. 实现，达到",
+    "tip": "/əˈtʃiːv/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w025_slow.mp3",
+    "audio_normal": "grade6_w025_normal.mp3"
+  },
+  {
+    "id": "grade6_w026",
+    "type": "word",
+    "en": "provide",
+    "cn": "v. 提供",
+    "tip": "/prəˈvaɪd/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w026_slow.mp3",
+    "audio_normal": "grade6_w026_normal.mp3"
+  },
+  {
+    "id": "grade6_w027",
+    "type": "word",
+    "en": "require",
+    "cn": "v. 需要，要求",
+    "tip": "/rɪˈkwaɪər/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w027_slow.mp3",
+    "audio_normal": "grade6_w027_normal.mp3"
+  },
+  {
+    "id": "grade6_w028",
+    "type": "word",
+    "en": "suggest",
+    "cn": "v. 建议",
+    "tip": "/səˈdʒest/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w028_slow.mp3",
+    "audio_normal": "grade6_w028_normal.mp3"
+  },
+  {
+    "id": "grade6_w029",
+    "type": "word",
+    "en": "imagine",
+    "cn": "v. 想象",
+    "tip": "/ɪˈmædʒɪn/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w029_slow.mp3",
+    "audio_normal": "grade6_w029_normal.mp3"
+  },
+  {
+    "id": "grade6_w030",
+    "type": "word",
+    "en": "express",
+    "cn": "v. 表达",
+    "tip": "/ɪkˈspres/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w030_slow.mp3",
+    "audio_normal": "grade6_w030_normal.mp3"
+  },
+  {
+    "id": "grade6_w031",
+    "type": "word",
+    "en": "support",
+    "cn": "v. 支持",
+    "tip": "/səˈpɔːrt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w031_slow.mp3",
+    "audio_normal": "grade6_w031_normal.mp3"
+  },
+  {
+    "id": "grade6_w032",
+    "type": "word",
+    "en": "encourage",
+    "cn": "v. 鼓励",
+    "tip": "/ɪnˈkɜːrɪdʒ/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w032_slow.mp3",
+    "audio_normal": "grade6_w032_normal.mp3"
+  },
+  {
+    "id": "grade6_w033",
+    "type": "word",
+    "en": "challenge",
+    "cn": "n. 挑战",
+    "tip": "/ˈtʃælɪndʒ/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w033_slow.mp3",
+    "audio_normal": "grade6_w033_normal.mp3"
+  },
+  {
+    "id": "grade6_w034",
+    "type": "word",
+    "en": "opportunity",
+    "cn": "n. 机会",
+    "tip": "/ˌɑːpərˈtuːnəti/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w034_slow.mp3",
+    "audio_normal": "grade6_w034_normal.mp3"
+  },
+  {
+    "id": "grade6_w035",
+    "type": "word",
+    "en": "confidence",
+    "cn": "n. 自信",
+    "tip": "/ˈkɑːnfɪdəns/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w035_slow.mp3",
+    "audio_normal": "grade6_w035_normal.mp3"
+  },
+  {
+    "id": "grade6_w036",
+    "type": "word",
+    "en": "attention",
+    "cn": "n. 注意力",
+    "tip": "/əˈtenʃən/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w036_slow.mp3",
+    "audio_normal": "grade6_w036_normal.mp3"
+  },
+  {
+    "id": "grade6_w037",
+    "type": "word",
+    "en": "pressure",
+    "cn": "n. 压力",
+    "tip": "/ˈpreʃər/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w037_slow.mp3",
+    "audio_normal": "grade6_w037_normal.mp3"
+  },
+  {
+    "id": "grade6_w038",
+    "type": "word",
+    "en": "balance",
+    "cn": "n. 平衡；v. 平衡",
+    "tip": "/ˈbæləns/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w038_slow.mp3",
+    "audio_normal": "grade6_w038_normal.mp3"
+  },
+  {
+    "id": "grade6_w039",
+    "type": "word",
+    "en": "independent",
+    "cn": "adj. 独立的",
+    "tip": "/ˌɪndɪˈpendənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w039_slow.mp3",
+    "audio_normal": "grade6_w039_normal.mp3"
+  },
+  {
+    "id": "grade6_w040",
+    "type": "word",
+    "en": "patient",
+    "cn": "adj. 有耐心的",
+    "tip": "/ˈpeɪʃənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w040_slow.mp3",
+    "audio_normal": "grade6_w040_normal.mp3"
+  },
+  {
+    "id": "grade6_w041",
+    "type": "word",
+    "en": "curious",
+    "cn": "adj. 好奇的",
+    "tip": "/ˈkjʊriəs/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w041_slow.mp3",
+    "audio_normal": "grade6_w041_normal.mp3"
+  },
+  {
+    "id": "grade6_w042",
+    "type": "word",
+    "en": "creative",
+    "cn": "adj. 有创造力的",
+    "tip": "/kriˈeɪtɪv/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w042_slow.mp3",
+    "audio_normal": "grade6_w042_normal.mp3"
+  },
+  {
+    "id": "grade6_w043",
+    "type": "word",
+    "en": "responsible",
+    "cn": "adj. 有责任的",
+    "tip": "/rɪˈspɑːnsəbl/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w043_slow.mp3",
+    "audio_normal": "grade6_w043_normal.mp3"
+  },
+  {
+    "id": "grade6_w044",
+    "type": "word",
+    "en": "valuable",
+    "cn": "adj. 有价值的",
+    "tip": "/ˈvæljuəbl/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w044_slow.mp3",
+    "audio_normal": "grade6_w044_normal.mp3"
+  }
 ]

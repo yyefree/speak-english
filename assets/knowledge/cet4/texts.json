@@ -1,12 +1,52 @@
 [
- {
-  "id": "cet4_t001",
-  "type": "text",
-  "en": "Online learning has become increasingly popular. It provides flexible ways for people to gain knowledge. However, learners need self-discipline to avoid distraction. Therefore, a clear study plan is essential if we want to benefit from this new form of education.",
-  "cn": "在线学习越来越普及，为人们获取知识提供了灵活方式。但学习者需要自律来避免分心。因此，若想从这种新形式的教育中受益，清晰的学习计划是必要的。",
-  "tip": "四级阅读/写作风格",
-  "grade": "cet4",
-  "audio_slow": "cet4_t001_slow.mp3",
-  "audio_normal": "cet4_t001_normal.mp3"
- }
+  {
+    "id": "cet4_t001",
+    "type": "text",
+    "en": "Online learning has become increasingly popular. It provides flexible ways for people to gain knowledge. However, learners need self-discipline to avoid distraction. Therefore, a clear study plan is essential if we want to benefit from this new form of education.",
+    "cn": "在线学习越来越普及，为人们获取知识提供了灵活方式。但学习者需要自律来避免分心。因此，若想从这种新形式的教育中受益，清晰的学习计划是必要的。",
+    "tip": "四级阅读/写作风格",
+    "grade": "cet4",
+    "audio_slow": "cet4_t001_slow.mp3",
+    "audio_normal": "cet4_t001_normal.mp3"
+  },
+  {
+    "id": "cet4_t002",
+    "type": "text",
+    "en": "The Value of Part-time Jobs\nMany college students take part-time jobs. Some believe it wastes study time, but a part-time job also teaches lessons a classroom cannot. Students learn to manage schedules, communicate with customers and handle unexpected problems. The key is balance: a job should support study, not replace it. Used wisely, part-time work is a bridge between campus and society.",
+    "cn": "兼职的价值\n许多大学生做兼职。有人认为这浪费学习时间，但兼职也教给课堂教不了的东西：管理时间、与顾客沟通、处理突发问题。关键是平衡：兼职应支持学习而非取代学习。用得恰当，兼职是校园与社会之间的桥梁。",
+    "tip": "四级短文，观点类",
+    "grade": "cet4",
+    "audio_slow": "cet4_t002_slow.mp3",
+    "audio_normal": "cet4_t002_normal.mp3"
+  },
+  {
+    "id": "cet4_t003",
+    "type": "text",
+    "en": "Why Reading Still Matters in a Digital Age\nShort videos give us quick pleasure, but reading gives us something deeper: the ability to follow a long argument and to see a problem from several sides. In a world of endless notifications, reading is a form of training for attention. It does not make us faster; it makes us steadier.",
+    "cn": "数字时代为何仍需阅读\n短视频带来即时快乐，阅读带来更深的东西：跟随长论证的能力、从多个角度看问题的能力。在通知不断的世界里，阅读是对注意力的训练。它不让我们更快，而让我们更稳。",
+    "tip": "四级短文，议论类",
+    "grade": "cet4",
+    "audio_slow": "cet4_t003_slow.mp3",
+    "audio_normal": "cet4_t003_normal.mp3"
+  },
+  {
+    "id": "cet4_t004",
+    "type": "text",
+    "en": "Learning to Manage Money\nFor many students, college is the first time they handle money alone. A simple budget can prevent trouble. Write down income and spending each week, and set aside a small amount for emergencies. Avoid borrowing to buy things you do not need. Money management is not about being rich; it is about being in control.",
+    "cn": "学会理财\n对许多学生来说，大学是第一次独自管钱。简单的预算能避免麻烦：每周记录收支，留一点应急钱，不要借钱买不需要的东西。理财不是变得富有，而是掌握主动。",
+    "tip": "四级短文，建议类",
+    "grade": "cet4",
+    "audio_slow": "cet4_t004_slow.mp3",
+    "audio_normal": "cet4_t004_normal.mp3"
+  },
+  {
+    "id": "cet4_t005",
+    "type": "text",
+    "en": "Teamwork in the Workplace\nIn the workplace, few tasks are completed alone. Successful teams share a clear goal, honest communication and mutual respect. Problems usually appear when members hide information or avoid responsibility. Good teamwork does not mean everyone thinks the same; it means differences are used well. The best teams argue about ideas, not about people.",
+    "cn": "职场团队合作\n职场上很少能独自完成任务。成功的团队有清晰目标、诚实沟通和相互尊重。当成员隐藏信息或逃避责任时问题就出现了。好的团队合作不是想法一致，而是善用差异。最好的团队争论的是想法，不是人。",
+    "tip": "四级短文，职场类",
+    "grade": "cet4",
+    "audio_slow": "cet4_t005_slow.mp3",
+    "audio_normal": "cet4_t005_normal.mp3"
+  }
 ]

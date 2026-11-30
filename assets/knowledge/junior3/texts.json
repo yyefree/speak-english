@@ -1,12 +1,42 @@
 [
- {
-  "id": "junior3_t001",
-  "type": "text",
-  "en": "As teenagers, we face many challenges. Sometimes we feel stressed because of exams. However, pressure can also push us forward. What we need is a positive attitude and steady effort. Remember: success belongs to those who never give up.",
-  "cn": "作为青少年，我们面对许多挑战。有时会因考试感到压力。然而压力也能推动我们前进。我们需要的是积极的态度和持续的努力。记住：成功属于永不放弃的人。",
-  "tip": "议论文风格，中考作文常见话题",
-  "grade": "junior3",
-  "audio_slow": "junior3_t001_slow.mp3",
-  "audio_normal": "junior3_t001_normal.mp3"
- }
+  {
+    "id": "junior3_t001",
+    "type": "text",
+    "en": "As teenagers, we face many challenges. Sometimes we feel stressed because of exams. However, pressure can also push us forward. What we need is a positive attitude and steady effort. Remember: success belongs to those who never give up.",
+    "cn": "作为青少年，我们面对许多挑战。有时会因考试感到压力。然而压力也能推动我们前进。我们需要的是积极的态度和持续的努力。记住：成功属于永不放弃的人。",
+    "tip": "议论文风格，中考作文常见话题",
+    "grade": "junior3",
+    "audio_slow": "junior3_t001_slow.mp3",
+    "audio_normal": "junior3_t001_normal.mp3"
+  },
+  {
+    "id": "junior3_t002",
+    "type": "text",
+    "en": "Before the Big Exam\nTwo weeks before the big exam, I felt anxious every night. Then my mother suggested a simple plan: study for forty minutes, rest for ten, and sleep before eleven. I followed it and felt calmer day by day. On the exam day, I took a deep breath and told myself, \"I have done my best.\" That was enough.",
+    "cn": "大考前\n大考前两周，我每晚都很焦虑。妈妈建议一个简单计划：学四十分钟、休息十分钟、十一点前睡。我照做了，一天天平静下来。考试那天我深吸一口气，告诉自己“我已经尽力了”，这就够了。",
+    "tip": "初三短文，考试与情绪",
+    "grade": "junior3",
+    "audio_slow": "junior3_t002_slow.mp3",
+    "audio_normal": "junior3_t002_normal.mp3"
+  },
+  {
+    "id": "junior3_t003",
+    "type": "text",
+    "en": "The Value of Failure\nNobody likes failure, but everybody meets it. Failure is not the end of a story; it is a page in it. When we fail, we learn where the problem is. When we succeed, we may not know why. That is why brave people are not afraid to try again. Failure, if we face it honestly, is a teacher.",
+    "cn": "失败的价值\n没人喜欢失败，但谁都会遇到。失败不是故事的结局，而是其中一页。失败时我们知道问题在哪，成功时反而不清楚原因。所以勇敢的人不怕再试一次。若我们诚实面对，失败就是老师。",
+    "tip": "初三短文，议论类",
+    "grade": "junior3",
+    "audio_slow": "junior3_t003_slow.mp3",
+    "audio_normal": "junior3_t003_normal.mp3"
+  },
+  {
+    "id": "junior3_t004",
+    "type": "text",
+    "en": "A Letter About Growing Up\nDear Tom, you asked me how to deal with pressure. Here is my answer. First, tell someone you trust; keeping worries inside makes them heavier. Second, do one small thing you can control, like cleaning your desk. Third, remember that no one is perfect. Growing up is not about being perfect; it is about learning to be yourself.",
+    "cn": "关于成长的回信\n亲爱的汤姆，你问我怎样应对压力。我的答案是：第一，告诉信任的人，把烦恼藏着只会更重；第二，做一件你能控制的小事，比如清理书桌；第三，记住没有人是完美的。成长不是变得完美，而是学会做自己。",
+    "tip": "初三短文，书信体",
+    "grade": "junior3",
+    "audio_slow": "junior3_t004_slow.mp3",
+    "audio_normal": "junior3_t004_normal.mp3"
+  }
 ]

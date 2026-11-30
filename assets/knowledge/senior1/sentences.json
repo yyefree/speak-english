@@ -1,62 +1,322 @@
 [
- {
-  "id": "senior1_s001",
-  "type": "sentence",
-  "en": "We should explore the world with an open mind.",
-  "cn": "我们应以开放的心态探索世界。",
-  "tip": "with + 抽象名词作方式状语",
-  "grade": "senior1",
-  "audio_slow": "senior1_s001_slow.mp3",
-  "audio_normal": "senior1_s001_normal.mp3"
- },
- {
-  "id": "senior1_s002",
-  "type": "sentence",
-  "en": "Every coin has two sides.",
-  "cn": "凡事都有两面。",
-  "tip": "英语谚语，议论文常用",
-  "grade": "senior1",
-  "audio_slow": "senior1_s002_slow.mp3",
-  "audio_normal": "senior1_s002_normal.mp3"
- },
- {
-  "id": "senior1_s003",
-  "type": "sentence",
-  "en": "Traveling broadens our horizons.",
-  "cn": "旅行拓宽我们的视野。",
-  "tip": "broaden horizons 固定搭配",
-  "grade": "senior1",
-  "audio_slow": "senior1_s003_slow.mp3",
-  "audio_normal": "senior1_s003_normal.mp3"
- },
- {
-  "id": "senior1_s004",
-  "type": "sentence",
-  "en": "It is said that practice makes perfect.",
-  "cn": "据说熟能生巧。",
-  "tip": "It is said that 句型",
-  "grade": "senior1",
-  "audio_slow": "senior1_s004_slow.mp3",
-  "audio_normal": "senior1_s004_normal.mp3"
- },
- {
-  "id": "senior1_s005",
-  "type": "sentence",
-  "en": "What matters most is how we face difficulties.",
-  "cn": "最重要的是我们如何面对困难。",
-  "tip": "主语从句 + 表语从句",
-  "grade": "senior1",
-  "audio_slow": "senior1_s005_slow.mp3",
-  "audio_normal": "senior1_s005_normal.mp3"
- },
- {
-  "id": "senior1_s006",
-  "type": "sentence",
-  "en": "Compared with the past, life is much easier.",
-  "cn": "与过去相比，生活容易多了。",
-  "tip": "compared with 作状语",
-  "grade": "senior1",
-  "audio_slow": "senior1_s006_slow.mp3",
-  "audio_normal": "senior1_s006_normal.mp3"
- }
+  {
+    "id": "senior1_s001",
+    "type": "sentence",
+    "en": "We should explore the world with an open mind.",
+    "cn": "我们应以开放的心态探索世界。",
+    "tip": "with + 抽象名词作方式状语",
+    "grade": "senior1",
+    "audio_slow": "senior1_s001_slow.mp3",
+    "audio_normal": "senior1_s001_normal.mp3"
+  },
+  {
+    "id": "senior1_s002",
+    "type": "sentence",
+    "en": "Every coin has two sides.",
+    "cn": "凡事都有两面。",
+    "tip": "英语谚语，议论文常用",
+    "grade": "senior1",
+    "audio_slow": "senior1_s002_slow.mp3",
+    "audio_normal": "senior1_s002_normal.mp3"
+  },
+  {
+    "id": "senior1_s003",
+    "type": "sentence",
+    "en": "Traveling broadens our horizons.",
+    "cn": "旅行拓宽我们的视野。",
+    "tip": "broaden horizons 固定搭配",
+    "grade": "senior1",
+    "audio_slow": "senior1_s003_slow.mp3",
+    "audio_normal": "senior1_s003_normal.mp3"
+  },
+  {
+    "id": "senior1_s004",
+    "type": "sentence",
+    "en": "It is said that practice makes perfect.",
+    "cn": "据说熟能生巧。",
+    "tip": "It is said that 句型",
+    "grade": "senior1",
+    "audio_slow": "senior1_s004_slow.mp3",
+    "audio_normal": "senior1_s004_normal.mp3"
+  },
+  {
+    "id": "senior1_s005",
+    "type": "sentence",
+    "en": "What matters most is how we face difficulties.",
+    "cn": "最重要的是我们如何面对困难。",
+    "tip": "主语从句 + 表语从句",
+    "grade": "senior1",
+    "audio_slow": "senior1_s005_slow.mp3",
+    "audio_normal": "senior1_s005_normal.mp3"
+  },
+  {
+    "id": "senior1_s006",
+    "type": "sentence",
+    "en": "Compared with the past, life is much easier.",
+    "cn": "与过去相比，生活容易多了。",
+    "tip": "compared with 作状语",
+    "grade": "senior1",
+    "audio_slow": "senior1_s006_slow.mp3",
+    "audio_normal": "senior1_s006_normal.mp3"
+  },
+  {
+    "id": "senior1_s007",
+    "type": "sentence",
+    "en": "It takes time to adapt to a new environment.",
+    "cn": "适应新环境需要时间。",
+    "tip": "adapt to",
+    "grade": "senior1",
+    "audio_slow": "senior1_s007_slow.mp3",
+    "audio_normal": "senior1_s007_normal.mp3"
+  },
+  {
+    "id": "senior1_s008",
+    "type": "sentence",
+    "en": "Everyone has the potential to improve.",
+    "cn": "每个人都有进步的潜力。",
+    "tip": "potential 作名词",
+    "grade": "senior1",
+    "audio_slow": "senior1_s008_slow.mp3",
+    "audio_normal": "senior1_s008_normal.mp3"
+  },
+  {
+    "id": "senior1_s009",
+    "type": "sentence",
+    "en": "Practice is essential for acquiring a language.",
+    "cn": "练习是习得语言的关键。",
+    "tip": "be essential for",
+    "grade": "senior1",
+    "audio_slow": "senior1_s009_slow.mp3",
+    "audio_normal": "senior1_s009_normal.mp3"
+  },
+  {
+    "id": "senior1_s010",
+    "type": "sentence",
+    "en": "The report illustrates how fast technology changes.",
+    "cn": "这份报告说明了技术变化有多快。",
+    "tip": "illustrate + 宾语从句",
+    "grade": "senior1",
+    "audio_slow": "senior1_s010_slow.mp3",
+    "audio_normal": "senior1_s010_normal.mp3"
+  },
+  {
+    "id": "senior1_s011",
+    "type": "sentence",
+    "en": "We should assess our progress regularly.",
+    "cn": "我们应该定期评估进步。",
+    "tip": "assess + 名词",
+    "grade": "senior1",
+    "audio_slow": "senior1_s011_slow.mp3",
+    "audio_normal": "senior1_s011_normal.mp3"
+  },
+  {
+    "id": "senior1_s012",
+    "type": "sentence",
+    "en": "Reading contributes to a wider view of the world.",
+    "cn": "阅读有助于拓展视野。",
+    "tip": "contribute to",
+    "grade": "senior1",
+    "audio_slow": "senior1_s012_slow.mp3",
+    "audio_normal": "senior1_s012_normal.mp3"
+  },
+  {
+    "id": "senior1_s013",
+    "type": "sentence",
+    "en": "I tend to forget new words without review.",
+    "cn": "不复习的话我容易忘记新单词。",
+    "tip": "tend to do",
+    "grade": "senior1",
+    "audio_slow": "senior1_s013_slow.mp3",
+    "audio_normal": "senior1_s013_normal.mp3"
+  },
+  {
+    "id": "senior1_s014",
+    "type": "sentence",
+    "en": "It is crucial to maintain a good balance in life.",
+    "cn": "保持生活良好平衡至关重要。",
+    "tip": "It is crucial to do",
+    "grade": "senior1",
+    "audio_slow": "senior1_s014_slow.mp3",
+    "audio_normal": "senior1_s014_normal.mp3"
+  },
+  {
+    "id": "senior1_s015",
+    "type": "sentence",
+    "en": "She committed herself to the research project.",
+    "cn": "她投身于这个研究项目。",
+    "tip": "commit oneself to",
+    "grade": "senior1",
+    "audio_slow": "senior1_s015_slow.mp3",
+    "audio_normal": "senior1_s015_normal.mp3"
+  },
+  {
+    "id": "senior1_s016",
+    "type": "sentence",
+    "en": "The results turned out to be significant.",
+    "cn": "结果证明是显著的。",
+    "tip": "turn out to be",
+    "grade": "senior1",
+    "audio_slow": "senior1_s016_slow.mp3",
+    "audio_normal": "senior1_s016_normal.mp3"
+  },
+  {
+    "id": "senior1_s017",
+    "type": "sentence",
+    "en": "Different people approach problems in different ways.",
+    "cn": "不同的人用不同方法处理问题。",
+    "tip": "approach 作动词 + 宾语",
+    "grade": "senior1",
+    "audio_slow": "senior1_s017_slow.mp3",
+    "audio_normal": "senior1_s017_normal.mp3"
+  },
+  {
+    "id": "senior1_s018",
+    "type": "sentence",
+    "en": "We need sufficient evidence before drawing a conclusion.",
+    "cn": "下结论前我们需要足够的证据。",
+    "tip": "before + doing",
+    "grade": "senior1",
+    "audio_slow": "senior1_s018_slow.mp3",
+    "audio_normal": "senior1_s018_normal.mp3"
+  },
+  {
+    "id": "senior1_s019",
+    "type": "sentence",
+    "en": "His words demonstrated his confidence.",
+    "cn": "他的话体现了他的自信。",
+    "tip": "demonstrate + 名词",
+    "grade": "senior1",
+    "audio_slow": "senior1_s019_slow.mp3",
+    "audio_normal": "senior1_s019_normal.mp3"
+  },
+  {
+    "id": "senior1_s020",
+    "type": "sentence",
+    "en": "Try to distinguish facts from opinions.",
+    "cn": "试着把事实和观点区分开。",
+    "tip": "distinguish A from B",
+    "grade": "senior1",
+    "audio_slow": "senior1_s020_slow.mp3",
+    "audio_normal": "senior1_s020_normal.mp3"
+  },
+  {
+    "id": "senior1_s021",
+    "type": "sentence",
+    "en": "What impressed me most was his honesty.",
+    "cn": "最让我印象深刻的是他的诚实。",
+    "tip": "what 引导主语从句",
+    "grade": "senior1",
+    "audio_slow": "senior1_s021_slow.mp3",
+    "audio_normal": "senior1_s021_normal.mp3"
+  },
+  {
+    "id": "senior1_s022",
+    "type": "sentence",
+    "en": "Only when we lose something do we realize its value.",
+    "cn": "只有在失去时我们才意识到其价值。",
+    "tip": "only 置句首引起倒装",
+    "grade": "senior1",
+    "audio_slow": "senior1_s022_slow.mp3",
+    "audio_normal": "senior1_s022_normal.mp3"
+  },
+  {
+    "id": "senior1_s023",
+    "type": "sentence",
+    "en": "There is no doubt that hard work leads to progress.",
+    "cn": "毫无疑问，努力带来进步。",
+    "tip": "there is no doubt that",
+    "grade": "senior1",
+    "audio_slow": "senior1_s023_slow.mp3",
+    "audio_normal": "senior1_s023_normal.mp3"
+  },
+  {
+    "id": "senior1_s024",
+    "type": "sentence",
+    "en": "He is the very person who helped me out.",
+    "cn": "他正是帮我脱困的人。",
+    "tip": "who 引导定语从句",
+    "grade": "senior1",
+    "audio_slow": "senior1_s024_slow.mp3",
+    "audio_normal": "senior1_s024_normal.mp3"
+  },
+  {
+    "id": "senior1_s025",
+    "type": "sentence",
+    "en": "No matter how hard it is, I will not give up.",
+    "cn": "无论多难，我都不会放弃。",
+    "tip": "no matter how 让步状语",
+    "grade": "senior1",
+    "audio_slow": "senior1_s025_slow.mp3",
+    "audio_normal": "senior1_s025_normal.mp3"
+  },
+  {
+    "id": "senior1_s026",
+    "type": "sentence",
+    "en": "It is high time that we took action.",
+    "cn": "我们该采取行动了。",
+    "tip": "It is high time that + 过去式",
+    "grade": "senior1",
+    "audio_slow": "senior1_s026_slow.mp3",
+    "audio_normal": "senior1_s026_normal.mp3"
+  },
+  {
+    "id": "senior1_s027",
+    "type": "sentence",
+    "en": "I would appreciate it if you could reply soon.",
+    "cn": "如果你能尽快回复，我将不胜感激。",
+    "tip": "appreciate it if 从句",
+    "grade": "senior1",
+    "audio_slow": "senior1_s027_slow.mp3",
+    "audio_normal": "senior1_s027_normal.mp3"
+  },
+  {
+    "id": "senior1_s028",
+    "type": "sentence",
+    "en": "The reason why he failed is that he was overconfident.",
+    "cn": "他失败的原因是他过于自信。",
+    "tip": "the reason why ... is that",
+    "grade": "senior1",
+    "audio_slow": "senior1_s028_slow.mp3",
+    "audio_normal": "senior1_s028_normal.mp3"
+  },
+  {
+    "id": "senior1_s029",
+    "type": "sentence",
+    "en": "Not until he apologized did she forgive him.",
+    "cn": "直到他道歉她才原谅他。",
+    "tip": "not until 倒装",
+    "grade": "senior1",
+    "audio_slow": "senior1_s029_slow.mp3",
+    "audio_normal": "senior1_s029_normal.mp3"
+  },
+  {
+    "id": "senior1_s030",
+    "type": "sentence",
+    "en": "Compared with reading, listening seems easier.",
+    "cn": "与阅读相比，听力似乎更容易。",
+    "tip": "compared with",
+    "grade": "senior1",
+    "audio_slow": "senior1_s030_slow.mp3",
+    "audio_normal": "senior1_s030_normal.mp3"
+  },
+  {
+    "id": "senior1_s031",
+    "type": "sentence",
+    "en": "Whatever you decide, I will support you.",
+    "cn": "无论你决定什么，我都支持你。",
+    "tip": "whatever 引导让步",
+    "grade": "senior1",
+    "audio_slow": "senior1_s031_slow.mp3",
+    "audio_normal": "senior1_s031_normal.mp3"
+  },
+  {
+    "id": "senior1_s032",
+    "type": "sentence",
+    "en": "Hardly had he sat down when the bell rang.",
+    "cn": "他刚坐下铃就响了。",
+    "tip": "hardly ... when 倒装",
+    "grade": "senior1",
+    "audio_slow": "senior1_s032_slow.mp3",
+    "audio_normal": "senior1_s032_normal.mp3"
+  }
 ]

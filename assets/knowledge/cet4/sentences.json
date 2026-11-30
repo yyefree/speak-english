@@ -1,62 +1,362 @@
 [
- {
-  "id": "cet4_s001",
-  "type": "sentence",
-  "en": "We need adequate time to analyze this problem.",
-  "cn": "我们需要充足的时间分析这个问题。",
-  "tip": "adequate 修饰不可数名词",
-  "grade": "cet4",
-  "audio_slow": "cet4_s001_slow.mp3",
-  "audio_normal": "cet4_s001_normal.mp3"
- },
- {
-  "id": "cet4_s002",
-  "type": "sentence",
-  "en": "Online learning provides flexible ways to gain knowledge.",
-  "cn": "在线学习提供灵活的知识获取方式。",
-  "tip": "way to do sth. 不定式作定语",
-  "grade": "cet4",
-  "audio_slow": "cet4_s002_slow.mp3",
-  "audio_normal": "cet4_s002_normal.mp3"
- },
- {
-  "id": "cet4_s003",
-  "type": "sentence",
-  "en": "It is widely acknowledged that education matters.",
-  "cn": "人们普遍认为教育很重要。",
-  "tip": "It is acknowledged that 句型",
-  "grade": "cet4",
-  "audio_slow": "cet4_s003_slow.mp3",
-  "audio_normal": "cet4_s003_normal.mp3"
- },
- {
-  "id": "cet4_s004",
-  "type": "sentence",
-  "en": "The policy has a significant impact on young people.",
-  "cn": "这项政策对年轻人有显著影响。",
-  "tip": "have an impact on",
-  "grade": "cet4",
-  "audio_slow": "cet4_s004_slow.mp3",
-  "audio_normal": "cet4_s004_normal.mp3"
- },
- {
-  "id": "cet4_s005",
-  "type": "sentence",
-  "en": "Students are encouraged to participate in social activities.",
-  "cn": "鼓励学生参与社会活动。",
-  "tip": "be encouraged to do",
-  "grade": "cet4",
-  "audio_slow": "cet4_s005_slow.mp3",
-  "audio_normal": "cet4_s005_normal.mp3"
- },
- {
-  "id": "cet4_s006",
-  "type": "sentence",
-  "en": "Never abandon your dreams even when facing difficulties.",
-  "cn": "即使面对困难也不要放弃梦想。",
-  "tip": "even when 引导让步状语",
-  "grade": "cet4",
-  "audio_slow": "cet4_s006_slow.mp3",
-  "audio_normal": "cet4_s006_normal.mp3"
- }
+  {
+    "id": "cet4_s001",
+    "type": "sentence",
+    "en": "We need adequate time to analyze this problem.",
+    "cn": "我们需要充足的时间分析这个问题。",
+    "tip": "adequate 修饰不可数名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s001_slow.mp3",
+    "audio_normal": "cet4_s001_normal.mp3"
+  },
+  {
+    "id": "cet4_s002",
+    "type": "sentence",
+    "en": "Online learning provides flexible ways to gain knowledge.",
+    "cn": "在线学习提供灵活的知识获取方式。",
+    "tip": "way to do sth. 不定式作定语",
+    "grade": "cet4",
+    "audio_slow": "cet4_s002_slow.mp3",
+    "audio_normal": "cet4_s002_normal.mp3"
+  },
+  {
+    "id": "cet4_s003",
+    "type": "sentence",
+    "en": "It is widely acknowledged that education matters.",
+    "cn": "人们普遍认为教育很重要。",
+    "tip": "It is acknowledged that 句型",
+    "grade": "cet4",
+    "audio_slow": "cet4_s003_slow.mp3",
+    "audio_normal": "cet4_s003_normal.mp3"
+  },
+  {
+    "id": "cet4_s004",
+    "type": "sentence",
+    "en": "The policy has a significant impact on young people.",
+    "cn": "这项政策对年轻人有显著影响。",
+    "tip": "have an impact on",
+    "grade": "cet4",
+    "audio_slow": "cet4_s004_slow.mp3",
+    "audio_normal": "cet4_s004_normal.mp3"
+  },
+  {
+    "id": "cet4_s005",
+    "type": "sentence",
+    "en": "Students are encouraged to participate in social activities.",
+    "cn": "鼓励学生参与社会活动。",
+    "tip": "be encouraged to do",
+    "grade": "cet4",
+    "audio_slow": "cet4_s005_slow.mp3",
+    "audio_normal": "cet4_s005_normal.mp3"
+  },
+  {
+    "id": "cet4_s006",
+    "type": "sentence",
+    "en": "Never abandon your dreams even when facing difficulties.",
+    "cn": "即使面对困难也不要放弃梦想。",
+    "tip": "even when 引导让步状语",
+    "grade": "cet4",
+    "audio_slow": "cet4_s006_slow.mp3",
+    "audio_normal": "cet4_s006_normal.mp3"
+  },
+  {
+    "id": "cet4_s007",
+    "type": "sentence",
+    "en": "Universities have expanded their online courses in recent years.",
+    "cn": "近年来高校扩大了在线课程规模。",
+    "tip": "现在完成时",
+    "grade": "cet4",
+    "audio_slow": "cet4_s007_slow.mp3",
+    "audio_normal": "cet4_s007_normal.mp3"
+  },
+  {
+    "id": "cet4_s008",
+    "type": "sentence",
+    "en": "The survey indicates that most students prefer flexible schedules.",
+    "cn": "调查表明多数学生喜欢灵活的时间安排。",
+    "tip": "indicate that 从句",
+    "grade": "cet4",
+    "audio_slow": "cet4_s008_slow.mp3",
+    "audio_normal": "cet4_s008_normal.mp3"
+  },
+  {
+    "id": "cet4_s009",
+    "type": "sentence",
+    "en": "It is essential to maintain a healthy work-life balance.",
+    "cn": "保持工作与生活的健康平衡很必要。",
+    "tip": "It is + adj + to do",
+    "grade": "cet4",
+    "audio_slow": "cet4_s009_slow.mp3",
+    "audio_normal": "cet4_s009_normal.mp3"
+  },
+  {
+    "id": "cet4_s010",
+    "type": "sentence",
+    "en": "Students should participate actively in classroom discussions.",
+    "cn": "学生应积极参与课堂讨论。",
+    "tip": "participate in",
+    "grade": "cet4",
+    "audio_slow": "cet4_s010_slow.mp3",
+    "audio_normal": "cet4_s010_normal.mp3"
+  },
+  {
+    "id": "cet4_s011",
+    "type": "sentence",
+    "en": "The new policy aims to reduce plastic consumption.",
+    "cn": "新政策旨在减少塑料消耗。",
+    "tip": "aim to do",
+    "grade": "cet4",
+    "audio_slow": "cet4_s011_slow.mp3",
+    "audio_normal": "cet4_s011_normal.mp3"
+  },
+  {
+    "id": "cet4_s012",
+    "type": "sentence",
+    "en": "Researchers conducted a series of experiments to confirm the result.",
+    "cn": "为了确认结果，研究者做了一系列实验。",
+    "tip": "to 表目的",
+    "grade": "cet4",
+    "audio_slow": "cet4_s012_slow.mp3",
+    "audio_normal": "cet4_s012_normal.mp3"
+  },
+  {
+    "id": "cet4_s013",
+    "type": "sentence",
+    "en": "Good communication skills are fundamental to career success.",
+    "cn": "良好的沟通能力是职业成功的基础。",
+    "tip": "be fundamental to",
+    "grade": "cet4",
+    "audio_slow": "cet4_s013_slow.mp3",
+    "audio_normal": "cet4_s013_normal.mp3"
+  },
+  {
+    "id": "cet4_s014",
+    "type": "sentence",
+    "en": "We should adopt a positive attitude toward challenges.",
+    "cn": "我们应以积极态度面对挑战。",
+    "tip": "adopt + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s014_slow.mp3",
+    "audio_normal": "cet4_s014_normal.mp3"
+  },
+  {
+    "id": "cet4_s015",
+    "type": "sentence",
+    "en": "Online shopping has changed the way people consume.",
+    "cn": "网购改变了人们消费的方式。",
+    "tip": "the way + 定语从句",
+    "grade": "cet4",
+    "audio_slow": "cet4_s015_slow.mp3",
+    "audio_normal": "cet4_s015_normal.mp3"
+  },
+  {
+    "id": "cet4_s016",
+    "type": "sentence",
+    "en": "The company has established a new training program for graduates.",
+    "cn": "公司为毕业生建立了新的培训项目。",
+    "tip": "establish + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s016_slow.mp3",
+    "audio_normal": "cet4_s016_normal.mp3"
+  },
+  {
+    "id": "cet4_s017",
+    "type": "sentence",
+    "en": "Attendance is required; absence must be justified.",
+    "cn": "必须出勤，缺勤需说明理由。",
+    "tip": "must be + 过去分词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s017_slow.mp3",
+    "audio_normal": "cet4_s017_normal.mp3"
+  },
+  {
+    "id": "cet4_s018",
+    "type": "sentence",
+    "en": "This report illustrates the impact of digital technology on education.",
+    "cn": "这份报告说明了数字技术对教育的影响。",
+    "tip": "impact on",
+    "grade": "cet4",
+    "audio_slow": "cet4_s018_slow.mp3",
+    "audio_normal": "cet4_s018_normal.mp3"
+  },
+  {
+    "id": "cet4_s019",
+    "type": "sentence",
+    "en": "Many graduates are willing to work in small cities for lower living costs.",
+    "cn": "许多毕业生愿去小城市工作，因为生活成本低。",
+    "tip": "for + 名词 表原因",
+    "grade": "cet4",
+    "audio_slow": "cet4_s019_slow.mp3",
+    "audio_normal": "cet4_s019_normal.mp3"
+  },
+  {
+    "id": "cet4_s020",
+    "type": "sentence",
+    "en": "We must identify the problem before proposing solutions.",
+    "cn": "提方案前必须找出问题。",
+    "tip": "before + doing",
+    "grade": "cet4",
+    "audio_slow": "cet4_s020_slow.mp3",
+    "audio_normal": "cet4_s020_normal.mp3"
+  },
+  {
+    "id": "cet4_s021",
+    "type": "sentence",
+    "en": "No one can guarantee that a plan will work perfectly.",
+    "cn": "没人能保证计划一定完美运行。",
+    "tip": "guarantee that 从句",
+    "grade": "cet4",
+    "audio_slow": "cet4_s021_slow.mp3",
+    "audio_normal": "cet4_s021_normal.mp3"
+  },
+  {
+    "id": "cet4_s022",
+    "type": "sentence",
+    "en": "The campus provides various facilities for students.",
+    "cn": "校园为学生提供各种设施。",
+    "tip": "provide sth for sb",
+    "grade": "cet4",
+    "audio_slow": "cet4_s022_slow.mp3",
+    "audio_normal": "cet4_s022_normal.mp3"
+  },
+  {
+    "id": "cet4_s023",
+    "type": "sentence",
+    "en": "The survey suggests that reading habits vary by age.",
+    "cn": "调查表明阅读习惯因年龄而异。",
+    "tip": "suggest that 从句",
+    "grade": "cet4",
+    "audio_slow": "cet4_s023_slow.mp3",
+    "audio_normal": "cet4_s023_normal.mp3"
+  },
+  {
+    "id": "cet4_s024",
+    "type": "sentence",
+    "en": "Students are required to submit the form before Friday.",
+    "cn": "学生须在周五前提交表格。",
+    "tip": "be required to do",
+    "grade": "cet4",
+    "audio_slow": "cet4_s024_slow.mp3",
+    "audio_normal": "cet4_s024_normal.mp3"
+  },
+  {
+    "id": "cet4_s025",
+    "type": "sentence",
+    "en": "This technique is widely applied in modern medicine.",
+    "cn": "这项技术在现代医学中广泛应用。",
+    "tip": "be applied in",
+    "grade": "cet4",
+    "audio_slow": "cet4_s025_slow.mp3",
+    "audio_normal": "cet4_s025_normal.mp3"
+  },
+  {
+    "id": "cet4_s026",
+    "type": "sentence",
+    "en": "We must sustain our efforts rather than rely on luck.",
+    "cn": "我们必须保持努力而不是依赖运气。",
+    "tip": "rather than",
+    "grade": "cet4",
+    "audio_slow": "cet4_s026_slow.mp3",
+    "audio_normal": "cet4_s026_normal.mp3"
+  },
+  {
+    "id": "cet4_s027",
+    "type": "sentence",
+    "en": "Public welfare should be a priority of urban planning.",
+    "cn": "公共福利应是城市规划的优先事项。",
+    "tip": "priority 作表语",
+    "grade": "cet4",
+    "audio_slow": "cet4_s027_slow.mp3",
+    "audio_normal": "cet4_s027_normal.mp3"
+  },
+  {
+    "id": "cet4_s028",
+    "type": "sentence",
+    "en": "Virtual communication cannot fully replace face-to-face contact.",
+    "cn": "虚拟交流无法完全代替面对面接触。",
+    "tip": "replace + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s028_slow.mp3",
+    "audio_normal": "cet4_s028_normal.mp3"
+  },
+  {
+    "id": "cet4_s029",
+    "type": "sentence",
+    "en": "Reliable information is the basis of any sound decision.",
+    "cn": "可靠信息是任何明智决策的基础。",
+    "tip": "the basis of",
+    "grade": "cet4",
+    "audio_slow": "cet4_s029_slow.mp3",
+    "audio_normal": "cet4_s029_normal.mp3"
+  },
+  {
+    "id": "cet4_s030",
+    "type": "sentence",
+    "en": "The museum restricts the number of visitors each hour.",
+    "cn": "博物馆限制每小时参观人数。",
+    "tip": "restrict + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s030_slow.mp3",
+    "audio_normal": "cet4_s030_normal.mp3"
+  },
+  {
+    "id": "cet4_s031",
+    "type": "sentence",
+    "en": "He responded to criticism with patience.",
+    "cn": "他以耐心回应批评。",
+    "tip": "respond to",
+    "grade": "cet4",
+    "audio_slow": "cet4_s031_slow.mp3",
+    "audio_normal": "cet4_s031_normal.mp3"
+  },
+  {
+    "id": "cet4_s032",
+    "type": "sentence",
+    "en": "Jobs in the digital sector continue to expand rapidly.",
+    "cn": "数字行业的工作岗位继续快速扩张。",
+    "tip": "continue to do",
+    "grade": "cet4",
+    "audio_slow": "cet4_s032_slow.mp3",
+    "audio_normal": "cet4_s032_normal.mp3"
+  },
+  {
+    "id": "cet4_s033",
+    "type": "sentence",
+    "en": "The data reveal a growing gap between income groups.",
+    "cn": "数据揭示了收入群体之间不断扩大的差距。",
+    "tip": "reveal + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s033_slow.mp3",
+    "audio_normal": "cet4_s033_normal.mp3"
+  },
+  {
+    "id": "cet4_s034",
+    "type": "sentence",
+    "en": "Do not reject an idea simply because it is new.",
+    "cn": "不要仅仅因为想法新就拒绝它。",
+    "tip": "simply because",
+    "grade": "cet4",
+    "audio_slow": "cet4_s034_slow.mp3",
+    "audio_normal": "cet4_s034_normal.mp3"
+  },
+  {
+    "id": "cet4_s035",
+    "type": "sentence",
+    "en": "You should revise your plan according to the feedback.",
+    "cn": "你应根据反馈修改计划。",
+    "tip": "according to",
+    "grade": "cet4",
+    "audio_slow": "cet4_s035_slow.mp3",
+    "audio_normal": "cet4_s035_normal.mp3"
+  },
+  {
+    "id": "cet4_s036",
+    "type": "sentence",
+    "en": "The company withdrew the product after complaints.",
+    "cn": "收到投诉后公司撤回了该产品。",
+    "tip": "withdraw + 名词",
+    "grade": "cet4",
+    "audio_slow": "cet4_s036_slow.mp3",
+    "audio_normal": "cet4_s036_normal.mp3"
+  }
 ]

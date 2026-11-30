@@ -1,12 +1,42 @@
 [
- {
-  "id": "senior3_t001",
-  "type": "text",
-  "en": "Life is a journey rather than a destination. What truly matters is not the result, but the courage and effort we put in along the way. Setbacks are inevitable, yet they make us resilient. As long as we keep moving forward, every step counts.",
-  "cn": "人生是旅程而非终点。真正重要的不是结果，而是一路上付出的勇气与努力。挫折不可避免，却让我们更有韧性。只要一直向前，每一步都算数。",
-  "tip": "高考读后续写/演讲稿风格",
-  "grade": "senior3",
-  "audio_slow": "senior3_t001_slow.mp3",
-  "audio_normal": "senior3_t001_normal.mp3"
- }
+  {
+    "id": "senior3_t001",
+    "type": "text",
+    "en": "Life is a journey rather than a destination. What truly matters is not the result, but the courage and effort we put in along the way. Setbacks are inevitable, yet they make us resilient. As long as we keep moving forward, every step counts.",
+    "cn": "人生是旅程而非终点。真正重要的不是结果，而是一路上付出的勇气与努力。挫折不可避免，却让我们更有韧性。只要一直向前，每一步都算数。",
+    "tip": "高考读后续写/演讲稿风格",
+    "grade": "senior3",
+    "audio_slow": "senior3_t001_slow.mp3",
+    "audio_normal": "senior3_t001_normal.mp3"
+  },
+  {
+    "id": "senior3_t002",
+    "type": "text",
+    "en": "Reading and Thinking\nInformation is abundant today, but attention is scarce. We scroll through dozens of headlines and remember none of them. Reading carefully is therefore an act of resistance. It demands that we stop, think and question. A student who reads slowly but thinks deeply will always go further than one who reads fast and thinks little. Speed is not wisdom.",
+    "cn": "阅读与思考\n今天信息丰富，注意力却稀缺。我们刷过几十条标题，一条也没记住。因此，认真阅读是一种抵抗，它要求我们停下来、思考、质疑。读得慢但想得深的学生，永远比读得快想得少的人走得更远。速度不等于智慧。",
+    "tip": "高三短文，议论类",
+    "grade": "senior3",
+    "audio_slow": "senior3_t002_slow.mp3",
+    "audio_normal": "senior3_t002_normal.mp3"
+  },
+  {
+    "id": "senior3_t003",
+    "type": "text",
+    "en": "The Road Not Taken\nEvery choice closes some doors and opens others. Last year I chose to study science instead of art, although drawing was my favorite thing. Sometimes I wonder what the other road looked like. But wondering is not regretting. The road I took taught me patience, logic and a new way of seeing. Perhaps that is all any road can give.",
+    "cn": "未选择的路\n每个选择都关上一些门、打开另一些门。去年我选择理科而非美术，尽管画画是我最喜欢的事。有时我想另一条路是什么样子。但想象不等于后悔。我走的这条路教会我耐心、逻辑和新的观察方式。也许这就是任何一条路能给予的全部。",
+    "tip": "高三短文，叙事与感悟",
+    "grade": "senior3",
+    "audio_slow": "senior3_t003_slow.mp3",
+    "audio_normal": "senior3_t003_normal.mp3"
+  },
+  {
+    "id": "senior3_t004",
+    "type": "text",
+    "en": "What Makes a Good Citizen\nA good citizen does not only obey laws; he also cares about others. He keeps the street clean because it belongs to everyone. He speaks up when something is unfair, but he listens first. He knows that rights come with responsibilities. Citizenship is not a title given at birth; it is something we practice every day.",
+    "cn": "怎样做合格公民\n好公民不只守法，也关心他人。他把街道保持干净，因为它属于所有人。遇到不公他发声，但会先倾听。他知道权利伴随着责任。公民身份不是出生时获得的头衔，而是每天在实践的事情。",
+    "tip": "高三短文，议论文",
+    "grade": "senior3",
+    "audio_slow": "senior3_t004_slow.mp3",
+    "audio_normal": "senior3_t004_normal.mp3"
+  }
 ]

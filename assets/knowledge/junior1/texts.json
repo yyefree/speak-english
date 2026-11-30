@@ -1,12 +1,42 @@
 [
- {
-  "id": "junior1_t001",
-  "type": "text",
-  "en": "Hello, I am Li Ming. I am a middle school student. I get up at six thirty every morning. I go to school by bike. My favorite subject is English, because it is interesting. After school, I often read books in the library.",
-  "cn": "你好，我是李明。我是一名中学生。我每天早上六点半起床。我骑自行车上学。我最喜欢的科目是英语，因为它很有趣。放学后，我经常在图书馆读书。",
-  "tip": "自我介绍 + 日常作息",
-  "grade": "junior1",
-  "audio_slow": "junior1_t001_slow.mp3",
-  "audio_normal": "junior1_t001_normal.mp3"
- }
+  {
+    "id": "junior1_t001",
+    "type": "text",
+    "en": "Hello, I am Li Ming. I am a middle school student. I get up at six thirty every morning. I go to school by bike. My favorite subject is English, because it is interesting. After school, I often read books in the library.",
+    "cn": "你好，我是李明。我是一名中学生。我每天早上六点半起床。我骑自行车上学。我最喜欢的科目是英语，因为它很有趣。放学后，我经常在图书馆读书。",
+    "tip": "自我介绍 + 日常作息",
+    "grade": "junior1",
+    "audio_slow": "junior1_t001_slow.mp3",
+    "audio_normal": "junior1_t001_normal.mp3"
+  },
+  {
+    "id": "junior1_t002",
+    "type": "text",
+    "en": "My First Day at Middle School\nToday is my first day at middle school. Everything is new: the classrooms, the teachers and the students. I was nervous in the morning, but my teacher smiled at me and said, \"Don't worry, you will be fine.\" At noon I made two new friends. I think this will be a wonderful year.",
+    "cn": "初中第一天\n今天是我上初中的第一天，一切都是新的：教室、老师和同学。早上我很紧张，但老师微笑着对我说：“别担心，你会很好的。”中午我交了两个新朋友。我想这会是很棒的一年。",
+    "tip": "初一短文，校园生活",
+    "grade": "junior1",
+    "audio_slow": "junior1_t002_slow.mp3",
+    "audio_normal": "junior1_t002_normal.mp3"
+  },
+  {
+    "id": "junior1_t003",
+    "type": "text",
+    "en": "A Trip to the Zoo\nLast Sunday my classmates and I went to the zoo. We saw pandas, monkeys and elephants. The pandas were eating bamboo, and the monkeys were jumping from tree to tree. Our teacher told us many interesting facts about animals. We took a lot of photos and came home at five.",
+    "cn": "动物园之行\n上周日我和同学去了动物园。我们看到了熊猫、猴子和大象。熊猫在吃竹子，猴子在树间跳来跳去。老师给我们讲了很多动物的有趣知识。我们拍了很多照片，五点回家。",
+    "tip": "初一短文，一般过去时",
+    "grade": "junior1",
+    "audio_slow": "junior1_t003_slow.mp3",
+    "audio_normal": "junior1_t003_normal.mp3"
+  },
+  {
+    "id": "junior1_t004",
+    "type": "text",
+    "en": "My Hometown\nMy hometown is a small town near the mountains. The air is fresh and the people are friendly. There is a river in the middle of the town, and in summer children swim in it. Every Spring Festival, we visit our relatives and eat dumplings together. I love my hometown.",
+    "cn": "我的家乡\n我的家乡是山边的小镇，空气清新，人们友好。镇中央有一条河，夏天孩子们在河里游泳。每年春节我们走亲访友、一起吃饺子。我爱我的家乡。",
+    "tip": "初一短文，家乡主题",
+    "grade": "junior1",
+    "audio_slow": "junior1_t004_slow.mp3",
+    "audio_normal": "junior1_t004_normal.mp3"
+  }
 ]

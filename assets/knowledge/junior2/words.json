@@ -1,402 +1,832 @@
 [
- {
-  "id": "junior2_w001",
-  "type": "word",
-  "en": "improve",
-  "cn": "v. 提高，改善",
-  "tip": "/ɪmˈpruːv/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w001_slow.mp3",
-  "audio_normal": "junior2_w001_normal.mp3"
- },
- {
-  "id": "junior2_w002",
-  "type": "word",
-  "en": "suggestion",
-  "cn": "n. 建议",
-  "tip": "/səˈdʒestʃən/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w002_slow.mp3",
-  "audio_normal": "junior2_w002_normal.mp3"
- },
- {
-  "id": "junior2_w003",
-  "type": "word",
-  "en": "communicate",
-  "cn": "v. 交流",
-  "tip": "/kəˈmjuːnɪkeɪt/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w003_slow.mp3",
-  "audio_normal": "junior2_w003_normal.mp3"
- },
- {
-  "id": "junior2_w004",
-  "type": "word",
-  "en": "compare",
-  "cn": "v. 比较",
-  "tip": "/kəmˈpeə/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w004_slow.mp3",
-  "audio_normal": "junior2_w004_normal.mp3"
- },
- {
-  "id": "junior2_w005",
-  "type": "word",
-  "en": "although",
-  "cn": "conj. 尽管",
-  "tip": "/ɔːlˈðəʊ/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w005_slow.mp3",
-  "audio_normal": "junior2_w005_normal.mp3"
- },
- {
-  "id": "junior2_w006",
-  "type": "word",
-  "en": "unless",
-  "cn": "conj. 除非",
-  "tip": "/ənˈles/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w006_slow.mp3",
-  "audio_normal": "junior2_w006_normal.mp3"
- },
- {
-  "id": "junior2_w007",
-  "type": "word",
-  "en": "instead",
-  "cn": "adv. 代替，反而",
-  "tip": "/ɪnˈsted/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w007_slow.mp3",
-  "audio_normal": "junior2_w007_normal.mp3"
- },
- {
-  "id": "junior2_w008",
-  "type": "word",
-  "en": "suppose",
-  "cn": "v. 假设，认为",
-  "tip": "/səˈpəʊz/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w008_slow.mp3",
-  "audio_normal": "junior2_w008_normal.mp3"
- },
- {
-  "id": "junior2_w009",
-  "type": "word",
-  "en": "succeed",
-  "cn": "v. 成功",
-  "tip": "/səkˈsiːd/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w009_slow.mp3",
-  "audio_normal": "junior2_w009_normal.mp3"
- },
- {
-  "id": "junior2_w010",
-  "type": "word",
-  "en": "distance",
-  "cn": "n. 距离",
-  "tip": "/ˈdɪstəns/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w010_slow.mp3",
-  "audio_normal": "junior2_w010_normal.mp3"
- },
- {
-  "id": "junior2_w011",
-  "type": "word",
-  "en": "prefer",
-  "cn": "v. 更喜欢",
-  "tip": "/prɪˈfɜː/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w011_slow.mp3",
-  "audio_normal": "junior2_w011_normal.mp3"
- },
- {
-  "id": "junior2_w012",
-  "type": "word",
-  "en": "advice",
-  "cn": "n. 建议（不可数）",
-  "tip": "/ədˈvaɪs/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w012_slow.mp3",
-  "audio_normal": "junior2_w012_normal.mp3"
- },
- {
-  "id": "junior2_w013",
-  "type": "word",
-  "en": "experience",
-  "cn": "n. 经验，经历",
-  "tip": "/ɪkˈspɪəriəns/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w013_slow.mp3",
-  "audio_normal": "junior2_w013_normal.mp3"
- },
- {
-  "id": "junior2_w014",
-  "type": "word",
-  "en": "influence",
-  "cn": "v./n. 影响",
-  "tip": "/ˈɪnfluəns/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w014_slow.mp3",
-  "audio_normal": "junior2_w014_normal.mp3"
- },
- {
-  "id": "junior2_w015",
-  "type": "word",
-  "en": "reduce",
-  "cn": "v. 减少",
-  "tip": "/rɪˈdjuːs/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w015_slow.mp3",
-  "audio_normal": "junior2_w015_normal.mp3"
- },
- {
-  "id": "junior2_w016",
-  "type": "word",
-  "en": "progress",
-  "cn": "n. 进步",
-  "tip": "/ˈprəʊɡres/",
-  "grade": "junior2",
-  "audio_slow": "junior2_w016_slow.mp3",
-  "audio_normal": "junior2_w016_normal.mp3"
- },
- {
-  "id": "junior2_w017",
-  "grade": "junior2",
-  "type": "word",
-  "en": "skin",
-  "cn": "n. 皮肤",
-  "tip": "名词",
-  "audio_slow": "junior2_w017_slow.mp3",
-  "audio_normal": "junior2_w017_normal.mp3"
- },
- {
-  "id": "junior2_w018",
-  "grade": "junior2",
-  "type": "word",
-  "en": "illness",
-  "cn": "n. 疾病",
-  "tip": "名词",
-  "audio_slow": "junior2_w018_slow.mp3",
-  "audio_normal": "junior2_w018_normal.mp3"
- },
- {
-  "id": "junior2_w019",
-  "grade": "junior2",
-  "type": "word",
-  "en": "treatment",
-  "cn": "n. 治疗",
-  "tip": "名词",
-  "audio_slow": "junior2_w019_slow.mp3",
-  "audio_normal": "junior2_w019_normal.mp3"
- },
- {
-  "id": "junior2_w020",
-  "grade": "junior2",
-  "type": "word",
-  "en": "recover",
-  "cn": "v. 恢复",
-  "tip": "动词",
-  "audio_slow": "junior2_w020_slow.mp3",
-  "audio_normal": "junior2_w020_normal.mp3"
- },
- {
-  "id": "junior2_w021",
-  "grade": "junior2",
-  "type": "word",
-  "en": "medicine",
-  "cn": "n. 药",
-  "tip": "不可数",
-  "audio_slow": "junior2_w021_slow.mp3",
-  "audio_normal": "junior2_w021_normal.mp3"
- },
- {
-  "id": "junior2_w022",
-  "grade": "junior2",
-  "type": "word",
-  "en": "patient",
-  "cn": "n. 病人；adj. 耐心的",
-  "tip": "一词两义",
-  "audio_slow": "junior2_w022_slow.mp3",
-  "audio_normal": "junior2_w022_normal.mp3"
- },
- {
-  "id": "junior2_w023",
-  "grade": "junior2",
-  "type": "word",
-  "en": "symptom",
-  "cn": "n. 症状",
-  "tip": "名词",
-  "audio_slow": "junior2_w023_slow.mp3",
-  "audio_normal": "junior2_w023_normal.mp3"
- },
- {
-  "id": "junior2_w024",
-  "grade": "junior2",
-  "type": "word",
-  "en": "temperature",
-  "cn": "n. 温度；体温",
-  "tip": "take one's temperature",
-  "audio_slow": "junior2_w024_slow.mp3",
-  "audio_normal": "junior2_w024_normal.mp3"
- },
- {
-  "id": "junior2_w025",
-  "grade": "junior2",
-  "type": "word",
-  "en": "stomach",
-  "cn": "n. 胃",
-  "tip": "名词",
-  "audio_slow": "junior2_w025_slow.mp3",
-  "audio_normal": "junior2_w025_normal.mp3"
- },
- {
-  "id": "junior2_w026",
-  "grade": "junior2",
-  "type": "word",
-  "en": "headache",
-  "cn": "n. 头痛",
-  "tip": "have a headache",
-  "audio_slow": "junior2_w026_slow.mp3",
-  "audio_normal": "junior2_w026_normal.mp3"
- },
- {
-  "id": "junior2_w027",
-  "grade": "junior2",
-  "type": "word",
-  "en": "prevent",
-  "cn": "v. 预防",
-  "tip": "prevent sb. from doing",
-  "audio_slow": "junior2_w027_slow.mp3",
-  "audio_normal": "junior2_w027_normal.mp3"
- },
- {
-  "id": "junior2_w028",
-  "grade": "junior2",
-  "type": "word",
-  "en": "protect",
-  "cn": "v. 保护",
-  "tip": "protect from",
-  "audio_slow": "junior2_w028_slow.mp3",
-  "audio_normal": "junior2_w028_normal.mp3"
- },
- {
-  "id": "junior2_w029",
-  "grade": "junior2",
-  "type": "word",
-  "en": "danger",
-  "cn": "n. 危险",
-  "tip": "in danger",
-  "audio_slow": "junior2_w029_slow.mp3",
-  "audio_normal": "junior2_w029_normal.mp3"
- },
- {
-  "id": "junior2_w030",
-  "grade": "junior2",
-  "type": "word",
-  "en": "safe",
-  "cn": "adj. 安全的",
-  "tip": "形容词",
-  "audio_slow": "junior2_w030_slow.mp3",
-  "audio_normal": "junior2_w030_normal.mp3"
- },
- {
-  "id": "junior2_w031",
-  "grade": "junior2",
-  "type": "word",
-  "en": "accident",
-  "cn": "n. 事故",
-  "tip": "by accident",
-  "audio_slow": "junior2_w031_slow.mp3",
-  "audio_normal": "junior2_w031_normal.mp3"
- },
- {
-  "id": "junior2_w032",
-  "grade": "junior2",
-  "type": "word",
-  "en": "escape",
-  "cn": "v. 逃离",
-  "tip": "动词",
-  "audio_slow": "junior2_w032_slow.mp3",
-  "audio_normal": "junior2_w032_normal.mp3"
- },
- {
-  "id": "junior2_w033",
-  "grade": "junior2",
-  "type": "word",
-  "en": "rescue",
-  "cn": "v. 营救",
-  "tip": "动词",
-  "audio_slow": "junior2_w033_slow.mp3",
-  "audio_normal": "junior2_w033_normal.mp3"
- },
- {
-  "id": "junior2_w034",
-  "grade": "junior2",
-  "type": "word",
-  "en": "volunteer",
-  "cn": "n. 志愿者",
-  "tip": "名词",
-  "audio_slow": "junior2_w034_slow.mp3",
-  "audio_normal": "junior2_w034_normal.mp3"
- },
- {
-  "id": "junior2_w035",
-  "grade": "junior2",
-  "type": "word",
-  "en": "donate",
-  "cn": "v. 捐赠",
-  "tip": "动词",
-  "audio_slow": "junior2_w035_slow.mp3",
-  "audio_normal": "junior2_w035_normal.mp3"
- },
- {
-  "id": "junior2_w036",
-  "grade": "junior2",
-  "type": "word",
-  "en": "charity",
-  "cn": "n. 慈善",
-  "tip": "名词",
-  "audio_slow": "junior2_w036_slow.mp3",
-  "audio_normal": "junior2_w036_normal.mp3"
- },
- {
-  "id": "junior2_w037",
-  "grade": "junior2",
-  "type": "word",
-  "en": "community",
-  "cn": "n. 社区",
-  "tip": "名词",
-  "audio_slow": "junior2_w037_slow.mp3",
-  "audio_normal": "junior2_w037_normal.mp3"
- },
- {
-  "id": "junior2_w038",
-  "grade": "junior2",
-  "type": "word",
-  "en": "neighbour",
-  "cn": "n. 邻居",
-  "tip": "英式拼写",
-  "audio_slow": "junior2_w038_slow.mp3",
-  "audio_normal": "junior2_w038_normal.mp3"
- },
- {
-  "id": "junior2_w039",
-  "grade": "junior2",
-  "type": "word",
-  "en": "repair",
-  "cn": "v. 修理",
-  "tip": "动词",
-  "audio_slow": "junior2_w039_slow.mp3",
-  "audio_normal": "junior2_w039_normal.mp3"
- },
- {
-  "id": "junior2_w040",
-  "grade": "junior2",
-  "type": "word",
-  "en": "damage",
-  "cn": "n./v. 损坏",
-  "tip": "不可数名词",
-  "audio_slow": "junior2_w040_slow.mp3",
-  "audio_normal": "junior2_w040_normal.mp3"
- }
+  {
+    "id": "junior2_w001",
+    "type": "word",
+    "en": "improve",
+    "cn": "v. 提高，改善",
+    "tip": "/ɪmˈpruːv/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w001_slow.mp3",
+    "audio_normal": "junior2_w001_normal.mp3"
+  },
+  {
+    "id": "junior2_w002",
+    "type": "word",
+    "en": "suggestion",
+    "cn": "n. 建议",
+    "tip": "/səˈdʒestʃən/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w002_slow.mp3",
+    "audio_normal": "junior2_w002_normal.mp3"
+  },
+  {
+    "id": "junior2_w003",
+    "type": "word",
+    "en": "communicate",
+    "cn": "v. 交流",
+    "tip": "/kəˈmjuːnɪkeɪt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w003_slow.mp3",
+    "audio_normal": "junior2_w003_normal.mp3"
+  },
+  {
+    "id": "junior2_w004",
+    "type": "word",
+    "en": "compare",
+    "cn": "v. 比较",
+    "tip": "/kəmˈpeə/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w004_slow.mp3",
+    "audio_normal": "junior2_w004_normal.mp3"
+  },
+  {
+    "id": "junior2_w005",
+    "type": "word",
+    "en": "although",
+    "cn": "conj. 尽管",
+    "tip": "/ɔːlˈðəʊ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w005_slow.mp3",
+    "audio_normal": "junior2_w005_normal.mp3"
+  },
+  {
+    "id": "junior2_w006",
+    "type": "word",
+    "en": "unless",
+    "cn": "conj. 除非",
+    "tip": "/ənˈles/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w006_slow.mp3",
+    "audio_normal": "junior2_w006_normal.mp3"
+  },
+  {
+    "id": "junior2_w007",
+    "type": "word",
+    "en": "instead",
+    "cn": "adv. 代替，反而",
+    "tip": "/ɪnˈsted/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w007_slow.mp3",
+    "audio_normal": "junior2_w007_normal.mp3"
+  },
+  {
+    "id": "junior2_w008",
+    "type": "word",
+    "en": "suppose",
+    "cn": "v. 假设，认为",
+    "tip": "/səˈpəʊz/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w008_slow.mp3",
+    "audio_normal": "junior2_w008_normal.mp3"
+  },
+  {
+    "id": "junior2_w009",
+    "type": "word",
+    "en": "succeed",
+    "cn": "v. 成功",
+    "tip": "/səkˈsiːd/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w009_slow.mp3",
+    "audio_normal": "junior2_w009_normal.mp3"
+  },
+  {
+    "id": "junior2_w010",
+    "type": "word",
+    "en": "distance",
+    "cn": "n. 距离",
+    "tip": "/ˈdɪstəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w010_slow.mp3",
+    "audio_normal": "junior2_w010_normal.mp3"
+  },
+  {
+    "id": "junior2_w011",
+    "type": "word",
+    "en": "prefer",
+    "cn": "v. 更喜欢",
+    "tip": "/prɪˈfɜː/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w011_slow.mp3",
+    "audio_normal": "junior2_w011_normal.mp3"
+  },
+  {
+    "id": "junior2_w012",
+    "type": "word",
+    "en": "advice",
+    "cn": "n. 建议（不可数）",
+    "tip": "/ədˈvaɪs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w012_slow.mp3",
+    "audio_normal": "junior2_w012_normal.mp3"
+  },
+  {
+    "id": "junior2_w013",
+    "type": "word",
+    "en": "experience",
+    "cn": "n. 经验，经历",
+    "tip": "/ɪkˈspɪəriəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w013_slow.mp3",
+    "audio_normal": "junior2_w013_normal.mp3"
+  },
+  {
+    "id": "junior2_w014",
+    "type": "word",
+    "en": "influence",
+    "cn": "v./n. 影响",
+    "tip": "/ˈɪnfluəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w014_slow.mp3",
+    "audio_normal": "junior2_w014_normal.mp3"
+  },
+  {
+    "id": "junior2_w015",
+    "type": "word",
+    "en": "reduce",
+    "cn": "v. 减少",
+    "tip": "/rɪˈdjuːs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w015_slow.mp3",
+    "audio_normal": "junior2_w015_normal.mp3"
+  },
+  {
+    "id": "junior2_w016",
+    "type": "word",
+    "en": "progress",
+    "cn": "n. 进步",
+    "tip": "/ˈprəʊɡres/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w016_slow.mp3",
+    "audio_normal": "junior2_w016_normal.mp3"
+  },
+  {
+    "id": "junior2_w017",
+    "grade": "junior2",
+    "type": "word",
+    "en": "skin",
+    "cn": "n. 皮肤",
+    "tip": "名词",
+    "audio_slow": "junior2_w017_slow.mp3",
+    "audio_normal": "junior2_w017_normal.mp3"
+  },
+  {
+    "id": "junior2_w018",
+    "grade": "junior2",
+    "type": "word",
+    "en": "illness",
+    "cn": "n. 疾病",
+    "tip": "名词",
+    "audio_slow": "junior2_w018_slow.mp3",
+    "audio_normal": "junior2_w018_normal.mp3"
+  },
+  {
+    "id": "junior2_w019",
+    "grade": "junior2",
+    "type": "word",
+    "en": "treatment",
+    "cn": "n. 治疗",
+    "tip": "名词",
+    "audio_slow": "junior2_w019_slow.mp3",
+    "audio_normal": "junior2_w019_normal.mp3"
+  },
+  {
+    "id": "junior2_w020",
+    "grade": "junior2",
+    "type": "word",
+    "en": "recover",
+    "cn": "v. 恢复",
+    "tip": "动词",
+    "audio_slow": "junior2_w020_slow.mp3",
+    "audio_normal": "junior2_w020_normal.mp3"
+  },
+  {
+    "id": "junior2_w021",
+    "grade": "junior2",
+    "type": "word",
+    "en": "medicine",
+    "cn": "n. 药",
+    "tip": "不可数",
+    "audio_slow": "junior2_w021_slow.mp3",
+    "audio_normal": "junior2_w021_normal.mp3"
+  },
+  {
+    "id": "junior2_w022",
+    "grade": "junior2",
+    "type": "word",
+    "en": "patient",
+    "cn": "n. 病人；adj. 耐心的",
+    "tip": "一词两义",
+    "audio_slow": "junior2_w022_slow.mp3",
+    "audio_normal": "junior2_w022_normal.mp3"
+  },
+  {
+    "id": "junior2_w023",
+    "grade": "junior2",
+    "type": "word",
+    "en": "symptom",
+    "cn": "n. 症状",
+    "tip": "名词",
+    "audio_slow": "junior2_w023_slow.mp3",
+    "audio_normal": "junior2_w023_normal.mp3"
+  },
+  {
+    "id": "junior2_w024",
+    "grade": "junior2",
+    "type": "word",
+    "en": "temperature",
+    "cn": "n. 温度；体温",
+    "tip": "take one's temperature",
+    "audio_slow": "junior2_w024_slow.mp3",
+    "audio_normal": "junior2_w024_normal.mp3"
+  },
+  {
+    "id": "junior2_w025",
+    "grade": "junior2",
+    "type": "word",
+    "en": "stomach",
+    "cn": "n. 胃",
+    "tip": "名词",
+    "audio_slow": "junior2_w025_slow.mp3",
+    "audio_normal": "junior2_w025_normal.mp3"
+  },
+  {
+    "id": "junior2_w026",
+    "grade": "junior2",
+    "type": "word",
+    "en": "headache",
+    "cn": "n. 头痛",
+    "tip": "have a headache",
+    "audio_slow": "junior2_w026_slow.mp3",
+    "audio_normal": "junior2_w026_normal.mp3"
+  },
+  {
+    "id": "junior2_w027",
+    "grade": "junior2",
+    "type": "word",
+    "en": "prevent",
+    "cn": "v. 预防",
+    "tip": "prevent sb. from doing",
+    "audio_slow": "junior2_w027_slow.mp3",
+    "audio_normal": "junior2_w027_normal.mp3"
+  },
+  {
+    "id": "junior2_w028",
+    "grade": "junior2",
+    "type": "word",
+    "en": "protect",
+    "cn": "v. 保护",
+    "tip": "protect from",
+    "audio_slow": "junior2_w028_slow.mp3",
+    "audio_normal": "junior2_w028_normal.mp3"
+  },
+  {
+    "id": "junior2_w029",
+    "grade": "junior2",
+    "type": "word",
+    "en": "danger",
+    "cn": "n. 危险",
+    "tip": "in danger",
+    "audio_slow": "junior2_w029_slow.mp3",
+    "audio_normal": "junior2_w029_normal.mp3"
+  },
+  {
+    "id": "junior2_w030",
+    "grade": "junior2",
+    "type": "word",
+    "en": "safe",
+    "cn": "adj. 安全的",
+    "tip": "形容词",
+    "audio_slow": "junior2_w030_slow.mp3",
+    "audio_normal": "junior2_w030_normal.mp3"
+  },
+  {
+    "id": "junior2_w031",
+    "grade": "junior2",
+    "type": "word",
+    "en": "accident",
+    "cn": "n. 事故",
+    "tip": "by accident",
+    "audio_slow": "junior2_w031_slow.mp3",
+    "audio_normal": "junior2_w031_normal.mp3"
+  },
+  {
+    "id": "junior2_w032",
+    "grade": "junior2",
+    "type": "word",
+    "en": "escape",
+    "cn": "v. 逃离",
+    "tip": "动词",
+    "audio_slow": "junior2_w032_slow.mp3",
+    "audio_normal": "junior2_w032_normal.mp3"
+  },
+  {
+    "id": "junior2_w033",
+    "grade": "junior2",
+    "type": "word",
+    "en": "rescue",
+    "cn": "v. 营救",
+    "tip": "动词",
+    "audio_slow": "junior2_w033_slow.mp3",
+    "audio_normal": "junior2_w033_normal.mp3"
+  },
+  {
+    "id": "junior2_w034",
+    "grade": "junior2",
+    "type": "word",
+    "en": "volunteer",
+    "cn": "n. 志愿者",
+    "tip": "名词",
+    "audio_slow": "junior2_w034_slow.mp3",
+    "audio_normal": "junior2_w034_normal.mp3"
+  },
+  {
+    "id": "junior2_w035",
+    "grade": "junior2",
+    "type": "word",
+    "en": "donate",
+    "cn": "v. 捐赠",
+    "tip": "动词",
+    "audio_slow": "junior2_w035_slow.mp3",
+    "audio_normal": "junior2_w035_normal.mp3"
+  },
+  {
+    "id": "junior2_w036",
+    "grade": "junior2",
+    "type": "word",
+    "en": "charity",
+    "cn": "n. 慈善",
+    "tip": "名词",
+    "audio_slow": "junior2_w036_slow.mp3",
+    "audio_normal": "junior2_w036_normal.mp3"
+  },
+  {
+    "id": "junior2_w037",
+    "grade": "junior2",
+    "type": "word",
+    "en": "community",
+    "cn": "n. 社区",
+    "tip": "名词",
+    "audio_slow": "junior2_w037_slow.mp3",
+    "audio_normal": "junior2_w037_normal.mp3"
+  },
+  {
+    "id": "junior2_w038",
+    "grade": "junior2",
+    "type": "word",
+    "en": "neighbour",
+    "cn": "n. 邻居",
+    "tip": "英式拼写",
+    "audio_slow": "junior2_w038_slow.mp3",
+    "audio_normal": "junior2_w038_normal.mp3"
+  },
+  {
+    "id": "junior2_w039",
+    "grade": "junior2",
+    "type": "word",
+    "en": "repair",
+    "cn": "v. 修理",
+    "tip": "动词",
+    "audio_slow": "junior2_w039_slow.mp3",
+    "audio_normal": "junior2_w039_normal.mp3"
+  },
+  {
+    "id": "junior2_w040",
+    "grade": "junior2",
+    "type": "word",
+    "en": "damage",
+    "cn": "n./v. 损坏",
+    "tip": "不可数名词",
+    "audio_slow": "junior2_w040_slow.mp3",
+    "audio_normal": "junior2_w040_normal.mp3"
+  },
+  {
+    "id": "junior2_w041",
+    "type": "word",
+    "en": "achievement",
+    "cn": "n. 成就",
+    "tip": "/əˈtʃiːvmənt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w041_slow.mp3",
+    "audio_normal": "junior2_w041_normal.mp3"
+  },
+  {
+    "id": "junior2_w042",
+    "type": "word",
+    "en": "advantage",
+    "cn": "n. 优势",
+    "tip": "/ədˈvæntɪdʒ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w042_slow.mp3",
+    "audio_normal": "junior2_w042_normal.mp3"
+  },
+  {
+    "id": "junior2_w043",
+    "type": "word",
+    "en": "disadvantage",
+    "cn": "n. 劣势",
+    "tip": "/ˌdɪsədˈvæntɪdʒ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w043_slow.mp3",
+    "audio_normal": "junior2_w043_normal.mp3"
+  },
+  {
+    "id": "junior2_w044",
+    "type": "word",
+    "en": "consider",
+    "cn": "v. 考虑",
+    "tip": "/kənˈsɪdər/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w044_slow.mp3",
+    "audio_normal": "junior2_w044_normal.mp3"
+  },
+  {
+    "id": "junior2_w045",
+    "type": "word",
+    "en": "develop",
+    "cn": "v. 发展",
+    "tip": "/dɪˈveləp/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w045_slow.mp3",
+    "audio_normal": "junior2_w045_normal.mp3"
+  },
+  {
+    "id": "junior2_w046",
+    "type": "word",
+    "en": "explain",
+    "cn": "v. 解释",
+    "tip": "/ɪkˈspleɪn/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w046_slow.mp3",
+    "audio_normal": "junior2_w046_normal.mp3"
+  },
+  {
+    "id": "junior2_w047",
+    "type": "word",
+    "en": "manage",
+    "cn": "v. 设法完成；管理",
+    "tip": "/ˈmænɪdʒ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w047_slow.mp3",
+    "audio_normal": "junior2_w047_normal.mp3"
+  },
+  {
+    "id": "junior2_w048",
+    "type": "word",
+    "en": "realize",
+    "cn": "v. 意识到",
+    "tip": "/ˈriːəlaɪz/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w048_slow.mp3",
+    "audio_normal": "junior2_w048_normal.mp3"
+  },
+  {
+    "id": "junior2_w049",
+    "type": "word",
+    "en": "refuse",
+    "cn": "v. 拒绝",
+    "tip": "/rɪˈfjuːz/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w049_slow.mp3",
+    "audio_normal": "junior2_w049_normal.mp3"
+  },
+  {
+    "id": "junior2_w050",
+    "type": "word",
+    "en": "share",
+    "cn": "v. 分享",
+    "tip": "/ʃer/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w050_slow.mp3",
+    "audio_normal": "junior2_w050_normal.mp3"
+  },
+  {
+    "id": "junior2_w051",
+    "type": "word",
+    "en": "solve",
+    "cn": "v. 解决",
+    "tip": "/sɑːlv/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w051_slow.mp3",
+    "audio_normal": "junior2_w051_normal.mp3"
+  },
+  {
+    "id": "junior2_w052",
+    "type": "word",
+    "en": "trust",
+    "cn": "v. 信任",
+    "tip": "/trʌst/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w052_slow.mp3",
+    "audio_normal": "junior2_w052_normal.mp3"
+  },
+  {
+    "id": "junior2_w053",
+    "type": "word",
+    "en": "wonder",
+    "cn": "v. 想知道",
+    "tip": "/ˈwʌndər/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w053_slow.mp3",
+    "audio_normal": "junior2_w053_normal.mp3"
+  },
+  {
+    "id": "junior2_w054",
+    "type": "word",
+    "en": "worried",
+    "cn": "adj. 担心的",
+    "tip": "/ˈwʌrid/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w054_slow.mp3",
+    "audio_normal": "junior2_w054_normal.mp3"
+  },
+  {
+    "id": "junior2_w055",
+    "type": "word",
+    "en": "private",
+    "cn": "adj. 私人的",
+    "tip": "/ˈpraɪvət/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w055_slow.mp3",
+    "audio_normal": "junior2_w055_normal.mp3"
+  },
+  {
+    "id": "junior2_w056",
+    "type": "word",
+    "en": "possible",
+    "cn": "adj. 可能的",
+    "tip": "/ˈpɑːsəbl/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w056_slow.mp3",
+    "audio_normal": "junior2_w056_normal.mp3"
+  },
+  {
+    "id": "junior2_w057",
+    "type": "word",
+    "en": "necessary",
+    "cn": "adj. 必要的",
+    "tip": "/nəˈsesəri/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w057_slow.mp3",
+    "audio_normal": "junior2_w057_normal.mp3"
+  },
+  {
+    "id": "junior2_w058",
+    "type": "word",
+    "en": "successful",
+    "cn": "adj. 成功的",
+    "tip": "/səkˈsesfl/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w058_slow.mp3",
+    "audio_normal": "junior2_w058_normal.mp3"
+  },
+  {
+    "id": "junior2_w059",
+    "type": "word",
+    "en": "relationship",
+    "cn": "n. 关系",
+    "tip": "/rɪˈleɪʃənʃɪp/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w059_slow.mp3",
+    "audio_normal": "junior2_w059_normal.mp3"
+  },
+  {
+    "id": "junior2_w060",
+    "type": "word",
+    "en": "pressure",
+    "cn": "n. 压力",
+    "tip": "/ˈpreʃər/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w060_slow.mp3",
+    "audio_normal": "junior2_w060_normal.mp3"
+  },
+  {
+    "id": "junior2_w061",
+    "type": "word",
+    "en": "knowledge",
+    "cn": "n. 知识",
+    "tip": "/ˈnɑːlɪdʒ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w061_slow.mp3",
+    "audio_normal": "junior2_w061_normal.mp3"
+  },
+  {
+    "id": "junior2_w062",
+    "type": "word",
+    "en": "purpose",
+    "cn": "n. 目的",
+    "tip": "/ˈpɜːrpəs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w062_slow.mp3",
+    "audio_normal": "junior2_w062_normal.mp3"
+  },
+  {
+    "id": "junior2_w063",
+    "type": "word",
+    "en": "reason",
+    "cn": "n. 原因",
+    "tip": "/ˈriːzn/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w063_slow.mp3",
+    "audio_normal": "junior2_w063_normal.mp3"
+  },
+  {
+    "id": "junior2_w064",
+    "type": "word",
+    "en": "accept",
+    "cn": "v. 接受",
+    "tip": "/əkˈsept/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w064_slow.mp3",
+    "audio_normal": "junior2_w064_normal.mp3"
+  },
+  {
+    "id": "junior2_w065",
+    "type": "word",
+    "en": "agree",
+    "cn": "v. 同意",
+    "tip": "/əˈɡriː/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w065_slow.mp3",
+    "audio_normal": "junior2_w065_normal.mp3"
+  },
+  {
+    "id": "junior2_w066",
+    "type": "word",
+    "en": "allow",
+    "cn": "v. 允许",
+    "tip": "/əˈlaʊ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w066_slow.mp3",
+    "audio_normal": "junior2_w066_normal.mp3"
+  },
+  {
+    "id": "junior2_w067",
+    "type": "word",
+    "en": "appear",
+    "cn": "v. 出现",
+    "tip": "/əˈpɪr/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w067_slow.mp3",
+    "audio_normal": "junior2_w067_normal.mp3"
+  },
+  {
+    "id": "junior2_w068",
+    "type": "word",
+    "en": "arrive",
+    "cn": "v. 到达",
+    "tip": "/əˈraɪv/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w068_slow.mp3",
+    "audio_normal": "junior2_w068_normal.mp3"
+  },
+  {
+    "id": "junior2_w069",
+    "type": "word",
+    "en": "believe",
+    "cn": "v. 相信",
+    "tip": "/bɪˈliːv/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w069_slow.mp3",
+    "audio_normal": "junior2_w069_normal.mp3"
+  },
+  {
+    "id": "junior2_w070",
+    "type": "word",
+    "en": "belong",
+    "cn": "v. 属于",
+    "tip": "/bɪˈlɔːŋ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w070_slow.mp3",
+    "audio_normal": "junior2_w070_normal.mp3"
+  },
+  {
+    "id": "junior2_w071",
+    "type": "word",
+    "en": "care",
+    "cn": "v. 关心；n. 照顾",
+    "tip": "/ker/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w071_slow.mp3",
+    "audio_normal": "junior2_w071_normal.mp3"
+  },
+  {
+    "id": "junior2_w072",
+    "type": "word",
+    "en": "cause",
+    "cn": "v. 导致；n. 原因",
+    "tip": "/kɔːz/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w072_slow.mp3",
+    "audio_normal": "junior2_w072_normal.mp3"
+  },
+  {
+    "id": "junior2_w073",
+    "type": "word",
+    "en": "change",
+    "cn": "v. 改变",
+    "tip": "/tʃeɪndʒ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w073_slow.mp3",
+    "audio_normal": "junior2_w073_normal.mp3"
+  },
+  {
+    "id": "junior2_w074",
+    "type": "word",
+    "en": "collect",
+    "cn": "v. 收集",
+    "tip": "/kəˈlekt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w074_slow.mp3",
+    "audio_normal": "junior2_w074_normal.mp3"
+  },
+  {
+    "id": "junior2_w075",
+    "type": "word",
+    "en": "continue",
+    "cn": "v. 继续",
+    "tip": "/kənˈtɪnjuː/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w075_slow.mp3",
+    "audio_normal": "junior2_w075_normal.mp3"
+  },
+  {
+    "id": "junior2_w076",
+    "type": "word",
+    "en": "create",
+    "cn": "v. 创造",
+    "tip": "/kriˈeɪt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w076_slow.mp3",
+    "audio_normal": "junior2_w076_normal.mp3"
+  },
+  {
+    "id": "junior2_w077",
+    "type": "word",
+    "en": "depend",
+    "cn": "v. 依赖",
+    "tip": "/dɪˈpend/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w077_slow.mp3",
+    "audio_normal": "junior2_w077_normal.mp3"
+  },
+  {
+    "id": "junior2_w078",
+    "type": "word",
+    "en": "discover",
+    "cn": "v. 发现",
+    "tip": "/dɪˈskʌvər/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w078_slow.mp3",
+    "audio_normal": "junior2_w078_normal.mp3"
+  },
+  {
+    "id": "junior2_w079",
+    "type": "word",
+    "en": "discuss",
+    "cn": "v. 讨论",
+    "tip": "/dɪˈskʌs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w079_slow.mp3",
+    "audio_normal": "junior2_w079_normal.mp3"
+  },
+  {
+    "id": "junior2_w080",
+    "type": "word",
+    "en": "expect",
+    "cn": "v. 期待",
+    "tip": "/ɪkˈspekt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w080_slow.mp3",
+    "audio_normal": "junior2_w080_normal.mp3"
+  },
+  {
+    "id": "junior2_w081",
+    "type": "word",
+    "en": "follow",
+    "cn": "v. 跟随；遵循",
+    "tip": "/ˈfɑːloʊ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w081_slow.mp3",
+    "audio_normal": "junior2_w081_normal.mp3"
+  },
+  {
+    "id": "junior2_w082",
+    "type": "word",
+    "en": "happen",
+    "cn": "v. 发生",
+    "tip": "/ˈhæpən/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w082_slow.mp3",
+    "audio_normal": "junior2_w082_normal.mp3"
+  },
+  {
+    "id": "junior2_w083",
+    "type": "word",
+    "en": "imagine",
+    "cn": "v. 想象",
+    "tip": "/ɪˈmædʒɪn/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w083_slow.mp3",
+    "audio_normal": "junior2_w083_normal.mp3"
+  }
 ]

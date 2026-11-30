@@ -1,12 +1,42 @@
 [
- {
-  "id": "senior2_t001",
-  "type": "text",
-  "en": "Self-discipline is the key to success. It helps us form good habits and stay focused. Those who can control themselves are more likely to accomplish what they want. Nevertheless, self-discipline is not something we are born with; it requires daily practice and steady effort.",
-  "cn": "自律是成功的关键。它帮助我们养成好习惯、保持专注。能掌控自己的人更容易达成目标。不过自律并非天生，它需要每天练习与持续努力。",
-  "tip": "高二议论文，含 Nevertheless 转折",
-  "grade": "senior2",
-  "audio_slow": "senior2_t001_slow.mp3",
-  "audio_normal": "senior2_t001_normal.mp3"
- }
+  {
+    "id": "senior2_t001",
+    "type": "text",
+    "en": "Self-discipline is the key to success. It helps us form good habits and stay focused. Those who can control themselves are more likely to accomplish what they want. Nevertheless, self-discipline is not something we are born with; it requires daily practice and steady effort.",
+    "cn": "自律是成功的关键。它帮助我们养成好习惯、保持专注。能掌控自己的人更容易达成目标。不过自律并非天生，它需要每天练习与持续努力。",
+    "tip": "高二议论文，含 Nevertheless 转折",
+    "grade": "senior2",
+    "audio_slow": "senior2_t001_slow.mp3",
+    "audio_normal": "senior2_t001_normal.mp3"
+  },
+  {
+    "id": "senior2_t002",
+    "type": "text",
+    "en": "The Cost of Convenience\nDelivery apps make life convenient: a meal arrives in thirty minutes without leaving home. But convenience has a cost. Riders work long hours in traffic, restaurants produce more packaging, and we move less than before. Convenience is not wrong; being aware of its cost is what makes us responsible users. The question is not whether to use it, but how.",
+    "cn": "便利的代价\n外卖让生活方便：三十分钟饭菜到家。但便利有代价：骑手在车流中长时间奔波，餐馆产生更多包装，我们比以前动得更少。便利本身没错，意识到代价才让我们成为负责任的使用者。问题不是用不用，而是怎么用。",
+    "tip": "高二短文，议论类",
+    "grade": "senior2",
+    "audio_slow": "senior2_t002_slow.mp3",
+    "audio_normal": "senior2_t002_normal.mp3"
+  },
+  {
+    "id": "senior2_t003",
+    "type": "text",
+    "en": "A Conversation About Screens\n\"You spend too much time on your phone,\" said my father. \"But you read news on yours all evening,\" I replied. We both laughed. Then we made a deal: after nine, phones go into a box in the kitchen. The first week felt strange. The second week we talked more than we had in years. Sometimes a small rule changes a whole family.",
+    "cn": "关于屏幕的谈话\n“你花在手机上时间太多，”爸爸说。“可你整晚也在手机上看新闻，”我回。我们都笑了。然后我们约定：九点后手机放进厨房的盒子里。第一周很不习惯，第二周我们聊得比过去几年都多。有时一个小规矩能改变整个家庭。",
+    "tip": "高二短文，对话体",
+    "grade": "senior2",
+    "audio_slow": "senior2_t003_slow.mp3",
+    "audio_normal": "senior2_t003_normal.mp3"
+  },
+  {
+    "id": "senior2_t004",
+    "type": "text",
+    "en": "Why Mistakes Are Data\nIn science, a failed experiment is not a waste. It tells researchers which direction is wrong, and that is useful information. In learning, mistakes work the same way. A wrong answer shows exactly where understanding breaks. Students who treat mistakes as data improve faster than those who hide them. Errors are not signs of stupidity; they are signals for the next step.",
+    "cn": "错误也是数据\n在科学中，失败的实验不是浪费，它告诉研究者哪个方向错了，这是有用信息。学习中错误也是如此：错误答案精确暴露理解的断点。把错误当作数据的学生比隐藏错误的学生进步更快。错误不是愚蠢的标志，而是下一步的信号。",
+    "tip": "高二短文，说明类",
+    "grade": "senior2",
+    "audio_slow": "senior2_t004_slow.mp3",
+    "audio_normal": "senior2_t004_normal.mp3"
+  }
 ]

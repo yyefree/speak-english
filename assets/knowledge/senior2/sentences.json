@@ -1,62 +1,322 @@
 [
- {
-  "id": "senior2_s001",
-  "type": "sentence",
-  "en": "We can accomplish our goals if we keep trying.",
-  "cn": "只要坚持努力就能实现目标。",
-  "tip": "条件状语从句",
-  "grade": "senior2",
-  "audio_slow": "senior2_s001_slow.mp3",
-  "audio_normal": "senior2_s001_normal.mp3"
- },
- {
-  "id": "senior2_s002",
-  "type": "sentence",
-  "en": "Self-discipline contributes to success.",
-  "cn": "自律有助于成功。",
-  "tip": "contribute to 后接名词",
-  "grade": "senior2",
-  "audio_slow": "senior2_s002_slow.mp3",
-  "audio_normal": "senior2_s002_normal.mp3"
- },
- {
-  "id": "senior2_s003",
-  "type": "sentence",
-  "en": "It is significant to maintain a healthy lifestyle.",
-  "cn": "保持健康的生活方式很重要。",
-  "tip": "It is + adj. + to do",
-  "grade": "senior2",
-  "audio_slow": "senior2_s003_slow.mp3",
-  "audio_normal": "senior2_s003_normal.mp3"
- },
- {
-  "id": "senior2_s004",
-  "type": "sentence",
-  "en": "People tend to ignore small problems.",
-  "cn": "人们往往忽视小问题。",
-  "tip": "tend to do 表示倾向",
-  "grade": "senior2",
-  "audio_slow": "senior2_s004_slow.mp3",
-  "audio_normal": "senior2_s004_normal.mp3"
- },
- {
-  "id": "senior2_s005",
-  "type": "sentence",
-  "en": "Not only does reading help us think, but it also widens our view.",
-  "cn": "阅读不仅帮助我们思考，也拓宽视野。",
-  "tip": "Not only 置于句首需部分倒装",
-  "grade": "senior2",
-  "audio_slow": "senior2_s005_slow.mp3",
-  "audio_normal": "senior2_s005_normal.mp3"
- },
- {
-  "id": "senior2_s006",
-  "type": "sentence",
-  "en": "We should place education above other priorities.",
-  "cn": "我们应把教育放在其他优先事项之上。",
-  "tip": "place A above B",
-  "grade": "senior2",
-  "audio_slow": "senior2_s006_slow.mp3",
-  "audio_normal": "senior2_s006_normal.mp3"
- }
+  {
+    "id": "senior2_s001",
+    "type": "sentence",
+    "en": "We can accomplish our goals if we keep trying.",
+    "cn": "只要坚持努力就能实现目标。",
+    "tip": "条件状语从句",
+    "grade": "senior2",
+    "audio_slow": "senior2_s001_slow.mp3",
+    "audio_normal": "senior2_s001_normal.mp3"
+  },
+  {
+    "id": "senior2_s002",
+    "type": "sentence",
+    "en": "Self-discipline contributes to success.",
+    "cn": "自律有助于成功。",
+    "tip": "contribute to 后接名词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s002_slow.mp3",
+    "audio_normal": "senior2_s002_normal.mp3"
+  },
+  {
+    "id": "senior2_s003",
+    "type": "sentence",
+    "en": "It is significant to maintain a healthy lifestyle.",
+    "cn": "保持健康的生活方式很重要。",
+    "tip": "It is + adj. + to do",
+    "grade": "senior2",
+    "audio_slow": "senior2_s003_slow.mp3",
+    "audio_normal": "senior2_s003_normal.mp3"
+  },
+  {
+    "id": "senior2_s004",
+    "type": "sentence",
+    "en": "People tend to ignore small problems.",
+    "cn": "人们往往忽视小问题。",
+    "tip": "tend to do 表示倾向",
+    "grade": "senior2",
+    "audio_slow": "senior2_s004_slow.mp3",
+    "audio_normal": "senior2_s004_normal.mp3"
+  },
+  {
+    "id": "senior2_s005",
+    "type": "sentence",
+    "en": "Not only does reading help us think, but it also widens our view.",
+    "cn": "阅读不仅帮助我们思考，也拓宽视野。",
+    "tip": "Not only 置于句首需部分倒装",
+    "grade": "senior2",
+    "audio_slow": "senior2_s005_slow.mp3",
+    "audio_normal": "senior2_s005_normal.mp3"
+  },
+  {
+    "id": "senior2_s006",
+    "type": "sentence",
+    "en": "We should place education above other priorities.",
+    "cn": "我们应把教育放在其他优先事项之上。",
+    "tip": "place A above B",
+    "grade": "senior2",
+    "audio_slow": "senior2_s006_slow.mp3",
+    "audio_normal": "senior2_s006_normal.mp3"
+  },
+  {
+    "id": "senior2_s007",
+    "type": "sentence",
+    "en": "Knowledge accumulates through daily reading.",
+    "cn": "知识通过每日阅读积累。",
+    "tip": "accumulate 不及物用法",
+    "grade": "senior2",
+    "audio_slow": "senior2_s007_slow.mp3",
+    "audio_normal": "senior2_s007_normal.mp3"
+  },
+  {
+    "id": "senior2_s008",
+    "type": "sentence",
+    "en": "We should allocate more time to what matters most.",
+    "cn": "我们应该把更多时间分配给最重要的事。",
+    "tip": "allocate sth to sth",
+    "grade": "senior2",
+    "audio_slow": "senior2_s008_slow.mp3",
+    "audio_normal": "senior2_s008_normal.mp3"
+  },
+  {
+    "id": "senior2_s009",
+    "type": "sentence",
+    "en": "He was reluctant to admit his mistake.",
+    "cn": "他不愿承认错误。",
+    "tip": "be reluctant to do",
+    "grade": "senior2",
+    "audio_slow": "senior2_s009_slow.mp3",
+    "audio_normal": "senior2_s009_normal.mp3"
+  },
+  {
+    "id": "senior2_s010",
+    "type": "sentence",
+    "en": "Sustainable development is a priority for our city.",
+    "cn": "可持续发展是我们城市的优先事项。",
+    "tip": "priority 作表语",
+    "grade": "senior2",
+    "audio_slow": "senior2_s010_slow.mp3",
+    "audio_normal": "senior2_s010_normal.mp3"
+  },
+  {
+    "id": "senior2_s011",
+    "type": "sentence",
+    "en": "The new policy had a great impact on farmers.",
+    "cn": "新政策对农民影响很大。",
+    "tip": "have an impact on",
+    "grade": "senior2",
+    "audio_slow": "senior2_s011_slow.mp3",
+    "audio_normal": "senior2_s011_normal.mp3"
+  },
+  {
+    "id": "senior2_s012",
+    "type": "sentence",
+    "en": "It is hard to interpret his silence.",
+    "cn": "很难解释他的沉默。",
+    "tip": "interpret + 名词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s012_slow.mp3",
+    "audio_normal": "senior2_s012_normal.mp3"
+  },
+  {
+    "id": "senior2_s013",
+    "type": "sentence",
+    "en": "We must identify the cause before solving the problem.",
+    "cn": "必须找出原因再解决问题。",
+    "tip": "before + doing",
+    "grade": "senior2",
+    "audio_slow": "senior2_s013_slow.mp3",
+    "audio_normal": "senior2_s013_normal.mp3"
+  },
+  {
+    "id": "senior2_s014",
+    "type": "sentence",
+    "en": "Small actions can transform a community.",
+    "cn": "小行动可以改变一个社区。",
+    "tip": "transform + 名词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s014_slow.mp3",
+    "audio_normal": "senior2_s014_normal.mp3"
+  },
+  {
+    "id": "senior2_s015",
+    "type": "sentence",
+    "en": "Both sides finally reached a compromise.",
+    "cn": "双方最终达成了妥协。",
+    "tip": "reach a compromise",
+    "grade": "senior2",
+    "audio_slow": "senior2_s015_slow.mp3",
+    "audio_normal": "senior2_s015_normal.mp3"
+  },
+  {
+    "id": "senior2_s016",
+    "type": "sentence",
+    "en": "She was conscious of the risk but went on.",
+    "cn": "她意识到风险，但还是继续了。",
+    "tip": "be conscious of",
+    "grade": "senior2",
+    "audio_slow": "senior2_s016_slow.mp3",
+    "audio_normal": "senior2_s016_normal.mp3"
+  },
+  {
+    "id": "senior2_s017",
+    "type": "sentence",
+    "en": "Sales declined sharply last quarter.",
+    "cn": "上季度销量急剧下降。",
+    "tip": "decline 作不及物动词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s017_slow.mp3",
+    "audio_normal": "senior2_s017_normal.mp3"
+  },
+  {
+    "id": "senior2_s018",
+    "type": "sentence",
+    "en": "We must eliminate waste in our daily life.",
+    "cn": "我们必须消除日常生活中的浪费。",
+    "tip": "eliminate + 名词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s018_slow.mp3",
+    "audio_normal": "senior2_s018_normal.mp3"
+  },
+  {
+    "id": "senior2_s019",
+    "type": "sentence",
+    "en": "It is important to evaluate information before sharing it.",
+    "cn": "分享信息前评估其真实性很重要。",
+    "tip": "It is + adj + to do",
+    "grade": "senior2",
+    "audio_slow": "senior2_s019_slow.mp3",
+    "audio_normal": "senior2_s019_normal.mp3"
+  },
+  {
+    "id": "senior2_s020",
+    "type": "sentence",
+    "en": "Patience is a virtue that yields long-term rewards.",
+    "cn": "耐心是一种带来长期回报的美德。",
+    "tip": "that 引导定语从句",
+    "grade": "senior2",
+    "audio_slow": "senior2_s020_slow.mp3",
+    "audio_normal": "senior2_s020_normal.mp3"
+  },
+  {
+    "id": "senior2_s021",
+    "type": "sentence",
+    "en": "It is not what we say but what we do that counts.",
+    "cn": "重要的不是我们说什么，而是我们做什么。",
+    "tip": "强调句 not ... but",
+    "grade": "senior2",
+    "audio_slow": "senior2_s021_slow.mp3",
+    "audio_normal": "senior2_s021_normal.mp3"
+  },
+  {
+    "id": "senior2_s022",
+    "type": "sentence",
+    "en": "The moment he arrived, the meeting began.",
+    "cn": "他一到会议就开始了。",
+    "tip": "the moment 引导时间状语",
+    "grade": "senior2",
+    "audio_slow": "senior2_s022_slow.mp3",
+    "audio_normal": "senior2_s022_normal.mp3"
+  },
+  {
+    "id": "senior2_s023",
+    "type": "sentence",
+    "en": "Were it not for your help, I would have failed.",
+    "cn": "要不是你帮忙，我就失败了。",
+    "tip": "虚拟条件句省略 if 倒装",
+    "grade": "senior2",
+    "audio_slow": "senior2_s023_slow.mp3",
+    "audio_normal": "senior2_s023_normal.mp3"
+  },
+  {
+    "id": "senior2_s024",
+    "type": "sentence",
+    "en": "So rapidly did the city grow that maps became outdated.",
+    "cn": "城市发展如此之快，地图都过时了。",
+    "tip": "so ... that 倒装",
+    "grade": "senior2",
+    "audio_slow": "senior2_s024_slow.mp3",
+    "audio_normal": "senior2_s024_normal.mp3"
+  },
+  {
+    "id": "senior2_s025",
+    "type": "sentence",
+    "en": "Given the limited time, we must focus on essentials.",
+    "cn": "鉴于时间有限，我们必须聚焦要点。",
+    "tip": "given 介词",
+    "grade": "senior2",
+    "audio_slow": "senior2_s025_slow.mp3",
+    "audio_normal": "senior2_s025_normal.mp3"
+  },
+  {
+    "id": "senior2_s026",
+    "type": "sentence",
+    "en": "She made it clear that she would not compromise.",
+    "cn": "她明确表示不会妥协。",
+    "tip": "make it clear that",
+    "grade": "senior2",
+    "audio_slow": "senior2_s026_slow.mp3",
+    "audio_normal": "senior2_s026_normal.mp3"
+  },
+  {
+    "id": "senior2_s027",
+    "type": "sentence",
+    "en": "Much as I respect him, I cannot agree with this view.",
+    "cn": "尽管我尊重他，我无法赞同此观点。",
+    "tip": "much as 让步",
+    "grade": "senior2",
+    "audio_slow": "senior2_s027_slow.mp3",
+    "audio_normal": "senior2_s027_normal.mp3"
+  },
+  {
+    "id": "senior2_s028",
+    "type": "sentence",
+    "en": "The more carefully you plan, the fewer mistakes you make.",
+    "cn": "计划越仔细，错误越少。",
+    "tip": "the more ... the fewer",
+    "grade": "senior2",
+    "audio_slow": "senior2_s028_slow.mp3",
+    "audio_normal": "senior2_s028_normal.mp3"
+  },
+  {
+    "id": "senior2_s029",
+    "type": "sentence",
+    "en": "There is little point in arguing about the past.",
+    "cn": "争论过去没有意义。",
+    "tip": "there is little point in doing",
+    "grade": "senior2",
+    "audio_slow": "senior2_s029_slow.mp3",
+    "audio_normal": "senior2_s029_normal.mp3"
+  },
+  {
+    "id": "senior2_s030",
+    "type": "sentence",
+    "en": "Only by cooperating can we solve such problems.",
+    "cn": "只有合作我们才能解决这类问题。",
+    "tip": "only by 倒装",
+    "grade": "senior2",
+    "audio_slow": "senior2_s030_slow.mp3",
+    "audio_normal": "senior2_s030_normal.mp3"
+  },
+  {
+    "id": "senior2_s031",
+    "type": "sentence",
+    "en": "It was the first time that I had spoken in public.",
+    "cn": "那是我第一次当众发言。",
+    "tip": "It was the first time that + 过去完成时",
+    "grade": "senior2",
+    "audio_slow": "senior2_s031_slow.mp3",
+    "audio_normal": "senior2_s031_normal.mp3"
+  },
+  {
+    "id": "senior2_s032",
+    "type": "sentence",
+    "en": "In no case should we ignore safety rules.",
+    "cn": "我们绝不应忽视安全规则。",
+    "tip": "in no case 倒装",
+    "grade": "senior2",
+    "audio_slow": "senior2_s032_slow.mp3",
+    "audio_normal": "senior2_s032_normal.mp3"
+  }
 ]

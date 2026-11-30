@@ -1,402 +1,792 @@
 [
- {
-  "id": "junior3_w001",
-  "type": "word",
-  "en": "challenge",
-  "cn": "n. 挑战",
-  "tip": "/ˈtʃælɪndʒ/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w001_slow.mp3",
-  "audio_normal": "junior3_w001_normal.mp3"
- },
- {
-  "id": "junior3_w002",
-  "type": "word",
-  "en": "realize",
-  "cn": "v. 意识到；实现",
-  "tip": "/ˈrɪəlaɪz/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w002_slow.mp3",
-  "audio_normal": "junior3_w002_normal.mp3"
- },
- {
-  "id": "junior3_w003",
-  "type": "word",
-  "en": "responsibility",
-  "cn": "n. 责任",
-  "tip": "/rɪˌspɒnsəˈbɪləti/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w003_slow.mp3",
-  "audio_normal": "junior3_w003_normal.mp3"
- },
- {
-  "id": "junior3_w004",
-  "type": "word",
-  "en": "achievement",
-  "cn": "n. 成就",
-  "tip": "/əˈtʃiːvmənt/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w004_slow.mp3",
-  "audio_normal": "junior3_w004_normal.mp3"
- },
- {
-  "id": "junior3_w005",
-  "type": "word",
-  "en": "determined",
-  "cn": "adj. 坚定的",
-  "tip": "/dɪˈtɜːmɪnd/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w005_slow.mp3",
-  "audio_normal": "junior3_w005_normal.mp3"
- },
- {
-  "id": "junior3_w006",
-  "type": "word",
-  "en": "opportunity",
-  "cn": "n. 机会",
-  "tip": "/ˌɒpəˈtjuːnəti/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w006_slow.mp3",
-  "audio_normal": "junior3_w006_normal.mp3"
- },
- {
-  "id": "junior3_w007",
-  "type": "word",
-  "en": "independent",
-  "cn": "adj. 独立的",
-  "tip": "/ˌɪndɪˈpendənt/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w007_slow.mp3",
-  "audio_normal": "junior3_w007_normal.mp3"
- },
- {
-  "id": "junior3_w008",
-  "type": "word",
-  "en": "confident",
-  "cn": "adj. 自信的",
-  "tip": "/ˈkɒnfɪdənt/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w008_slow.mp3",
-  "audio_normal": "junior3_w008_normal.mp3"
- },
- {
-  "id": "junior3_w009",
-  "type": "word",
-  "en": "effort",
-  "cn": "n. 努力",
-  "tip": "/ˈefət/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w009_slow.mp3",
-  "audio_normal": "junior3_w009_normal.mp3"
- },
- {
-  "id": "junior3_w010",
-  "type": "word",
-  "en": "attitude",
-  "cn": "n. 态度",
-  "tip": "/ˈætɪtjuːd/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w010_slow.mp3",
-  "audio_normal": "junior3_w010_normal.mp3"
- },
- {
-  "id": "junior3_w011",
-  "type": "word",
-  "en": "manage",
-  "cn": "v. 设法完成",
-  "tip": "/ˈmænɪdʒ/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w011_slow.mp3",
-  "audio_normal": "junior3_w011_normal.mp3"
- },
- {
-  "id": "junior3_w012",
-  "type": "word",
-  "en": "encourage",
-  "cn": "v. 鼓励",
-  "tip": "/ɪnˈkʌrɪdʒ/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w012_slow.mp3",
-  "audio_normal": "junior3_w012_normal.mp3"
- },
- {
-  "id": "junior3_w013",
-  "type": "word",
-  "en": "support",
-  "cn": "v./n. 支持",
-  "tip": "/səˈpɔːt/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w013_slow.mp3",
-  "audio_normal": "junior3_w013_normal.mp3"
- },
- {
-  "id": "junior3_w014",
-  "type": "word",
-  "en": "pressure",
-  "cn": "n. 压力",
-  "tip": "/ˈpreʃə/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w014_slow.mp3",
-  "audio_normal": "junior3_w014_normal.mp3"
- },
- {
-  "id": "junior3_w015",
-  "type": "word",
-  "en": "balanced",
-  "cn": "adj. 平衡的",
-  "tip": "/ˈbælənst/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w015_slow.mp3",
-  "audio_normal": "junior3_w015_normal.mp3"
- },
- {
-  "id": "junior3_w016",
-  "type": "word",
-  "en": "value",
-  "cn": "n./v. 价值；重视",
-  "tip": "/ˈvæljuː/",
-  "grade": "junior3",
-  "audio_slow": "junior3_w016_slow.mp3",
-  "audio_normal": "junior3_w016_normal.mp3"
- },
- {
-  "id": "junior3_w017",
-  "grade": "junior3",
-  "type": "word",
-  "en": "career",
-  "cn": "n. 职业生涯",
-  "tip": "名词",
-  "audio_slow": "junior3_w017_slow.mp3",
-  "audio_normal": "junior3_w017_normal.mp3"
- },
- {
-  "id": "junior3_w018",
-  "grade": "junior3",
-  "type": "word",
-  "en": "choice",
-  "cn": "n. 选择",
-  "tip": "make a choice",
-  "audio_slow": "junior3_w018_slow.mp3",
-  "audio_normal": "junior3_w018_normal.mp3"
- },
- {
-  "id": "junior3_w019",
-  "grade": "junior3",
-  "type": "word",
-  "en": "decision",
-  "cn": "n. 决定",
-  "tip": "make a decision",
-  "audio_slow": "junior3_w019_slow.mp3",
-  "audio_normal": "junior3_w019_normal.mp3"
- },
- {
-  "id": "junior3_w020",
-  "grade": "junior3",
-  "type": "word",
-  "en": "goal",
-  "cn": "n. 目标",
-  "tip": "set a goal",
-  "audio_slow": "junior3_w020_slow.mp3",
-  "audio_normal": "junior3_w020_normal.mp3"
- },
- {
-  "id": "junior3_w021",
-  "grade": "junior3",
-  "type": "word",
-  "en": "ambition",
-  "cn": "n. 抱负",
-  "tip": "名词",
-  "audio_slow": "junior3_w021_slow.mp3",
-  "audio_normal": "junior3_w021_normal.mp3"
- },
- {
-  "id": "junior3_w022",
-  "grade": "junior3",
-  "type": "word",
-  "en": "ability",
-  "cn": "n. 能力",
-  "tip": "名词",
-  "audio_slow": "junior3_w022_slow.mp3",
-  "audio_normal": "junior3_w022_normal.mp3"
- },
- {
-  "id": "junior3_w023",
-  "grade": "junior3",
-  "type": "word",
-  "en": "talent",
-  "cn": "n. 天赋",
-  "tip": "名词",
-  "audio_slow": "junior3_w023_slow.mp3",
-  "audio_normal": "junior3_w023_normal.mp3"
- },
- {
-  "id": "junior3_w024",
-  "grade": "junior3",
-  "type": "word",
-  "en": "skill",
-  "cn": "n. 技能",
-  "tip": "名词",
-  "audio_slow": "junior3_w024_slow.mp3",
-  "audio_normal": "junior3_w024_normal.mp3"
- },
- {
-  "id": "junior3_w025",
-  "grade": "junior3",
-  "type": "word",
-  "en": "practise",
-  "cn": "v. 练习",
-  "tip": "英式",
-  "audio_slow": "junior3_w025_slow.mp3",
-  "audio_normal": "junior3_w025_normal.mp3"
- },
- {
-  "id": "junior3_w026",
-  "grade": "junior3",
-  "type": "word",
-  "en": "improve",
-  "cn": "v. 提高",
-  "tip": "动词",
-  "audio_slow": "junior3_w026_slow.mp3",
-  "audio_normal": "junior3_w026_normal.mp3"
- },
- {
-  "id": "junior3_w027",
-  "grade": "junior3",
-  "type": "word",
-  "en": "compete",
-  "cn": "v. 竞争",
-  "tip": "动词",
-  "audio_slow": "junior3_w027_slow.mp3",
-  "audio_normal": "junior3_w027_normal.mp3"
- },
- {
-  "id": "junior3_w028",
-  "grade": "junior3",
-  "type": "word",
-  "en": "cooperate",
-  "cn": "v. 合作",
-  "tip": "动词",
-  "audio_slow": "junior3_w028_slow.mp3",
-  "audio_normal": "junior3_w028_normal.mp3"
- },
- {
-  "id": "junior3_w029",
-  "grade": "junior3",
-  "type": "word",
-  "en": "teamwork",
-  "cn": "n. 团队合作",
-  "tip": "名词",
-  "audio_slow": "junior3_w029_slow.mp3",
-  "audio_normal": "junior3_w029_normal.mp3"
- },
- {
-  "id": "junior3_w030",
-  "grade": "junior3",
-  "type": "word",
-  "en": "leader",
-  "cn": "n. 领导者",
-  "tip": "名词",
-  "audio_slow": "junior3_w030_slow.mp3",
-  "audio_normal": "junior3_w030_normal.mp3"
- },
- {
-  "id": "junior3_w031",
-  "grade": "junior3",
-  "type": "word",
-  "en": "member",
-  "cn": "n. 成员",
-  "tip": "名词",
-  "audio_slow": "junior3_w031_slow.mp3",
-  "audio_normal": "junior3_w031_normal.mp3"
- },
- {
-  "id": "junior3_w032",
-  "grade": "junior3",
-  "type": "word",
-  "en": "organize",
-  "cn": "v. 组织",
-  "tip": "动词",
-  "audio_slow": "junior3_w032_slow.mp3",
-  "audio_normal": "junior3_w032_normal.mp3"
- },
- {
-  "id": "junior3_w033",
-  "grade": "junior3",
-  "type": "word",
-  "en": "prepare",
-  "cn": "v. 准备",
-  "tip": "prepare for",
-  "audio_slow": "junior3_w033_slow.mp3",
-  "audio_normal": "junior3_w033_normal.mp3"
- },
- {
-  "id": "junior3_w034",
-  "grade": "junior3",
-  "type": "word",
-  "en": "attend",
-  "cn": "v. 出席",
-  "tip": "attend a meeting",
-  "audio_slow": "junior3_w034_slow.mp3",
-  "audio_normal": "junior3_w034_normal.mp3"
- },
- {
-  "id": "junior3_w035",
-  "grade": "junior3",
-  "type": "word",
-  "en": "succeed",
-  "cn": "v. 成功",
-  "tip": "succeed in doing",
-  "audio_slow": "junior3_w035_slow.mp3",
-  "audio_normal": "junior3_w035_normal.mp3"
- },
- {
-  "id": "junior3_w036",
-  "grade": "junior3",
-  "type": "word",
-  "en": "failure",
-  "cn": "n. 失败",
-  "tip": "名词",
-  "audio_slow": "junior3_w036_slow.mp3",
-  "audio_normal": "junior3_w036_normal.mp3"
- },
- {
-  "id": "junior3_w037",
-  "grade": "junior3",
-  "type": "word",
-  "en": "experience",
-  "cn": "n. 经验",
-  "tip": "不可数/可数",
-  "audio_slow": "junior3_w037_slow.mp3",
-  "audio_normal": "junior3_w037_normal.mp3"
- },
- {
-  "id": "junior3_w038",
-  "grade": "junior3",
-  "type": "word",
-  "en": "knowledge",
-  "cn": "n. 知识",
-  "tip": "不可数",
-  "audio_slow": "junior3_w038_slow.mp3",
-  "audio_normal": "junior3_w038_normal.mp3"
- },
- {
-  "id": "junior3_w039",
-  "grade": "junior3",
-  "type": "word",
-  "en": "culture",
-  "cn": "n. 文化",
-  "tip": "名词",
-  "audio_slow": "junior3_w039_slow.mp3",
-  "audio_normal": "junior3_w039_normal.mp3"
- },
- {
-  "id": "junior3_w040",
-  "grade": "junior3",
-  "type": "word",
-  "en": "tradition",
-  "cn": "n. 传统",
-  "tip": "名词",
-  "audio_slow": "junior3_w040_slow.mp3",
-  "audio_normal": "junior3_w040_normal.mp3"
- }
+  {
+    "id": "junior3_w001",
+    "type": "word",
+    "en": "challenge",
+    "cn": "n. 挑战",
+    "tip": "/ˈtʃælɪndʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w001_slow.mp3",
+    "audio_normal": "junior3_w001_normal.mp3"
+  },
+  {
+    "id": "junior3_w002",
+    "type": "word",
+    "en": "realize",
+    "cn": "v. 意识到；实现",
+    "tip": "/ˈrɪəlaɪz/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w002_slow.mp3",
+    "audio_normal": "junior3_w002_normal.mp3"
+  },
+  {
+    "id": "junior3_w003",
+    "type": "word",
+    "en": "responsibility",
+    "cn": "n. 责任",
+    "tip": "/rɪˌspɒnsəˈbɪləti/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w003_slow.mp3",
+    "audio_normal": "junior3_w003_normal.mp3"
+  },
+  {
+    "id": "junior3_w004",
+    "type": "word",
+    "en": "achievement",
+    "cn": "n. 成就",
+    "tip": "/əˈtʃiːvmənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w004_slow.mp3",
+    "audio_normal": "junior3_w004_normal.mp3"
+  },
+  {
+    "id": "junior3_w005",
+    "type": "word",
+    "en": "determined",
+    "cn": "adj. 坚定的",
+    "tip": "/dɪˈtɜːmɪnd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w005_slow.mp3",
+    "audio_normal": "junior3_w005_normal.mp3"
+  },
+  {
+    "id": "junior3_w006",
+    "type": "word",
+    "en": "opportunity",
+    "cn": "n. 机会",
+    "tip": "/ˌɒpəˈtjuːnəti/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w006_slow.mp3",
+    "audio_normal": "junior3_w006_normal.mp3"
+  },
+  {
+    "id": "junior3_w007",
+    "type": "word",
+    "en": "independent",
+    "cn": "adj. 独立的",
+    "tip": "/ˌɪndɪˈpendənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w007_slow.mp3",
+    "audio_normal": "junior3_w007_normal.mp3"
+  },
+  {
+    "id": "junior3_w008",
+    "type": "word",
+    "en": "confident",
+    "cn": "adj. 自信的",
+    "tip": "/ˈkɒnfɪdənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w008_slow.mp3",
+    "audio_normal": "junior3_w008_normal.mp3"
+  },
+  {
+    "id": "junior3_w009",
+    "type": "word",
+    "en": "effort",
+    "cn": "n. 努力",
+    "tip": "/ˈefət/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w009_slow.mp3",
+    "audio_normal": "junior3_w009_normal.mp3"
+  },
+  {
+    "id": "junior3_w010",
+    "type": "word",
+    "en": "attitude",
+    "cn": "n. 态度",
+    "tip": "/ˈætɪtjuːd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w010_slow.mp3",
+    "audio_normal": "junior3_w010_normal.mp3"
+  },
+  {
+    "id": "junior3_w011",
+    "type": "word",
+    "en": "manage",
+    "cn": "v. 设法完成",
+    "tip": "/ˈmænɪdʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w011_slow.mp3",
+    "audio_normal": "junior3_w011_normal.mp3"
+  },
+  {
+    "id": "junior3_w012",
+    "type": "word",
+    "en": "encourage",
+    "cn": "v. 鼓励",
+    "tip": "/ɪnˈkʌrɪdʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w012_slow.mp3",
+    "audio_normal": "junior3_w012_normal.mp3"
+  },
+  {
+    "id": "junior3_w013",
+    "type": "word",
+    "en": "support",
+    "cn": "v./n. 支持",
+    "tip": "/səˈpɔːt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w013_slow.mp3",
+    "audio_normal": "junior3_w013_normal.mp3"
+  },
+  {
+    "id": "junior3_w014",
+    "type": "word",
+    "en": "pressure",
+    "cn": "n. 压力",
+    "tip": "/ˈpreʃə/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w014_slow.mp3",
+    "audio_normal": "junior3_w014_normal.mp3"
+  },
+  {
+    "id": "junior3_w015",
+    "type": "word",
+    "en": "balanced",
+    "cn": "adj. 平衡的",
+    "tip": "/ˈbælənst/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w015_slow.mp3",
+    "audio_normal": "junior3_w015_normal.mp3"
+  },
+  {
+    "id": "junior3_w016",
+    "type": "word",
+    "en": "value",
+    "cn": "n./v. 价值；重视",
+    "tip": "/ˈvæljuː/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w016_slow.mp3",
+    "audio_normal": "junior3_w016_normal.mp3"
+  },
+  {
+    "id": "junior3_w017",
+    "grade": "junior3",
+    "type": "word",
+    "en": "career",
+    "cn": "n. 职业生涯",
+    "tip": "名词",
+    "audio_slow": "junior3_w017_slow.mp3",
+    "audio_normal": "junior3_w017_normal.mp3"
+  },
+  {
+    "id": "junior3_w018",
+    "grade": "junior3",
+    "type": "word",
+    "en": "choice",
+    "cn": "n. 选择",
+    "tip": "make a choice",
+    "audio_slow": "junior3_w018_slow.mp3",
+    "audio_normal": "junior3_w018_normal.mp3"
+  },
+  {
+    "id": "junior3_w019",
+    "grade": "junior3",
+    "type": "word",
+    "en": "decision",
+    "cn": "n. 决定",
+    "tip": "make a decision",
+    "audio_slow": "junior3_w019_slow.mp3",
+    "audio_normal": "junior3_w019_normal.mp3"
+  },
+  {
+    "id": "junior3_w020",
+    "grade": "junior3",
+    "type": "word",
+    "en": "goal",
+    "cn": "n. 目标",
+    "tip": "set a goal",
+    "audio_slow": "junior3_w020_slow.mp3",
+    "audio_normal": "junior3_w020_normal.mp3"
+  },
+  {
+    "id": "junior3_w021",
+    "grade": "junior3",
+    "type": "word",
+    "en": "ambition",
+    "cn": "n. 抱负",
+    "tip": "名词",
+    "audio_slow": "junior3_w021_slow.mp3",
+    "audio_normal": "junior3_w021_normal.mp3"
+  },
+  {
+    "id": "junior3_w022",
+    "grade": "junior3",
+    "type": "word",
+    "en": "ability",
+    "cn": "n. 能力",
+    "tip": "名词",
+    "audio_slow": "junior3_w022_slow.mp3",
+    "audio_normal": "junior3_w022_normal.mp3"
+  },
+  {
+    "id": "junior3_w023",
+    "grade": "junior3",
+    "type": "word",
+    "en": "talent",
+    "cn": "n. 天赋",
+    "tip": "名词",
+    "audio_slow": "junior3_w023_slow.mp3",
+    "audio_normal": "junior3_w023_normal.mp3"
+  },
+  {
+    "id": "junior3_w024",
+    "grade": "junior3",
+    "type": "word",
+    "en": "skill",
+    "cn": "n. 技能",
+    "tip": "名词",
+    "audio_slow": "junior3_w024_slow.mp3",
+    "audio_normal": "junior3_w024_normal.mp3"
+  },
+  {
+    "id": "junior3_w025",
+    "grade": "junior3",
+    "type": "word",
+    "en": "practise",
+    "cn": "v. 练习",
+    "tip": "英式",
+    "audio_slow": "junior3_w025_slow.mp3",
+    "audio_normal": "junior3_w025_normal.mp3"
+  },
+  {
+    "id": "junior3_w026",
+    "grade": "junior3",
+    "type": "word",
+    "en": "improve",
+    "cn": "v. 提高",
+    "tip": "动词",
+    "audio_slow": "junior3_w026_slow.mp3",
+    "audio_normal": "junior3_w026_normal.mp3"
+  },
+  {
+    "id": "junior3_w027",
+    "grade": "junior3",
+    "type": "word",
+    "en": "compete",
+    "cn": "v. 竞争",
+    "tip": "动词",
+    "audio_slow": "junior3_w027_slow.mp3",
+    "audio_normal": "junior3_w027_normal.mp3"
+  },
+  {
+    "id": "junior3_w028",
+    "grade": "junior3",
+    "type": "word",
+    "en": "cooperate",
+    "cn": "v. 合作",
+    "tip": "动词",
+    "audio_slow": "junior3_w028_slow.mp3",
+    "audio_normal": "junior3_w028_normal.mp3"
+  },
+  {
+    "id": "junior3_w029",
+    "grade": "junior3",
+    "type": "word",
+    "en": "teamwork",
+    "cn": "n. 团队合作",
+    "tip": "名词",
+    "audio_slow": "junior3_w029_slow.mp3",
+    "audio_normal": "junior3_w029_normal.mp3"
+  },
+  {
+    "id": "junior3_w030",
+    "grade": "junior3",
+    "type": "word",
+    "en": "leader",
+    "cn": "n. 领导者",
+    "tip": "名词",
+    "audio_slow": "junior3_w030_slow.mp3",
+    "audio_normal": "junior3_w030_normal.mp3"
+  },
+  {
+    "id": "junior3_w031",
+    "grade": "junior3",
+    "type": "word",
+    "en": "member",
+    "cn": "n. 成员",
+    "tip": "名词",
+    "audio_slow": "junior3_w031_slow.mp3",
+    "audio_normal": "junior3_w031_normal.mp3"
+  },
+  {
+    "id": "junior3_w032",
+    "grade": "junior3",
+    "type": "word",
+    "en": "organize",
+    "cn": "v. 组织",
+    "tip": "动词",
+    "audio_slow": "junior3_w032_slow.mp3",
+    "audio_normal": "junior3_w032_normal.mp3"
+  },
+  {
+    "id": "junior3_w033",
+    "grade": "junior3",
+    "type": "word",
+    "en": "prepare",
+    "cn": "v. 准备",
+    "tip": "prepare for",
+    "audio_slow": "junior3_w033_slow.mp3",
+    "audio_normal": "junior3_w033_normal.mp3"
+  },
+  {
+    "id": "junior3_w034",
+    "grade": "junior3",
+    "type": "word",
+    "en": "attend",
+    "cn": "v. 出席",
+    "tip": "attend a meeting",
+    "audio_slow": "junior3_w034_slow.mp3",
+    "audio_normal": "junior3_w034_normal.mp3"
+  },
+  {
+    "id": "junior3_w035",
+    "grade": "junior3",
+    "type": "word",
+    "en": "succeed",
+    "cn": "v. 成功",
+    "tip": "succeed in doing",
+    "audio_slow": "junior3_w035_slow.mp3",
+    "audio_normal": "junior3_w035_normal.mp3"
+  },
+  {
+    "id": "junior3_w036",
+    "grade": "junior3",
+    "type": "word",
+    "en": "failure",
+    "cn": "n. 失败",
+    "tip": "名词",
+    "audio_slow": "junior3_w036_slow.mp3",
+    "audio_normal": "junior3_w036_normal.mp3"
+  },
+  {
+    "id": "junior3_w037",
+    "grade": "junior3",
+    "type": "word",
+    "en": "experience",
+    "cn": "n. 经验",
+    "tip": "不可数/可数",
+    "audio_slow": "junior3_w037_slow.mp3",
+    "audio_normal": "junior3_w037_normal.mp3"
+  },
+  {
+    "id": "junior3_w038",
+    "grade": "junior3",
+    "type": "word",
+    "en": "knowledge",
+    "cn": "n. 知识",
+    "tip": "不可数",
+    "audio_slow": "junior3_w038_slow.mp3",
+    "audio_normal": "junior3_w038_normal.mp3"
+  },
+  {
+    "id": "junior3_w039",
+    "grade": "junior3",
+    "type": "word",
+    "en": "culture",
+    "cn": "n. 文化",
+    "tip": "名词",
+    "audio_slow": "junior3_w039_slow.mp3",
+    "audio_normal": "junior3_w039_normal.mp3"
+  },
+  {
+    "id": "junior3_w040",
+    "grade": "junior3",
+    "type": "word",
+    "en": "tradition",
+    "cn": "n. 传统",
+    "tip": "名词",
+    "audio_slow": "junior3_w040_slow.mp3",
+    "audio_normal": "junior3_w040_normal.mp3"
+  },
+  {
+    "id": "junior3_w041",
+    "type": "word",
+    "en": "academic",
+    "cn": "adj. 学业的",
+    "tip": "/əˈkædəmɪk/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w041_slow.mp3",
+    "audio_normal": "junior3_w041_normal.mp3"
+  },
+  {
+    "id": "junior3_w042",
+    "type": "word",
+    "en": "anxious",
+    "cn": "adj. 焦虑的",
+    "tip": "/ˈæŋkʃəs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w042_slow.mp3",
+    "audio_normal": "junior3_w042_normal.mp3"
+  },
+  {
+    "id": "junior3_w043",
+    "type": "word",
+    "en": "aware",
+    "cn": "adj. 意识到的",
+    "tip": "/əˈwer/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w043_slow.mp3",
+    "audio_normal": "junior3_w043_normal.mp3"
+  },
+  {
+    "id": "junior3_w044",
+    "type": "word",
+    "en": "benefit",
+    "cn": "n. 好处；v. 受益",
+    "tip": "/ˈbenɪfɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w044_slow.mp3",
+    "audio_normal": "junior3_w044_normal.mp3"
+  },
+  {
+    "id": "junior3_w045",
+    "type": "word",
+    "en": "concentrate",
+    "cn": "v. 集中注意力",
+    "tip": "/kənˈsentreɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w045_slow.mp3",
+    "audio_normal": "junior3_w045_normal.mp3"
+  },
+  {
+    "id": "junior3_w046",
+    "type": "word",
+    "en": "determine",
+    "cn": "v. 决定；决心",
+    "tip": "/dɪˈtɜːrmɪn/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w046_slow.mp3",
+    "audio_normal": "junior3_w046_normal.mp3"
+  },
+  {
+    "id": "junior3_w047",
+    "type": "word",
+    "en": "efficient",
+    "cn": "adj. 高效的",
+    "tip": "/ɪˈfɪʃənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w047_slow.mp3",
+    "audio_normal": "junior3_w047_normal.mp3"
+  },
+  {
+    "id": "junior3_w048",
+    "type": "word",
+    "en": "gradually",
+    "cn": "adv. 逐渐地",
+    "tip": "/ˈɡrædʒuəli/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w048_slow.mp3",
+    "audio_normal": "junior3_w048_normal.mp3"
+  },
+  {
+    "id": "junior3_w049",
+    "type": "word",
+    "en": "insist",
+    "cn": "v. 坚持",
+    "tip": "/ɪnˈsɪst/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w049_slow.mp3",
+    "audio_normal": "junior3_w049_normal.mp3"
+  },
+  {
+    "id": "junior3_w050",
+    "type": "word",
+    "en": "mental",
+    "cn": "adj. 心理的",
+    "tip": "/ˈmentl/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w050_slow.mp3",
+    "audio_normal": "junior3_w050_normal.mp3"
+  },
+  {
+    "id": "junior3_w051",
+    "type": "word",
+    "en": "motivate",
+    "cn": "v. 激励",
+    "tip": "/ˈmoʊtɪveɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w051_slow.mp3",
+    "audio_normal": "junior3_w051_normal.mp3"
+  },
+  {
+    "id": "junior3_w052",
+    "type": "word",
+    "en": "observe",
+    "cn": "v. 观察",
+    "tip": "/əbˈzɜːrv/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w052_slow.mp3",
+    "audio_normal": "junior3_w052_normal.mp3"
+  },
+  {
+    "id": "junior3_w053",
+    "type": "word",
+    "en": "overcome",
+    "cn": "v. 克服",
+    "tip": "/ˌoʊvərˈkʌm/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w053_slow.mp3",
+    "audio_normal": "junior3_w053_normal.mp3"
+  },
+  {
+    "id": "junior3_w054",
+    "type": "word",
+    "en": "regret",
+    "cn": "v. 后悔",
+    "tip": "/rɪˈɡret/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w054_slow.mp3",
+    "audio_normal": "junior3_w054_normal.mp3"
+  },
+  {
+    "id": "junior3_w055",
+    "type": "word",
+    "en": "stress",
+    "cn": "n. 压力；v. 强调",
+    "tip": "/stres/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w055_slow.mp3",
+    "audio_normal": "junior3_w055_normal.mp3"
+  },
+  {
+    "id": "junior3_w056",
+    "type": "word",
+    "en": "target",
+    "cn": "n. 目标",
+    "tip": "/ˈtɑːrɡɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w056_slow.mp3",
+    "audio_normal": "junior3_w056_normal.mp3"
+  },
+  {
+    "id": "junior3_w057",
+    "type": "word",
+    "en": "wisdom",
+    "cn": "n. 智慧",
+    "tip": "/ˈwɪzdəm/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w057_slow.mp3",
+    "audio_normal": "junior3_w057_normal.mp3"
+  },
+  {
+    "id": "junior3_w058",
+    "type": "word",
+    "en": "obvious",
+    "cn": "adj. 明显的",
+    "tip": "/ˈɑːviəs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w058_slow.mp3",
+    "audio_normal": "junior3_w058_normal.mp3"
+  },
+  {
+    "id": "junior3_w059",
+    "type": "word",
+    "en": "harmful",
+    "cn": "adj. 有害的",
+    "tip": "/ˈhɑːrmfl/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w059_slow.mp3",
+    "audio_normal": "junior3_w059_normal.mp3"
+  },
+  {
+    "id": "junior3_w060",
+    "type": "word",
+    "en": "various",
+    "cn": "adj. 各种各样的",
+    "tip": "/ˈveriəs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w060_slow.mp3",
+    "audio_normal": "junior3_w060_normal.mp3"
+  },
+  {
+    "id": "junior3_w061",
+    "type": "word",
+    "en": "avoid",
+    "cn": "v. 避免",
+    "tip": "/əˈvɔɪd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w061_slow.mp3",
+    "audio_normal": "junior3_w061_normal.mp3"
+  },
+  {
+    "id": "junior3_w062",
+    "type": "word",
+    "en": "bother",
+    "cn": "v. 打扰",
+    "tip": "/ˈbɑːðər/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w062_slow.mp3",
+    "audio_normal": "junior3_w062_normal.mp3"
+  },
+  {
+    "id": "junior3_w063",
+    "type": "word",
+    "en": "celebrate",
+    "cn": "v. 庆祝",
+    "tip": "/ˈselɪbreɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w063_slow.mp3",
+    "audio_normal": "junior3_w063_normal.mp3"
+  },
+  {
+    "id": "junior3_w064",
+    "type": "word",
+    "en": "complain",
+    "cn": "v. 抱怨",
+    "tip": "/kəmˈpleɪn/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w064_slow.mp3",
+    "audio_normal": "junior3_w064_normal.mp3"
+  },
+  {
+    "id": "junior3_w065",
+    "type": "word",
+    "en": "connect",
+    "cn": "v. 联系；连接",
+    "tip": "/kəˈnekt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w065_slow.mp3",
+    "audio_normal": "junior3_w065_normal.mp3"
+  },
+  {
+    "id": "junior3_w066",
+    "type": "word",
+    "en": "doubt",
+    "cn": "v. 怀疑",
+    "tip": "/daʊt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w066_slow.mp3",
+    "audio_normal": "junior3_w066_normal.mp3"
+  },
+  {
+    "id": "junior3_w067",
+    "type": "word",
+    "en": "escape",
+    "cn": "v. 逃脱",
+    "tip": "/ɪˈskeɪp/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w067_slow.mp3",
+    "audio_normal": "junior3_w067_normal.mp3"
+  },
+  {
+    "id": "junior3_w068",
+    "type": "word",
+    "en": "exchange",
+    "cn": "v. 交换",
+    "tip": "/ɪksˈtʃeɪndʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w068_slow.mp3",
+    "audio_normal": "junior3_w068_normal.mp3"
+  },
+  {
+    "id": "junior3_w069",
+    "type": "word",
+    "en": "fail",
+    "cn": "v. 失败",
+    "tip": "/feɪl/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w069_slow.mp3",
+    "audio_normal": "junior3_w069_normal.mp3"
+  },
+  {
+    "id": "junior3_w070",
+    "type": "word",
+    "en": "guess",
+    "cn": "v. 猜测",
+    "tip": "/ɡes/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w070_slow.mp3",
+    "audio_normal": "junior3_w070_normal.mp3"
+  },
+  {
+    "id": "junior3_w071",
+    "type": "word",
+    "en": "hate",
+    "cn": "v. 讨厌",
+    "tip": "/heɪt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w071_slow.mp3",
+    "audio_normal": "junior3_w071_normal.mp3"
+  },
+  {
+    "id": "junior3_w072",
+    "type": "word",
+    "en": "hide",
+    "cn": "v. 隐藏",
+    "tip": "/haɪd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w072_slow.mp3",
+    "audio_normal": "junior3_w072_normal.mp3"
+  },
+  {
+    "id": "junior3_w073",
+    "type": "word",
+    "en": "hurt",
+    "cn": "v. 伤害",
+    "tip": "/hɜːrt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w073_slow.mp3",
+    "audio_normal": "junior3_w073_normal.mp3"
+  },
+  {
+    "id": "junior3_w074",
+    "type": "word",
+    "en": "increase",
+    "cn": "v. 增加",
+    "tip": "/ɪnˈkriːs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w074_slow.mp3",
+    "audio_normal": "junior3_w074_normal.mp3"
+  },
+  {
+    "id": "junior3_w075",
+    "type": "word",
+    "en": "introduce",
+    "cn": "v. 介绍",
+    "tip": "/ˌɪntrəˈduːs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w075_slow.mp3",
+    "audio_normal": "junior3_w075_normal.mp3"
+  },
+  {
+    "id": "junior3_w076",
+    "type": "word",
+    "en": "lend",
+    "cn": "v. 借出",
+    "tip": "/lend/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w076_slow.mp3",
+    "audio_normal": "junior3_w076_normal.mp3"
+  },
+  {
+    "id": "junior3_w077",
+    "type": "word",
+    "en": "matter",
+    "cn": "v. 要紧；n. 事情",
+    "tip": "/ˈmætər/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w077_slow.mp3",
+    "audio_normal": "junior3_w077_normal.mp3"
+  },
+  {
+    "id": "junior3_w078",
+    "type": "word",
+    "en": "notice",
+    "cn": "v. 注意到",
+    "tip": "/ˈnoʊtɪs/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w078_slow.mp3",
+    "audio_normal": "junior3_w078_normal.mp3"
+  },
+  {
+    "id": "junior3_w079",
+    "type": "word",
+    "en": "offer",
+    "cn": "v. 提供",
+    "tip": "/ˈɔːfər/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w079_slow.mp3",
+    "audio_normal": "junior3_w079_normal.mp3"
+  }
 ]

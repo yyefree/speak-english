@@ -1,12 +1,52 @@
 [
- {
-  "id": "cet6_t001",
-  "type": "text",
-  "en": "Cultural diversity enriches our world. It reminds us that no single way of life is superior. Mutual respect helps different groups coexist harmoniously. In an increasingly connected world, the ability to understand other cultures constitutes a significant advantage for both individuals and societies.",
-  "cn": "文化多样性丰富我们的世界，提醒我们不存在哪种生活方式高人一等。相互尊重有助于不同群体和谐共存。在日益互联的世界里，理解他者文化的能力，对个人与社会都构成显著优势。",
-  "tip": "六级阅读/作文话题，学术书面语",
-  "grade": "cet6",
-  "audio_slow": "cet6_t001_slow.mp3",
-  "audio_normal": "cet6_t001_normal.mp3"
- }
+  {
+    "id": "cet6_t001",
+    "type": "text",
+    "en": "Cultural diversity enriches our world. It reminds us that no single way of life is superior. Mutual respect helps different groups coexist harmoniously. In an increasingly connected world, the ability to understand other cultures constitutes a significant advantage for both individuals and societies.",
+    "cn": "文化多样性丰富我们的世界，提醒我们不存在哪种生活方式高人一等。相互尊重有助于不同群体和谐共存。在日益互联的世界里，理解他者文化的能力，对个人与社会都构成显著优势。",
+    "tip": "六级阅读/作文话题，学术书面语",
+    "grade": "cet6",
+    "audio_slow": "cet6_t001_slow.mp3",
+    "audio_normal": "cet6_t001_normal.mp3"
+  },
+  {
+    "id": "cet6_t002",
+    "type": "text",
+    "en": "The Paradox of Choice\nModern consumers face more choices than any generation before them. Yet studies suggest that too many options can paralyze rather than liberate us. When a decision becomes complex, people tend to postpone it or simply keep the default. Retailers have begun to respond by simplifying menus. The lesson is not that choice is bad, but that thoughtful design makes choice useful.",
+    "cn": "选择的悖论\n现代消费者面对的选择比任何一代人都多。但研究表明，选择过多可能让人瘫痪而非自由。当决策变复杂时，人们往往推迟或干脆保持默认。零售商已开始简化选项。教训不是选择有害，而是用心设计才能让选择有用。",
+    "tip": "六级短文，说明论证",
+    "grade": "cet6",
+    "audio_slow": "cet6_t002_slow.mp3",
+    "audio_normal": "cet6_t002_normal.mp3"
+  },
+  {
+    "id": "cet6_t003",
+    "type": "text",
+    "en": "Rethinking Efficiency\nEfficiency is often treated as the highest virtue in modern organizations. However, relentless efficiency can eliminate the space where innovation appears: idle conversation, unfinished experiments, unplanned reading. Genuine breakthroughs usually emerge from such peripheral activity. A wise manager therefore protects a margin of inefficiency, knowing that slack is not waste but soil.",
+    "cn": "重新思考效率\n效率常被视为现代组织的最高美德。然而无休止的效率会消除创新出现的空间：闲谈、未完成的实验、无计划的阅读。真正的突破往往产生于这些边缘活动。因此明智的管理者会保留一点低效余地，明白余裕不是浪费而是土壤。",
+    "tip": "六级短文，议论类",
+    "grade": "cet6",
+    "audio_slow": "cet6_t003_slow.mp3",
+    "audio_normal": "cet6_t003_normal.mp3"
+  },
+  {
+    "id": "cet6_t004",
+    "type": "text",
+    "en": "The Ethics of Data\nData has become an economic resource, and like any resource it raises ethical questions. Who owns the traces we leave online? How should platforms balance personalization with privacy? Regulation alone cannot answer these questions, because technology changes faster than law. What is required is a shared premise: data about people should serve people. Without that premise, efficiency turns into exploitation.",
+    "cn": "数据的伦理\n数据已成为经济资源，而任何资源都带来伦理问题。谁拥有我们在网上留下的痕迹？平台应如何平衡个性化和隐私？仅靠监管无法回答，因为技术变化快于法律。需要的是一条共同前提：关于人的数据应服务于人。没有这个前提，效率就变成剥削。",
+    "tip": "六级短文，伦理类",
+    "grade": "cet6",
+    "audio_slow": "cet6_t004_slow.mp3",
+    "audio_normal": "cet6_t004_normal.mp3"
+  },
+  {
+    "id": "cet6_t005",
+    "type": "text",
+    "en": "Silence as Communication\nWe usually think of communication as speaking. Yet silence carries meaning: a pause can signal doubt, respect or refusal. In cross-cultural settings, misreading silence is a common source of misunderstanding. Some cultures treat silence as thoughtful; others treat it as emptiness. Being articulate therefore requires more than words; it requires sensitivity to what is unsaid.",
+    "cn": "沉默也是沟通\n我们通常把沟通理解为说话，但沉默也在传达意义：停顿可能是疑问、尊重或拒绝。在跨文化情境中误读沉默很常见。有的文化视沉默为深思，有的视为空白。因此善于表达不只靠词句，还要对未说出的内容保持敏感。",
+    "tip": "六级短文，跨文化类",
+    "grade": "cet6",
+    "audio_slow": "cet6_t005_slow.mp3",
+    "audio_normal": "cet6_t005_normal.mp3"
+  }
 ]

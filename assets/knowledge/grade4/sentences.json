@@ -1,482 +1,642 @@
 [
- {
-  "id": "grade4_s001",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "This is my school.",
-  "cn": "这是我的学校。",
-  "tip": "学校生活 · school 的 ch 发 /k/",
-  "audio_slow": "grade4_s001_slow.mp3",
-  "audio_normal": "grade4_s001_normal.mp3"
- },
- {
-  "id": "grade4_s002",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I am in Class Three.",
-  "cn": "我在三班。",
-  "tip": "学校生活 · Class 的 a 短促",
-  "audio_slow": "grade4_s002_slow.mp3",
-  "audio_normal": "grade4_s002_normal.mp3"
- },
- {
-  "id": "grade4_s003",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My classroom is big.",
-  "cn": "我的教室很大。",
-  "tip": "学校生活 · classroom 连读",
-  "audio_slow": "grade4_s003_slow.mp3",
-  "audio_normal": "grade4_s003_normal.mp3"
- },
- {
-  "id": "grade4_s004",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Open your book, please.",
-  "cn": "请打开书。",
-  "tip": "学校生活 · open 的 o 圆唇",
-  "audio_slow": "grade4_s004_slow.mp3",
-  "audio_normal": "grade4_s004_normal.mp3"
- },
- {
-  "id": "grade4_s005",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "May I come in?",
-  "cn": "我可以进来吗？",
-  "tip": "学校生活 · May I 连读成 /meɪaɪ/",
-  "audio_slow": "grade4_s005_slow.mp3",
-  "audio_normal": "grade4_s005_normal.mp3"
- },
- {
-  "id": "grade4_s006",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I like my English teacher.",
-  "cn": "我喜欢我的英语老师。",
-  "tip": "学校生活 · English 重音在前",
-  "audio_slow": "grade4_s006_slow.mp3",
-  "audio_normal": "grade4_s006_normal.mp3"
- },
- {
-  "id": "grade4_s007",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Let's read together.",
-  "cn": "我们一起读。",
-  "tip": "学校生活 · together 的 th 咬舌",
-  "audio_slow": "grade4_s007_slow.mp3",
-  "audio_normal": "grade4_s007_normal.mp3"
- },
- {
-  "id": "grade4_s008",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "See you tomorrow.",
-  "cn": "明天见。",
-  "tip": "学校生活 · tomorrow 重音在 mor",
-  "audio_slow": "grade4_s008_slow.mp3",
-  "audio_normal": "grade4_s008_normal.mp3"
- },
- {
-  "id": "grade4_s009",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Touch your head.",
-  "cn": "摸摸你的头。",
-  "tip": "身体 · head 的 ea 发 /e/",
-  "audio_slow": "grade4_s009_slow.mp3",
-  "audio_normal": "grade4_s009_normal.mp3"
- },
- {
-  "id": "grade4_s010",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "This is my nose.",
-  "cn": "这是我的鼻子。",
-  "tip": "身体 · nose 的 o 发 /oʊ/",
-  "audio_slow": "grade4_s010_slow.mp3",
-  "audio_normal": "grade4_s010_normal.mp3"
- },
- {
-  "id": "grade4_s011",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I have two eyes.",
-  "cn": "我有两只眼睛。",
-  "tip": "身体 · eyes 的 s 发 /z/",
-  "audio_slow": "grade4_s011_slow.mp3",
-  "audio_normal": "grade4_s011_normal.mp3"
- },
- {
-  "id": "grade4_s012",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My hands are clean.",
-  "cn": "我的手很干净。",
-  "tip": "身体 · clean 的 ea 发 /iː/",
-  "audio_slow": "grade4_s012_slow.mp3",
-  "audio_normal": "grade4_s012_normal.mp3"
- },
- {
-  "id": "grade4_s013",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Wash your face, please.",
-  "cn": "请洗脸。",
-  "tip": "身体 · wash 的 sh 发 /ʃ/",
-  "audio_slow": "grade4_s013_slow.mp3",
-  "audio_normal": "grade4_s013_normal.mp3"
- },
- {
-  "id": "grade4_s014",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My hair is black.",
-  "cn": "我的头发是黑色的。",
-  "tip": "身体 · hair 的 ai 要饱满",
-  "audio_slow": "grade4_s014_slow.mp3",
-  "audio_normal": "grade4_s014_normal.mp3"
- },
- {
-  "id": "grade4_s015",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Open your mouth.",
-  "cn": "张开嘴。",
-  "tip": "身体 · mouth 的 th 咬舌",
-  "audio_slow": "grade4_s015_slow.mp3",
-  "audio_normal": "grade4_s015_normal.mp3"
- },
- {
-  "id": "grade4_s016",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My legs are long.",
-  "cn": "我的腿很长。",
-  "tip": "身体 · legs 的 g 要发出来",
-  "audio_slow": "grade4_s016_slow.mp3",
-  "audio_normal": "grade4_s016_normal.mp3"
- },
- {
-  "id": "grade4_s017",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "How is the weather today?",
-  "cn": "今天天气怎么样？",
-  "tip": "天气 · weather 的 th 发 /ð/",
-  "audio_slow": "grade4_s017_slow.mp3",
-  "audio_normal": "grade4_s017_normal.mp3"
- },
- {
-  "id": "grade4_s018",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "It's sunny today.",
-  "cn": "今天是晴天。",
-  "tip": "天气 · sunny 的 u 短促",
-  "audio_slow": "grade4_s018_slow.mp3",
-  "audio_normal": "grade4_s018_normal.mp3"
- },
- {
-  "id": "grade4_s019",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "It's raining outside.",
-  "cn": "外面在下雨。",
-  "tip": "天气 · raining 的 ai 饱满",
-  "audio_slow": "grade4_s019_slow.mp3",
-  "audio_normal": "grade4_s019_normal.mp3"
- },
- {
-  "id": "grade4_s020",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "It's cold in winter.",
-  "cn": "冬天很冷。",
-  "tip": "天气 · winter 的 t 轻读",
-  "audio_slow": "grade4_s020_slow.mp3",
-  "audio_normal": "grade4_s020_normal.mp3"
- },
- {
-  "id": "grade4_s021",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Take your umbrella.",
-  "cn": "带上你的雨伞。",
-  "tip": "天气 · umbrella 重音在 bre",
-  "audio_slow": "grade4_s021_slow.mp3",
-  "audio_normal": "grade4_s021_normal.mp3"
- },
- {
-  "id": "grade4_s022",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "The wind is strong.",
-  "cn": "风很大。",
-  "tip": "天气 · wind 的 i 短",
-  "audio_slow": "grade4_s022_slow.mp3",
-  "audio_normal": "grade4_s022_normal.mp3"
- },
- {
-  "id": "grade4_s023",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I like snowy days.",
-  "cn": "我喜欢下雪天。",
-  "tip": "天气 · snowy 的 ow 发 /oʊ/",
-  "audio_slow": "grade4_s023_slow.mp3",
-  "audio_normal": "grade4_s023_normal.mp3"
- },
- {
-  "id": "grade4_s024",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "It's a beautiful day.",
-  "cn": "今天天气真好。",
-  "tip": "天气 · beautiful 重音在 ti",
-  "audio_slow": "grade4_s024_slow.mp3",
-  "audio_normal": "grade4_s024_normal.mp3"
- },
- {
-  "id": "grade4_s025",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I get up at seven.",
-  "cn": "我七点起床。",
-  "tip": "日常作息 · get up 连读",
-  "audio_slow": "grade4_s025_slow.mp3",
-  "audio_normal": "grade4_s025_normal.mp3"
- },
- {
-  "id": "grade4_s026",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I brush my teeth every day.",
-  "cn": "我每天刷牙。",
-  "tip": "日常作息 · teeth 的 th 咬舌",
-  "audio_slow": "grade4_s026_slow.mp3",
-  "audio_normal": "grade4_s026_normal.mp3"
- },
- {
-  "id": "grade4_s027",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I have breakfast at seven thirty.",
-  "cn": "我七点半吃早饭。",
-  "tip": "日常作息 · thirty 的 th 发 /θ/",
-  "audio_slow": "grade4_s027_slow.mp3",
-  "audio_normal": "grade4_s027_normal.mp3"
- },
- {
-  "id": "grade4_s028",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I go to school by bus.",
-  "cn": "我坐公交车上学。",
-  "tip": "日常作息 · by bus 连读",
-  "audio_slow": "grade4_s028_slow.mp3",
-  "audio_normal": "grade4_s028_normal.mp3"
- },
- {
-  "id": "grade4_s029",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I do my homework after school.",
-  "cn": "放学后我做作业。",
-  "tip": "日常作息 · homework 的 or 卷舌",
-  "audio_slow": "grade4_s029_slow.mp3",
-  "audio_normal": "grade4_s029_normal.mp3"
- },
- {
-  "id": "grade4_s030",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I have dinner with my parents.",
-  "cn": "我和父母一起吃晚饭。",
-  "tip": "日常作息 · parents 的 t 轻读",
-  "audio_slow": "grade4_s030_slow.mp3",
-  "audio_normal": "grade4_s030_normal.mp3"
- },
- {
-  "id": "grade4_s031",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I go to bed at nine.",
-  "cn": "我九点睡觉。",
-  "tip": "日常作息 · bed 的 e 短",
-  "audio_slow": "grade4_s031_slow.mp3",
-  "audio_normal": "grade4_s031_normal.mp3"
- },
- {
-  "id": "grade4_s032",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I am busy but happy.",
-  "cn": "我很忙但很开心。",
-  "tip": "日常作息 · busy 的 u 发 /ɪ/",
-  "audio_slow": "grade4_s032_slow.mp3",
-  "audio_normal": "grade4_s032_normal.mp3"
- },
- {
-  "id": "grade4_s033",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "What do you like to do?",
-  "cn": "你喜欢做什么？",
-  "tip": "兴趣爱好 · like to 连读",
-  "audio_slow": "grade4_s033_slow.mp3",
-  "audio_normal": "grade4_s033_normal.mp3"
- },
- {
-  "id": "grade4_s034",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I like playing football.",
-  "cn": "我喜欢踢足球。",
-  "tip": "兴趣爱好 · playing 的 ing 要清楚",
-  "audio_slow": "grade4_s034_slow.mp3",
-  "audio_normal": "grade4_s034_normal.mp3"
- },
- {
-  "id": "grade4_s035",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I can draw pictures.",
-  "cn": "我会画画。",
-  "tip": "兴趣爱好 · draw 的 dr 连读",
-  "audio_slow": "grade4_s035_slow.mp3",
-  "audio_normal": "grade4_s035_normal.mp3"
- },
- {
-  "id": "grade4_s036",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "She likes singing songs.",
-  "cn": "她喜欢唱歌。",
-  "tip": "兴趣爱好 · songs 的 s 发 /z/",
-  "audio_slow": "grade4_s036_slow.mp3",
-  "audio_normal": "grade4_s036_normal.mp3"
- },
- {
-  "id": "grade4_s037",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Let's fly a kite.",
-  "cn": "我们去放风筝吧。",
-  "tip": "兴趣爱好 · kite 的 k 送气",
-  "audio_slow": "grade4_s037_slow.mp3",
-  "audio_normal": "grade4_s037_normal.mp3"
- },
- {
-  "id": "grade4_s038",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I read books every evening.",
-  "cn": "我每天晚上看书。",
-  "tip": "兴趣爱好 · evening 重音在前",
-  "audio_slow": "grade4_s038_slow.mp3",
-  "audio_normal": "grade4_s038_normal.mp3"
- },
- {
-  "id": "grade4_s039",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My hobby is swimming.",
-  "cn": "我的爱好是游泳。",
-  "tip": "兴趣爱好 · swimming 双 m 短促",
-  "audio_slow": "grade4_s039_slow.mp3",
-  "audio_normal": "grade4_s039_normal.mp3"
- },
- {
-  "id": "grade4_s040",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "It's fun to play with friends.",
-  "cn": "和朋友玩很有趣。",
-  "tip": "兴趣爱好 · friends 的 fr 连读",
-  "audio_slow": "grade4_s040_slow.mp3",
-  "audio_normal": "grade4_s040_normal.mp3"
- },
- {
-  "id": "grade4_s041",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "What are you wearing?",
-  "cn": "你穿着什么？",
-  "tip": "衣服 · wearing 的 ear 卷舌",
-  "audio_slow": "grade4_s041_slow.mp3",
-  "audio_normal": "grade4_s041_normal.mp3"
- },
- {
-  "id": "grade4_s042",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I am wearing a red T-shirt.",
-  "cn": "我穿着红色T恤。",
-  "tip": "衣服 · T-shirt 的 sh 发 /ʃ/",
-  "audio_slow": "grade4_s042_slow.mp3",
-  "audio_normal": "grade4_s042_normal.mp3"
- },
- {
-  "id": "grade4_s043",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "This dress is beautiful.",
-  "cn": "这条裙子很漂亮。",
-  "tip": "衣服 · dress 的 dr 连读",
-  "audio_slow": "grade4_s043_slow.mp3",
-  "audio_normal": "grade4_s043_normal.mp3"
- },
- {
-  "id": "grade4_s044",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "My shoes are new.",
-  "cn": "我的鞋是新的。",
-  "tip": "衣服 · shoes 的 sh 发 /ʃ/",
-  "audio_slow": "grade4_s044_slow.mp3",
-  "audio_normal": "grade4_s044_normal.mp3"
- },
- {
-  "id": "grade4_s045",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Put on your coat.",
-  "cn": "穿上外套。",
-  "tip": "衣服 · put on 连读",
-  "audio_slow": "grade4_s045_slow.mp3",
-  "audio_normal": "grade4_s045_normal.mp3"
- },
- {
-  "id": "grade4_s046",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "The hat is too big.",
-  "cn": "帽子太大了。",
-  "tip": "衣服 · hat 的 a 张大嘴",
-  "audio_slow": "grade4_s046_slow.mp3",
-  "audio_normal": "grade4_s046_normal.mp3"
- },
- {
-  "id": "grade4_s047",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "I need a pair of socks.",
-  "cn": "我需要一双袜子。",
-  "tip": "衣服 · socks 的 o 短",
-  "audio_slow": "grade4_s047_slow.mp3",
-  "audio_normal": "grade4_s047_normal.mp3"
- },
- {
-  "id": "grade4_s048",
-  "grade": "grade4",
-  "type": "sentence",
-  "en": "Your jacket looks nice.",
-  "cn": "你的夹克很好看。",
-  "tip": "衣服 · jacket 的 t 轻读",
-  "audio_slow": "grade4_s048_slow.mp3",
-  "audio_normal": "grade4_s048_normal.mp3"
- }
+  {
+    "id": "grade4_s001",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "This is my school.",
+    "cn": "这是我的学校。",
+    "tip": "学校生活 · school 的 ch 发 /k/",
+    "audio_slow": "grade4_s001_slow.mp3",
+    "audio_normal": "grade4_s001_normal.mp3"
+  },
+  {
+    "id": "grade4_s002",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I am in Class Three.",
+    "cn": "我在三班。",
+    "tip": "学校生活 · Class 的 a 短促",
+    "audio_slow": "grade4_s002_slow.mp3",
+    "audio_normal": "grade4_s002_normal.mp3"
+  },
+  {
+    "id": "grade4_s003",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My classroom is big.",
+    "cn": "我的教室很大。",
+    "tip": "学校生活 · classroom 连读",
+    "audio_slow": "grade4_s003_slow.mp3",
+    "audio_normal": "grade4_s003_normal.mp3"
+  },
+  {
+    "id": "grade4_s004",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Open your book, please.",
+    "cn": "请打开书。",
+    "tip": "学校生活 · open 的 o 圆唇",
+    "audio_slow": "grade4_s004_slow.mp3",
+    "audio_normal": "grade4_s004_normal.mp3"
+  },
+  {
+    "id": "grade4_s005",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "May I come in?",
+    "cn": "我可以进来吗？",
+    "tip": "学校生活 · May I 连读成 /meɪaɪ/",
+    "audio_slow": "grade4_s005_slow.mp3",
+    "audio_normal": "grade4_s005_normal.mp3"
+  },
+  {
+    "id": "grade4_s006",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I like my English teacher.",
+    "cn": "我喜欢我的英语老师。",
+    "tip": "学校生活 · English 重音在前",
+    "audio_slow": "grade4_s006_slow.mp3",
+    "audio_normal": "grade4_s006_normal.mp3"
+  },
+  {
+    "id": "grade4_s007",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Let's read together.",
+    "cn": "我们一起读。",
+    "tip": "学校生活 · together 的 th 咬舌",
+    "audio_slow": "grade4_s007_slow.mp3",
+    "audio_normal": "grade4_s007_normal.mp3"
+  },
+  {
+    "id": "grade4_s008",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "See you tomorrow.",
+    "cn": "明天见。",
+    "tip": "学校生活 · tomorrow 重音在 mor",
+    "audio_slow": "grade4_s008_slow.mp3",
+    "audio_normal": "grade4_s008_normal.mp3"
+  },
+  {
+    "id": "grade4_s009",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Touch your head.",
+    "cn": "摸摸你的头。",
+    "tip": "身体 · head 的 ea 发 /e/",
+    "audio_slow": "grade4_s009_slow.mp3",
+    "audio_normal": "grade4_s009_normal.mp3"
+  },
+  {
+    "id": "grade4_s010",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "This is my nose.",
+    "cn": "这是我的鼻子。",
+    "tip": "身体 · nose 的 o 发 /oʊ/",
+    "audio_slow": "grade4_s010_slow.mp3",
+    "audio_normal": "grade4_s010_normal.mp3"
+  },
+  {
+    "id": "grade4_s011",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I have two eyes.",
+    "cn": "我有两只眼睛。",
+    "tip": "身体 · eyes 的 s 发 /z/",
+    "audio_slow": "grade4_s011_slow.mp3",
+    "audio_normal": "grade4_s011_normal.mp3"
+  },
+  {
+    "id": "grade4_s012",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My hands are clean.",
+    "cn": "我的手很干净。",
+    "tip": "身体 · clean 的 ea 发 /iː/",
+    "audio_slow": "grade4_s012_slow.mp3",
+    "audio_normal": "grade4_s012_normal.mp3"
+  },
+  {
+    "id": "grade4_s013",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Wash your face, please.",
+    "cn": "请洗脸。",
+    "tip": "身体 · wash 的 sh 发 /ʃ/",
+    "audio_slow": "grade4_s013_slow.mp3",
+    "audio_normal": "grade4_s013_normal.mp3"
+  },
+  {
+    "id": "grade4_s014",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My hair is black.",
+    "cn": "我的头发是黑色的。",
+    "tip": "身体 · hair 的 ai 要饱满",
+    "audio_slow": "grade4_s014_slow.mp3",
+    "audio_normal": "grade4_s014_normal.mp3"
+  },
+  {
+    "id": "grade4_s015",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Open your mouth.",
+    "cn": "张开嘴。",
+    "tip": "身体 · mouth 的 th 咬舌",
+    "audio_slow": "grade4_s015_slow.mp3",
+    "audio_normal": "grade4_s015_normal.mp3"
+  },
+  {
+    "id": "grade4_s016",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My legs are long.",
+    "cn": "我的腿很长。",
+    "tip": "身体 · legs 的 g 要发出来",
+    "audio_slow": "grade4_s016_slow.mp3",
+    "audio_normal": "grade4_s016_normal.mp3"
+  },
+  {
+    "id": "grade4_s017",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "How is the weather today?",
+    "cn": "今天天气怎么样？",
+    "tip": "天气 · weather 的 th 发 /ð/",
+    "audio_slow": "grade4_s017_slow.mp3",
+    "audio_normal": "grade4_s017_normal.mp3"
+  },
+  {
+    "id": "grade4_s018",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "It's sunny today.",
+    "cn": "今天是晴天。",
+    "tip": "天气 · sunny 的 u 短促",
+    "audio_slow": "grade4_s018_slow.mp3",
+    "audio_normal": "grade4_s018_normal.mp3"
+  },
+  {
+    "id": "grade4_s019",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "It's raining outside.",
+    "cn": "外面在下雨。",
+    "tip": "天气 · raining 的 ai 饱满",
+    "audio_slow": "grade4_s019_slow.mp3",
+    "audio_normal": "grade4_s019_normal.mp3"
+  },
+  {
+    "id": "grade4_s020",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "It's cold in winter.",
+    "cn": "冬天很冷。",
+    "tip": "天气 · winter 的 t 轻读",
+    "audio_slow": "grade4_s020_slow.mp3",
+    "audio_normal": "grade4_s020_normal.mp3"
+  },
+  {
+    "id": "grade4_s021",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Take your umbrella.",
+    "cn": "带上你的雨伞。",
+    "tip": "天气 · umbrella 重音在 bre",
+    "audio_slow": "grade4_s021_slow.mp3",
+    "audio_normal": "grade4_s021_normal.mp3"
+  },
+  {
+    "id": "grade4_s022",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "The wind is strong.",
+    "cn": "风很大。",
+    "tip": "天气 · wind 的 i 短",
+    "audio_slow": "grade4_s022_slow.mp3",
+    "audio_normal": "grade4_s022_normal.mp3"
+  },
+  {
+    "id": "grade4_s023",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I like snowy days.",
+    "cn": "我喜欢下雪天。",
+    "tip": "天气 · snowy 的 ow 发 /oʊ/",
+    "audio_slow": "grade4_s023_slow.mp3",
+    "audio_normal": "grade4_s023_normal.mp3"
+  },
+  {
+    "id": "grade4_s024",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "It's a beautiful day.",
+    "cn": "今天天气真好。",
+    "tip": "天气 · beautiful 重音在 ti",
+    "audio_slow": "grade4_s024_slow.mp3",
+    "audio_normal": "grade4_s024_normal.mp3"
+  },
+  {
+    "id": "grade4_s025",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I get up at seven.",
+    "cn": "我七点起床。",
+    "tip": "日常作息 · get up 连读",
+    "audio_slow": "grade4_s025_slow.mp3",
+    "audio_normal": "grade4_s025_normal.mp3"
+  },
+  {
+    "id": "grade4_s026",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I brush my teeth every day.",
+    "cn": "我每天刷牙。",
+    "tip": "日常作息 · teeth 的 th 咬舌",
+    "audio_slow": "grade4_s026_slow.mp3",
+    "audio_normal": "grade4_s026_normal.mp3"
+  },
+  {
+    "id": "grade4_s027",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I have breakfast at seven thirty.",
+    "cn": "我七点半吃早饭。",
+    "tip": "日常作息 · thirty 的 th 发 /θ/",
+    "audio_slow": "grade4_s027_slow.mp3",
+    "audio_normal": "grade4_s027_normal.mp3"
+  },
+  {
+    "id": "grade4_s028",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I go to school by bus.",
+    "cn": "我坐公交车上学。",
+    "tip": "日常作息 · by bus 连读",
+    "audio_slow": "grade4_s028_slow.mp3",
+    "audio_normal": "grade4_s028_normal.mp3"
+  },
+  {
+    "id": "grade4_s029",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I do my homework after school.",
+    "cn": "放学后我做作业。",
+    "tip": "日常作息 · homework 的 or 卷舌",
+    "audio_slow": "grade4_s029_slow.mp3",
+    "audio_normal": "grade4_s029_normal.mp3"
+  },
+  {
+    "id": "grade4_s030",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I have dinner with my parents.",
+    "cn": "我和父母一起吃晚饭。",
+    "tip": "日常作息 · parents 的 t 轻读",
+    "audio_slow": "grade4_s030_slow.mp3",
+    "audio_normal": "grade4_s030_normal.mp3"
+  },
+  {
+    "id": "grade4_s031",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I go to bed at nine.",
+    "cn": "我九点睡觉。",
+    "tip": "日常作息 · bed 的 e 短",
+    "audio_slow": "grade4_s031_slow.mp3",
+    "audio_normal": "grade4_s031_normal.mp3"
+  },
+  {
+    "id": "grade4_s032",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I am busy but happy.",
+    "cn": "我很忙但很开心。",
+    "tip": "日常作息 · busy 的 u 发 /ɪ/",
+    "audio_slow": "grade4_s032_slow.mp3",
+    "audio_normal": "grade4_s032_normal.mp3"
+  },
+  {
+    "id": "grade4_s033",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "What do you like to do?",
+    "cn": "你喜欢做什么？",
+    "tip": "兴趣爱好 · like to 连读",
+    "audio_slow": "grade4_s033_slow.mp3",
+    "audio_normal": "grade4_s033_normal.mp3"
+  },
+  {
+    "id": "grade4_s034",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I like playing football.",
+    "cn": "我喜欢踢足球。",
+    "tip": "兴趣爱好 · playing 的 ing 要清楚",
+    "audio_slow": "grade4_s034_slow.mp3",
+    "audio_normal": "grade4_s034_normal.mp3"
+  },
+  {
+    "id": "grade4_s035",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I can draw pictures.",
+    "cn": "我会画画。",
+    "tip": "兴趣爱好 · draw 的 dr 连读",
+    "audio_slow": "grade4_s035_slow.mp3",
+    "audio_normal": "grade4_s035_normal.mp3"
+  },
+  {
+    "id": "grade4_s036",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "She likes singing songs.",
+    "cn": "她喜欢唱歌。",
+    "tip": "兴趣爱好 · songs 的 s 发 /z/",
+    "audio_slow": "grade4_s036_slow.mp3",
+    "audio_normal": "grade4_s036_normal.mp3"
+  },
+  {
+    "id": "grade4_s037",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Let's fly a kite.",
+    "cn": "我们去放风筝吧。",
+    "tip": "兴趣爱好 · kite 的 k 送气",
+    "audio_slow": "grade4_s037_slow.mp3",
+    "audio_normal": "grade4_s037_normal.mp3"
+  },
+  {
+    "id": "grade4_s038",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I read books every evening.",
+    "cn": "我每天晚上看书。",
+    "tip": "兴趣爱好 · evening 重音在前",
+    "audio_slow": "grade4_s038_slow.mp3",
+    "audio_normal": "grade4_s038_normal.mp3"
+  },
+  {
+    "id": "grade4_s039",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My hobby is swimming.",
+    "cn": "我的爱好是游泳。",
+    "tip": "兴趣爱好 · swimming 双 m 短促",
+    "audio_slow": "grade4_s039_slow.mp3",
+    "audio_normal": "grade4_s039_normal.mp3"
+  },
+  {
+    "id": "grade4_s040",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "It's fun to play with friends.",
+    "cn": "和朋友玩很有趣。",
+    "tip": "兴趣爱好 · friends 的 fr 连读",
+    "audio_slow": "grade4_s040_slow.mp3",
+    "audio_normal": "grade4_s040_normal.mp3"
+  },
+  {
+    "id": "grade4_s041",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "What are you wearing?",
+    "cn": "你穿着什么？",
+    "tip": "衣服 · wearing 的 ear 卷舌",
+    "audio_slow": "grade4_s041_slow.mp3",
+    "audio_normal": "grade4_s041_normal.mp3"
+  },
+  {
+    "id": "grade4_s042",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I am wearing a red T-shirt.",
+    "cn": "我穿着红色T恤。",
+    "tip": "衣服 · T-shirt 的 sh 发 /ʃ/",
+    "audio_slow": "grade4_s042_slow.mp3",
+    "audio_normal": "grade4_s042_normal.mp3"
+  },
+  {
+    "id": "grade4_s043",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "This dress is beautiful.",
+    "cn": "这条裙子很漂亮。",
+    "tip": "衣服 · dress 的 dr 连读",
+    "audio_slow": "grade4_s043_slow.mp3",
+    "audio_normal": "grade4_s043_normal.mp3"
+  },
+  {
+    "id": "grade4_s044",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "My shoes are new.",
+    "cn": "我的鞋是新的。",
+    "tip": "衣服 · shoes 的 sh 发 /ʃ/",
+    "audio_slow": "grade4_s044_slow.mp3",
+    "audio_normal": "grade4_s044_normal.mp3"
+  },
+  {
+    "id": "grade4_s045",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Put on your coat.",
+    "cn": "穿上外套。",
+    "tip": "衣服 · put on 连读",
+    "audio_slow": "grade4_s045_slow.mp3",
+    "audio_normal": "grade4_s045_normal.mp3"
+  },
+  {
+    "id": "grade4_s046",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "The hat is too big.",
+    "cn": "帽子太大了。",
+    "tip": "衣服 · hat 的 a 张大嘴",
+    "audio_slow": "grade4_s046_slow.mp3",
+    "audio_normal": "grade4_s046_normal.mp3"
+  },
+  {
+    "id": "grade4_s047",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "I need a pair of socks.",
+    "cn": "我需要一双袜子。",
+    "tip": "衣服 · socks 的 o 短",
+    "audio_slow": "grade4_s047_slow.mp3",
+    "audio_normal": "grade4_s047_normal.mp3"
+  },
+  {
+    "id": "grade4_s048",
+    "grade": "grade4",
+    "type": "sentence",
+    "en": "Your jacket looks nice.",
+    "cn": "你的夹克很好看。",
+    "tip": "衣服 · jacket 的 t 轻读",
+    "audio_slow": "grade4_s048_slow.mp3",
+    "audio_normal": "grade4_s048_normal.mp3"
+  },
+  {
+    "id": "grade4_s049",
+    "type": "sentence",
+    "en": "My father works in a hospital.",
+    "cn": "我爸爸在医院工作。",
+    "tip": "第三人称单数动词加 s",
+    "grade": "grade4",
+    "audio_slow": "grade4_s049_slow.mp3",
+    "audio_normal": "grade4_s049_normal.mp3"
+  },
+  {
+    "id": "grade4_s050",
+    "type": "sentence",
+    "en": "There are many books in the library.",
+    "cn": "图书馆里有很多书。",
+    "tip": "There are + 复数",
+    "grade": "grade4",
+    "audio_slow": "grade4_s050_slow.mp3",
+    "audio_normal": "grade4_s050_normal.mp3"
+  },
+  {
+    "id": "grade4_s051",
+    "type": "sentence",
+    "en": "It is windy and cold today.",
+    "cn": "今天风大又冷。",
+    "tip": "天气用 it 作主语",
+    "grade": "grade4",
+    "audio_slow": "grade4_s051_slow.mp3",
+    "audio_normal": "grade4_s051_normal.mp3"
+  },
+  {
+    "id": "grade4_s052",
+    "type": "sentence",
+    "en": "I usually get up at seven.",
+    "cn": "我通常七点起床。",
+    "tip": "usually 表示习惯",
+    "grade": "grade4",
+    "audio_slow": "grade4_s052_slow.mp3",
+    "audio_normal": "grade4_s052_normal.mp3"
+  },
+  {
+    "id": "grade4_s053",
+    "type": "sentence",
+    "en": "What does your mother do?",
+    "cn": "你妈妈是做什么的？",
+    "tip": "问职业用 What does ... do",
+    "grade": "grade4",
+    "audio_slow": "grade4_s053_slow.mp3",
+    "audio_normal": "grade4_s053_normal.mp3"
+  },
+  {
+    "id": "grade4_s054",
+    "type": "sentence",
+    "en": "She is cooking in the kitchen.",
+    "cn": "她正在厨房做饭。",
+    "tip": "现在进行时 be + doing",
+    "grade": "grade4",
+    "audio_slow": "grade4_s054_slow.mp3",
+    "audio_normal": "grade4_s054_normal.mp3"
+  },
+  {
+    "id": "grade4_s055",
+    "type": "sentence",
+    "en": "We will visit my grandma this weekend.",
+    "cn": "这个周末我们要去看奶奶。",
+    "tip": "will + 动词原形",
+    "grade": "grade4",
+    "audio_slow": "grade4_s055_slow.mp3",
+    "audio_normal": "grade4_s055_normal.mp3"
+  },
+  {
+    "id": "grade4_s056",
+    "type": "sentence",
+    "en": "The playground is behind the classroom.",
+    "cn": "操场在教学楼后面。",
+    "tip": "behind 表示在……后面",
+    "grade": "grade4",
+    "audio_slow": "grade4_s056_slow.mp3",
+    "audio_normal": "grade4_s056_normal.mp3"
+  },
+  {
+    "id": "grade4_s057",
+    "type": "sentence",
+    "en": "These apples are very delicious.",
+    "cn": "这些苹果非常美味。",
+    "tip": "these + 复数名词",
+    "grade": "grade4",
+    "audio_slow": "grade4_s057_slow.mp3",
+    "audio_normal": "grade4_s057_normal.mp3"
+  },
+  {
+    "id": "grade4_s058",
+    "type": "sentence",
+    "en": "Can you help me, please?",
+    "cn": "你能帮我一下吗？",
+    "tip": "Can you ... please 礼貌请求",
+    "grade": "grade4",
+    "audio_slow": "grade4_s058_slow.mp3",
+    "audio_normal": "grade4_s058_normal.mp3"
+  },
+  {
+    "id": "grade4_s059",
+    "type": "sentence",
+    "en": "I am going to buy a new bike.",
+    "cn": "我打算买一辆新自行车。",
+    "tip": "be going to 表示打算",
+    "grade": "grade4",
+    "audio_slow": "grade4_s059_slow.mp3",
+    "audio_normal": "grade4_s059_normal.mp3"
+  },
+  {
+    "id": "grade4_s060",
+    "type": "sentence",
+    "en": "He does his homework every evening.",
+    "cn": "他每天晚上做作业。",
+    "tip": "does 第三人称单数",
+    "grade": "grade4",
+    "audio_slow": "grade4_s060_slow.mp3",
+    "audio_normal": "grade4_s060_normal.mp3"
+  },
+  {
+    "id": "grade4_s061",
+    "type": "sentence",
+    "en": "The weather is nice in autumn.",
+    "cn": "秋天天气很好。",
+    "tip": "in + 季节",
+    "grade": "grade4",
+    "audio_slow": "grade4_s061_slow.mp3",
+    "audio_normal": "grade4_s061_normal.mp3"
+  },
+  {
+    "id": "grade4_s062",
+    "type": "sentence",
+    "en": "My sister is two years older than me.",
+    "cn": "我姐姐比我大两岁。",
+    "tip": "比较级 older than",
+    "grade": "grade4",
+    "audio_slow": "grade4_s062_slow.mp3",
+    "audio_normal": "grade4_s062_normal.mp3"
+  },
+  {
+    "id": "grade4_s063",
+    "type": "sentence",
+    "en": "Please be quiet in the library.",
+    "cn": "在图书馆请保持安静。",
+    "tip": "be + 形容词 祈使句",
+    "grade": "grade4",
+    "audio_slow": "grade4_s063_slow.mp3",
+    "audio_normal": "grade4_s063_normal.mp3"
+  },
+  {
+    "id": "grade4_s064",
+    "type": "sentence",
+    "en": "There is a bird in the tree.",
+    "cn": "树上有一只鸟。",
+    "tip": "There is + 单数",
+    "grade": "grade4",
+    "audio_slow": "grade4_s064_slow.mp3",
+    "audio_normal": "grade4_s064_normal.mp3"
+  }
 ]

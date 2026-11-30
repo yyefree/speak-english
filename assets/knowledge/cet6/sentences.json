@@ -1,62 +1,362 @@
 [
- {
-  "id": "cet6_s001",
-  "type": "sentence",
-  "en": "New technologies facilitate communication across the globe.",
-  "cn": "新技术促进全球交流。",
-  "tip": "facilitate 后直接接名词",
-  "grade": "cet6",
-  "audio_slow": "cet6_s001_slow.mp3",
-  "audio_normal": "cet6_s001_normal.mp3"
- },
- {
-  "id": "cet6_s002",
-  "type": "sentence",
-  "en": "Many young people face the dilemma between career and family.",
-  "cn": "许多年轻人面临事业与家庭的两难。",
-  "tip": "the dilemma between A and B",
-  "grade": "cet6",
-  "audio_slow": "cet6_s002_slow.mp3",
-  "audio_normal": "cet6_s002_normal.mp3"
- },
- {
-  "id": "cet6_s003",
-  "type": "sentence",
-  "en": "Cultural diversity enriches our world.",
-  "cn": "文化多样性丰富我们的世界。",
-  "tip": "抽象名词作主语，谓语用单数",
-  "grade": "cet6",
-  "audio_slow": "cet6_s003_slow.mp3",
-  "audio_normal": "cet6_s003_normal.mp3"
- },
- {
-  "id": "cet6_s004",
-  "type": "sentence",
-  "en": "It is essential to integrate theory with practice.",
-  "cn": "把理论与实践结合是必要的。",
-  "tip": "integrate A with B",
-  "grade": "cet6",
-  "audio_slow": "cet6_s004_slow.mp3",
-  "audio_normal": "cet6_s004_normal.mp3"
- },
- {
-  "id": "cet6_s005",
-  "type": "sentence",
-  "en": "The underlying cause deserves comprehensive analysis.",
-  "cn": "根本原因值得全面分析。",
-  "tip": "deserve + 名词",
-  "grade": "cet6",
-  "audio_slow": "cet6_s005_slow.mp3",
-  "audio_normal": "cet6_s005_normal.mp3"
- },
- {
-  "id": "cet6_s006",
-  "type": "sentence",
-  "en": "Only a viable plan can sustain long-term growth.",
-  "cn": "只有可行的方案才能维持长期增长。",
-  "tip": "viable 常修饰 plan/solution",
-  "grade": "cet6",
-  "audio_slow": "cet6_s006_slow.mp3",
-  "audio_normal": "cet6_s006_normal.mp3"
- }
+  {
+    "id": "cet6_s001",
+    "type": "sentence",
+    "en": "New technologies facilitate communication across the globe.",
+    "cn": "新技术促进全球交流。",
+    "tip": "facilitate 后直接接名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s001_slow.mp3",
+    "audio_normal": "cet6_s001_normal.mp3"
+  },
+  {
+    "id": "cet6_s002",
+    "type": "sentence",
+    "en": "Many young people face the dilemma between career and family.",
+    "cn": "许多年轻人面临事业与家庭的两难。",
+    "tip": "the dilemma between A and B",
+    "grade": "cet6",
+    "audio_slow": "cet6_s002_slow.mp3",
+    "audio_normal": "cet6_s002_normal.mp3"
+  },
+  {
+    "id": "cet6_s003",
+    "type": "sentence",
+    "en": "Cultural diversity enriches our world.",
+    "cn": "文化多样性丰富我们的世界。",
+    "tip": "抽象名词作主语，谓语用单数",
+    "grade": "cet6",
+    "audio_slow": "cet6_s003_slow.mp3",
+    "audio_normal": "cet6_s003_normal.mp3"
+  },
+  {
+    "id": "cet6_s004",
+    "type": "sentence",
+    "en": "It is essential to integrate theory with practice.",
+    "cn": "把理论与实践结合是必要的。",
+    "tip": "integrate A with B",
+    "grade": "cet6",
+    "audio_slow": "cet6_s004_slow.mp3",
+    "audio_normal": "cet6_s004_normal.mp3"
+  },
+  {
+    "id": "cet6_s005",
+    "type": "sentence",
+    "en": "The underlying cause deserves comprehensive analysis.",
+    "cn": "根本原因值得全面分析。",
+    "tip": "deserve + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s005_slow.mp3",
+    "audio_normal": "cet6_s005_normal.mp3"
+  },
+  {
+    "id": "cet6_s006",
+    "type": "sentence",
+    "en": "Only a viable plan can sustain long-term growth.",
+    "cn": "只有可行的方案才能维持长期增长。",
+    "tip": "viable 常修饰 plan/solution",
+    "grade": "cet6",
+    "audio_slow": "cet6_s006_slow.mp3",
+    "audio_normal": "cet6_s006_normal.mp3"
+  },
+  {
+    "id": "cet6_s007",
+    "type": "sentence",
+    "en": "The two reports offer a coherent but contradictory picture.",
+    "cn": "两份报告给出连贯却相互矛盾的描述。",
+    "tip": "coherent / contradictory 修饰 picture",
+    "grade": "cet6",
+    "audio_slow": "cet6_s007_slow.mp3",
+    "audio_normal": "cet6_s007_normal.mp3"
+  },
+  {
+    "id": "cet6_s008",
+    "type": "sentence",
+    "en": "Empirical evidence is indispensable to a legitimate conclusion.",
+    "cn": "实证证据对得出合理结论不可缺少。",
+    "tip": "be indispensable to",
+    "grade": "cet6",
+    "audio_slow": "cet6_s008_slow.mp3",
+    "audio_normal": "cet6_s008_normal.mp3"
+  },
+  {
+    "id": "cet6_s009",
+    "type": "sentence",
+    "en": "The discrepancy between intention and action is common.",
+    "cn": "意图与行动之间的差异很常见。",
+    "tip": "between A and B",
+    "grade": "cet6",
+    "audio_slow": "cet6_s009_slow.mp3",
+    "audio_normal": "cet6_s009_normal.mp3"
+  },
+  {
+    "id": "cet6_s010",
+    "type": "sentence",
+    "en": "Social media can distort our perception of reality.",
+    "cn": "社交媒体会扭曲我们对现实的认知。",
+    "tip": "distort + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s010_slow.mp3",
+    "audio_normal": "cet6_s010_normal.mp3"
+  },
+  {
+    "id": "cet6_s011",
+    "type": "sentence",
+    "en": "We need a compelling argument to justify the change.",
+    "cn": "我们需要有说服力的论证来为变革正名。",
+    "tip": "to 表目的",
+    "grade": "cet6",
+    "audio_slow": "cet6_s011_slow.mp3",
+    "audio_normal": "cet6_s011_normal.mp3"
+  },
+  {
+    "id": "cet6_s012",
+    "type": "sentence",
+    "en": "The government has formulated a plan to mitigate urban pressure.",
+    "cn": "政府已制定计划缓解城市压力。",
+    "tip": "plan to do",
+    "grade": "cet6",
+    "audio_slow": "cet6_s012_slow.mp3",
+    "audio_normal": "cet6_s012_normal.mp3"
+  },
+  {
+    "id": "cet6_s013",
+    "type": "sentence",
+    "en": "Explicit rules reduce ambiguity in communication.",
+    "cn": "明确的规则减少沟通中的模糊。",
+    "tip": "reduce + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s013_slow.mp3",
+    "audio_normal": "cet6_s013_normal.mp3"
+  },
+  {
+    "id": "cet6_s014",
+    "type": "sentence",
+    "en": "New technology facilitates collaboration across borders.",
+    "cn": "新技术促进了跨国界的协作。",
+    "tip": "facilitate + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s014_slow.mp3",
+    "audio_normal": "cet6_s014_normal.mp3"
+  },
+  {
+    "id": "cet6_s015",
+    "type": "sentence",
+    "en": "Prices fluctuate according to supply and demand.",
+    "cn": "价格随供需波动。",
+    "tip": "according to",
+    "grade": "cet6",
+    "audio_slow": "cet6_s015_slow.mp3",
+    "audio_normal": "cet6_s015_normal.mp3"
+  },
+  {
+    "id": "cet6_s016",
+    "type": "sentence",
+    "en": "His speech evoked a strong emotional response.",
+    "cn": "他的演讲唤起了强烈的情感反应。",
+    "tip": "evoke + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s016_slow.mp3",
+    "audio_normal": "cet6_s016_normal.mp3"
+  },
+  {
+    "id": "cet6_s017",
+    "type": "sentence",
+    "en": "It is hard to abide by rules one does not understand.",
+    "cn": "人很难遵守自己不理解的规则。",
+    "tip": "abide by",
+    "grade": "cet6",
+    "audio_slow": "cet6_s017_slow.mp3",
+    "audio_normal": "cet6_s017_normal.mp3"
+  },
+  {
+    "id": "cet6_s018",
+    "type": "sentence",
+    "en": "Incentives can motivate employees without pressure.",
+    "cn": "激励能在没有压力的情况下激励员工。",
+    "tip": "can + 动词原形",
+    "grade": "cet6",
+    "audio_slow": "cet6_s018_slow.mp3",
+    "audio_normal": "cet6_s018_normal.mp3"
+  },
+  {
+    "id": "cet6_s019",
+    "type": "sentence",
+    "en": "We should integrate theory with practice.",
+    "cn": "我们应把理论与实践结合。",
+    "tip": "integrate A with B",
+    "grade": "cet6",
+    "audio_slow": "cet6_s019_slow.mp3",
+    "audio_normal": "cet6_s019_normal.mp3"
+  },
+  {
+    "id": "cet6_s020",
+    "type": "sentence",
+    "en": "The aesthetic value of the old town has been preserved.",
+    "cn": "老城的审美价值得到了保留。",
+    "tip": "现在完成被动",
+    "grade": "cet6",
+    "audio_slow": "cet6_s020_slow.mp3",
+    "audio_normal": "cet6_s020_normal.mp3"
+  },
+  {
+    "id": "cet6_s021",
+    "type": "sentence",
+    "en": "Bias in data can lead to biased conclusions.",
+    "cn": "数据中的偏见会导致有偏见的结论。",
+    "tip": "lead to",
+    "grade": "cet6",
+    "audio_slow": "cet6_s021_slow.mp3",
+    "audio_normal": "cet6_s021_normal.mp3"
+  },
+  {
+    "id": "cet6_s022",
+    "type": "sentence",
+    "en": "Any premise that cannot be tested weakens the argument.",
+    "cn": "无法检验的前提会削弱论证。",
+    "tip": "that 引导定语从句",
+    "grade": "cet6",
+    "audio_slow": "cet6_s022_slow.mp3",
+    "audio_normal": "cet6_s022_normal.mp3"
+  },
+  {
+    "id": "cet6_s023",
+    "type": "sentence",
+    "en": "The rationale behind the policy remains controversial.",
+    "cn": "该政策背后的理由仍有争议。",
+    "tip": "behind 用于抽象支撑",
+    "grade": "cet6",
+    "audio_slow": "cet6_s023_slow.mp3",
+    "audio_normal": "cet6_s023_normal.mp3"
+  },
+  {
+    "id": "cet6_s024",
+    "type": "sentence",
+    "en": "Reconciling economic growth with environmental protection is imperative.",
+    "cn": "协调经济增长与环境保护已属迫切。",
+    "tip": "动名词作主语",
+    "grade": "cet6",
+    "audio_slow": "cet6_s024_slow.mp3",
+    "audio_normal": "cet6_s024_normal.mp3"
+  },
+  {
+    "id": "cet6_s025",
+    "type": "sentence",
+    "en": "Innovation is inherent in genuine research.",
+    "cn": "创新是真正研究的内在特质。",
+    "tip": "be inherent in",
+    "grade": "cet6",
+    "audio_slow": "cet6_s025_slow.mp3",
+    "audio_normal": "cet6_s025_normal.mp3"
+  },
+  {
+    "id": "cet6_s026",
+    "type": "sentence",
+    "en": "Subsequent studies confirmed the original outcome.",
+    "cn": "后续研究证实了最初的结果。",
+    "tip": "confirm + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s026_slow.mp3",
+    "audio_normal": "cet6_s026_normal.mp3"
+  },
+  {
+    "id": "cet6_s027",
+    "type": "sentence",
+    "en": "Scrutiny from the public can reinforce accountability.",
+    "cn": "公众审视能加强问责。",
+    "tip": "can + 动词原形",
+    "grade": "cet6",
+    "audio_slow": "cet6_s027_slow.mp3",
+    "audio_normal": "cet6_s027_normal.mp3"
+  },
+  {
+    "id": "cet6_s028",
+    "type": "sentence",
+    "en": "Vulnerable groups need intervention rather than blame.",
+    "cn": "弱势群体需要干预而非指责。",
+    "tip": "rather than",
+    "grade": "cet6",
+    "audio_slow": "cet6_s028_slow.mp3",
+    "audio_normal": "cet6_s028_normal.mp3"
+  },
+  {
+    "id": "cet6_s029",
+    "type": "sentence",
+    "en": "The paradox of technology is that it connects and isolates us.",
+    "cn": "技术的悖论在于它既连接又隔离我们。",
+    "tip": "that 引导表语从句",
+    "grade": "cet6",
+    "audio_slow": "cet6_s029_slow.mp3",
+    "audio_normal": "cet6_s029_normal.mp3"
+  },
+  {
+    "id": "cet6_s030",
+    "type": "sentence",
+    "en": "Integrity is indispensable in any long-term collaboration.",
+    "cn": "任何长期合作都不可缺少正直。",
+    "tip": "be indispensable in",
+    "grade": "cet6",
+    "audio_slow": "cet6_s030_slow.mp3",
+    "audio_normal": "cet6_s030_normal.mp3"
+  },
+  {
+    "id": "cet6_s031",
+    "type": "sentence",
+    "en": "The transition from school to work requires resilience.",
+    "cn": "从学校到职场的过渡需要韧性。",
+    "tip": "from A to B",
+    "grade": "cet6",
+    "audio_slow": "cet6_s031_slow.mp3",
+    "audio_normal": "cet6_s031_normal.mp3"
+  },
+  {
+    "id": "cet6_s032",
+    "type": "sentence",
+    "en": "His argument is plausible but lacks empirical support.",
+    "cn": "他的论证看似合理但缺乏实证支持。",
+    "tip": "lacks + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s032_slow.mp3",
+    "audio_normal": "cet6_s032_normal.mp3"
+  },
+  {
+    "id": "cet6_s033",
+    "type": "sentence",
+    "en": "Manipulating public opinion undermines trust in institutions.",
+    "cn": "操纵舆论会削弱对机构信任。",
+    "tip": "undermine + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s033_slow.mp3",
+    "audio_normal": "cet6_s033_normal.mp3"
+  },
+  {
+    "id": "cet6_s034",
+    "type": "sentence",
+    "en": "Cumulative effects of small choices shape a career.",
+    "cn": "小选择的累积效应塑造职业生涯。",
+    "tip": "of 短语作定语",
+    "grade": "cet6",
+    "audio_slow": "cet6_s034_slow.mp3",
+    "audio_normal": "cet6_s034_normal.mp3"
+  },
+  {
+    "id": "cet6_s035",
+    "type": "sentence",
+    "en": "Tolerance of ambiguity helps in cross-cultural work.",
+    "cn": "对模糊的容忍有助于跨文化工作。",
+    "tip": "help in + 名词",
+    "grade": "cet6",
+    "audio_slow": "cet6_s035_slow.mp3",
+    "audio_normal": "cet6_s035_normal.mp3"
+  },
+  {
+    "id": "cet6_s036",
+    "type": "sentence",
+    "en": "They prolonged the discussion to reach a coherent conclusion.",
+    "cn": "他们延长讨论以得出连贯结论。",
+    "tip": "to 表目的",
+    "grade": "cet6",
+    "audio_slow": "cet6_s036_slow.mp3",
+    "audio_normal": "cet6_s036_normal.mp3"
+  }
 ]

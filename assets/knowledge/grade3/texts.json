@@ -1,12 +1,42 @@
 [
- {
-  "id": "grade3_t001",
-  "type": "text",
-  "en": "I see a cat. The cat is black. I like it very much.",
-  "cn": "我看见一只猫。它是黑色的。我很喜欢它。",
-  "tip": "三句短段落，适合第一次跟读",
-  "grade": "grade3",
-  "audio_slow": "grade3_t001_slow.mp3",
-  "audio_normal": "grade3_t001_normal.mp3"
- }
+  {
+    "id": "grade3_t001",
+    "type": "text",
+    "en": "I see a cat. The cat is black. I like it very much.",
+    "cn": "我看见一只猫。它是黑色的。我很喜欢它。",
+    "tip": "三句短段落，适合第一次跟读",
+    "grade": "grade3",
+    "audio_slow": "grade3_t001_slow.mp3",
+    "audio_normal": "grade3_t001_normal.mp3"
+  },
+  {
+    "id": "grade3_t002",
+    "type": "text",
+    "en": "My Family\nI have a small family. There are four people in my family: my father, my mother, my sister and me. My father is a doctor. My mother is a nurse. My sister is only five years old. We often go to the park on Sundays. I love my family very much.",
+    "cn": "我的家\n我有个小家庭，家里有四个人：爸爸、妈妈、姐姐和我。爸爸是医生，妈妈是护士，姐姐只有五岁。我们常在周日去公园。我很爱我的家。",
+    "tip": "三年级短文，家庭成员主题",
+    "grade": "grade3",
+    "audio_slow": "grade3_t002_slow.mp3",
+    "audio_normal": "grade3_t002_normal.mp3"
+  },
+  {
+    "id": "grade3_t003",
+    "type": "text",
+    "en": "My Day\nI get up at six every morning. I wash my face and brush my teeth. Then I have breakfast with my parents. I go to school at seven thirty. In the afternoon, I play games with my friends. I go to bed at nine.",
+    "cn": "我的一天\n我每天早上六点起床，洗脸刷牙，然后和爸爸妈妈一起吃早饭。七点半我去上学。下午我和朋友一起玩游戏。九点我上床睡觉。",
+    "tip": "三年级短文，日常作息",
+    "grade": "grade3",
+    "audio_slow": "grade3_t003_slow.mp3",
+    "audio_normal": "grade3_t003_normal.mp3"
+  },
+  {
+    "id": "grade3_t004",
+    "type": "text",
+    "en": "The Little Cat\nA little cat lives in my garden. It is white and black. It likes fish and milk. When I come home, it runs to me. I give it some food. Now it is my best friend.",
+    "cn": "小猫\n一只小猫住在我家花园里，它的毛是黑白相间的。它喜欢鱼和牛奶。我回家时，它会跑向我。我给它一些食物。现在它是我最好的朋友。",
+    "tip": "三年级短文，动物主题",
+    "grade": "grade3",
+    "audio_slow": "grade3_t004_slow.mp3",
+    "audio_normal": "grade3_t004_normal.mp3"
+  }
 ]

@@ -1,62 +1,322 @@
 [
- {
-  "id": "junior2_s001",
-  "type": "sentence",
-  "en": "How can I improve my spoken English?",
-  "cn": "我该怎么提高我的英语口语？",
-  "tip": "spoken English 是固定搭配",
-  "grade": "junior2",
-  "audio_slow": "junior2_s001_slow.mp3",
-  "audio_normal": "junior2_s001_normal.mp3"
- },
- {
-  "id": "junior2_s002",
-  "type": "sentence",
-  "en": "It is helpful to communicate with others.",
-  "cn": "和别人交流是有帮助的。",
-  "tip": "It is + adj. + to do 句型",
-  "grade": "junior2",
-  "audio_slow": "junior2_s002_slow.mp3",
-  "audio_normal": "junior2_s002_normal.mp3"
- },
- {
-  "id": "junior2_s003",
-  "type": "sentence",
-  "en": "Unless you practise, you will not make progress.",
-  "cn": "除非你练习，否则不会进步。",
-  "tip": "unless 引导条件状语从句",
-  "grade": "junior2",
-  "audio_slow": "junior2_s003_slow.mp3",
-  "audio_normal": "junior2_s003_normal.mp3"
- },
- {
-  "id": "junior2_s004",
-  "type": "sentence",
-  "en": "I prefer reading to watching TV.",
-  "cn": "比起看电视，我更喜欢读书。",
-  "tip": "prefer A to B 中 to 是介词",
-  "grade": "junior2",
-  "audio_slow": "junior2_s004_slow.mp3",
-  "audio_normal": "junior2_s004_normal.mp3"
- },
- {
-  "id": "junior2_s005",
-  "type": "sentence",
-  "en": "Although it was raining, we went out.",
-  "cn": "尽管下雨，我们还是出门了。",
-  "tip": "although 不与 but 连用",
-  "grade": "junior2",
-  "audio_slow": "junior2_s005_slow.mp3",
-  "audio_normal": "junior2_s005_normal.mp3"
- },
- {
-  "id": "junior2_s006",
-  "type": "sentence",
-  "en": "My teacher gave me some useful advice.",
-  "cn": "老师给了我一些有用的建议。",
-  "tip": "advice 不可数",
-  "grade": "junior2",
-  "audio_slow": "junior2_s006_slow.mp3",
-  "audio_normal": "junior2_s006_normal.mp3"
- }
+  {
+    "id": "junior2_s001",
+    "type": "sentence",
+    "en": "How can I improve my spoken English?",
+    "cn": "我该怎么提高我的英语口语？",
+    "tip": "spoken English 是固定搭配",
+    "grade": "junior2",
+    "audio_slow": "junior2_s001_slow.mp3",
+    "audio_normal": "junior2_s001_normal.mp3"
+  },
+  {
+    "id": "junior2_s002",
+    "type": "sentence",
+    "en": "It is helpful to communicate with others.",
+    "cn": "和别人交流是有帮助的。",
+    "tip": "It is + adj. + to do 句型",
+    "grade": "junior2",
+    "audio_slow": "junior2_s002_slow.mp3",
+    "audio_normal": "junior2_s002_normal.mp3"
+  },
+  {
+    "id": "junior2_s003",
+    "type": "sentence",
+    "en": "Unless you practise, you will not make progress.",
+    "cn": "除非你练习，否则不会进步。",
+    "tip": "unless 引导条件状语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_s003_slow.mp3",
+    "audio_normal": "junior2_s003_normal.mp3"
+  },
+  {
+    "id": "junior2_s004",
+    "type": "sentence",
+    "en": "I prefer reading to watching TV.",
+    "cn": "比起看电视，我更喜欢读书。",
+    "tip": "prefer A to B 中 to 是介词",
+    "grade": "junior2",
+    "audio_slow": "junior2_s004_slow.mp3",
+    "audio_normal": "junior2_s004_normal.mp3"
+  },
+  {
+    "id": "junior2_s005",
+    "type": "sentence",
+    "en": "Although it was raining, we went out.",
+    "cn": "尽管下雨，我们还是出门了。",
+    "tip": "although 不与 but 连用",
+    "grade": "junior2",
+    "audio_slow": "junior2_s005_slow.mp3",
+    "audio_normal": "junior2_s005_normal.mp3"
+  },
+  {
+    "id": "junior2_s006",
+    "type": "sentence",
+    "en": "My teacher gave me some useful advice.",
+    "cn": "老师给了我一些有用的建议。",
+    "tip": "advice 不可数",
+    "grade": "junior2",
+    "audio_slow": "junior2_s006_slow.mp3",
+    "audio_normal": "junior2_s006_normal.mp3"
+  },
+  {
+    "id": "junior2_s007",
+    "type": "sentence",
+    "en": "It is necessary for us to learn to manage our time.",
+    "cn": "学会管理时间对我们来说很有必要。",
+    "tip": "It is necessary for sb to do",
+    "grade": "junior2",
+    "audio_slow": "junior2_s007_slow.mp3",
+    "audio_normal": "junior2_s007_normal.mp3"
+  },
+  {
+    "id": "junior2_s008",
+    "type": "sentence",
+    "en": "Compared with last year, my grades have improved.",
+    "cn": "与去年相比，我的成绩提高了。",
+    "tip": "compared with 过去分词作状语",
+    "grade": "junior2",
+    "audio_slow": "junior2_s008_slow.mp3",
+    "audio_normal": "junior2_s008_normal.mp3"
+  },
+  {
+    "id": "junior2_s009",
+    "type": "sentence",
+    "en": "I wonder why he refused our invitation.",
+    "cn": "我想知道他为什么拒绝了我们的邀请。",
+    "tip": "wonder + 宾语从句（陈述语序）",
+    "grade": "junior2",
+    "audio_slow": "junior2_s009_slow.mp3",
+    "audio_normal": "junior2_s009_normal.mp3"
+  },
+  {
+    "id": "junior2_s010",
+    "type": "sentence",
+    "en": "She explained the problem to me patiently.",
+    "cn": "她耐心地向我解释这个问题。",
+    "tip": "explain sth to sb",
+    "grade": "junior2",
+    "audio_slow": "junior2_s010_slow.mp3",
+    "audio_normal": "junior2_s010_normal.mp3"
+  },
+  {
+    "id": "junior2_s011",
+    "type": "sentence",
+    "en": "Sharing your feelings can make you feel better.",
+    "cn": "分享感受会让你好受些。",
+    "tip": "动名词作主语",
+    "grade": "junior2",
+    "audio_slow": "junior2_s011_slow.mp3",
+    "audio_normal": "junior2_s011_normal.mp3"
+  },
+  {
+    "id": "junior2_s012",
+    "type": "sentence",
+    "en": "We must consider both the advantages and disadvantages.",
+    "cn": "我们必须考虑利弊两方面。",
+    "tip": "both ... and",
+    "grade": "junior2",
+    "audio_slow": "junior2_s012_slow.mp3",
+    "audio_normal": "junior2_s012_normal.mp3"
+  },
+  {
+    "id": "junior2_s013",
+    "type": "sentence",
+    "en": "Try to solve the problem instead of complaining.",
+    "cn": "试着解决问题而不是抱怨。",
+    "tip": "instead of + doing",
+    "grade": "junior2",
+    "audio_slow": "junior2_s013_slow.mp3",
+    "audio_normal": "junior2_s013_normal.mp3"
+  },
+  {
+    "id": "junior2_s014",
+    "type": "sentence",
+    "en": "I realized that trusting others is important.",
+    "cn": "我意识到信任他人很重要。",
+    "tip": "that 引导宾语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_s014_slow.mp3",
+    "audio_normal": "junior2_s014_normal.mp3"
+  },
+  {
+    "id": "junior2_s015",
+    "type": "sentence",
+    "en": "Don't be worried about the exam.",
+    "cn": "别担心考试。",
+    "tip": "be worried about",
+    "grade": "junior2",
+    "audio_slow": "junior2_s015_slow.mp3",
+    "audio_normal": "junior2_s015_normal.mp3"
+  },
+  {
+    "id": "junior2_s016",
+    "type": "sentence",
+    "en": "Our city has developed quickly in recent years.",
+    "cn": "近几年我们城市发展很快。",
+    "tip": "现在完成时 has developed",
+    "grade": "junior2",
+    "audio_slow": "junior2_s016_slow.mp3",
+    "audio_normal": "junior2_s016_normal.mp3"
+  },
+  {
+    "id": "junior2_s017",
+    "type": "sentence",
+    "en": "The purpose of this activity is to help others.",
+    "cn": "这次活动的目的是帮助他人。",
+    "tip": "purpose 作主语 + is to do",
+    "grade": "junior2",
+    "audio_slow": "junior2_s017_slow.mp3",
+    "audio_normal": "junior2_s017_normal.mp3"
+  },
+  {
+    "id": "junior2_s018",
+    "type": "sentence",
+    "en": "It is possible to make friends online.",
+    "cn": "在网上交友是可能的。",
+    "tip": "It is + adj + to do",
+    "grade": "junior2",
+    "audio_slow": "junior2_s018_slow.mp3",
+    "audio_normal": "junior2_s018_normal.mp3"
+  },
+  {
+    "id": "junior2_s019",
+    "type": "sentence",
+    "en": "Could you share your experience with us?",
+    "cn": "你能和我们分享你的经历吗？",
+    "tip": "share sth with sb",
+    "grade": "junior2",
+    "audio_slow": "junior2_s019_slow.mp3",
+    "audio_normal": "junior2_s019_normal.mp3"
+  },
+  {
+    "id": "junior2_s020",
+    "type": "sentence",
+    "en": "He managed to finish the work before dinner.",
+    "cn": "他设法在晚饭前完成了工作。",
+    "tip": "manage to do 设法做到",
+    "grade": "junior2",
+    "audio_slow": "junior2_s020_slow.mp3",
+    "audio_normal": "junior2_s020_normal.mp3"
+  },
+  {
+    "id": "junior2_s021",
+    "type": "sentence",
+    "en": "My teacher told me to be more careful with details.",
+    "cn": "老师让我更注意细节。",
+    "tip": "tell sb to do",
+    "grade": "junior2",
+    "audio_slow": "junior2_s021_slow.mp3",
+    "audio_normal": "junior2_s021_normal.mp3"
+  },
+  {
+    "id": "junior2_s022",
+    "type": "sentence",
+    "en": "I have been to the Great Wall twice.",
+    "cn": "我去过长城两次。",
+    "tip": "现在完成时 have been to",
+    "grade": "junior2",
+    "audio_slow": "junior2_s022_slow.mp3",
+    "audio_normal": "junior2_s022_normal.mp3"
+  },
+  {
+    "id": "junior2_s023",
+    "type": "sentence",
+    "en": "The film was so boring that I fell asleep.",
+    "cn": "这部电影太无聊，我睡着了。",
+    "tip": "so ... that",
+    "grade": "junior2",
+    "audio_slow": "junior2_s023_slow.mp3",
+    "audio_normal": "junior2_s023_normal.mp3"
+  },
+  {
+    "id": "junior2_s024",
+    "type": "sentence",
+    "en": "If it rains tomorrow, we will stay at home.",
+    "cn": "如果明天下雨，我们就待在家。",
+    "tip": "if 从句用一般现在时",
+    "grade": "junior2",
+    "audio_slow": "junior2_s024_slow.mp3",
+    "audio_normal": "junior2_s024_normal.mp3"
+  },
+  {
+    "id": "junior2_s025",
+    "type": "sentence",
+    "en": "He is used to getting up early.",
+    "cn": "他习惯早起。",
+    "tip": "be used to doing",
+    "grade": "junior2",
+    "audio_slow": "junior2_s025_slow.mp3",
+    "audio_normal": "junior2_s025_normal.mp3"
+  },
+  {
+    "id": "junior2_s026",
+    "type": "sentence",
+    "en": "I would rather walk than take a bus.",
+    "cn": "我宁愿走路也不坐公交。",
+    "tip": "would rather A than B",
+    "grade": "junior2",
+    "audio_slow": "junior2_s026_slow.mp3",
+    "audio_normal": "junior2_s026_normal.mp3"
+  },
+  {
+    "id": "junior2_s027",
+    "type": "sentence",
+    "en": "She asked me whether I had finished the report.",
+    "cn": "她问我是否完成了报告。",
+    "tip": "whether 引导宾语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_s027_slow.mp3",
+    "audio_normal": "junior2_s027_normal.mp3"
+  },
+  {
+    "id": "junior2_s028",
+    "type": "sentence",
+    "en": "The shop opens at nine and closes at ten.",
+    "cn": "商店九点开、十点关。",
+    "tip": "and 连接并列谓语",
+    "grade": "junior2",
+    "audio_slow": "junior2_s028_slow.mp3",
+    "audio_normal": "junior2_s028_normal.mp3"
+  },
+  {
+    "id": "junior2_s029",
+    "type": "sentence",
+    "en": "We are looking forward to the summer holiday.",
+    "cn": "我们正期待着暑假。",
+    "tip": "look forward to + 名词/doing",
+    "grade": "junior2",
+    "audio_slow": "junior2_s029_slow.mp3",
+    "audio_normal": "junior2_s029_normal.mp3"
+  },
+  {
+    "id": "junior2_s030",
+    "type": "sentence",
+    "en": "Not only does he sing well, but he also dances well.",
+    "cn": "他不仅歌唱得好，舞也跳得好。",
+    "tip": "not only 置句首部分倒装",
+    "grade": "junior2",
+    "audio_slow": "junior2_s030_slow.mp3",
+    "audio_normal": "junior2_s030_normal.mp3"
+  },
+  {
+    "id": "junior2_s031",
+    "type": "sentence",
+    "en": "This is the book that I told you about.",
+    "cn": "这就是我跟你说过的那本书。",
+    "tip": "that 引导定语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_s031_slow.mp3",
+    "audio_normal": "junior2_s031_normal.mp3"
+  },
+  {
+    "id": "junior2_s032",
+    "type": "sentence",
+    "en": "I will call you as soon as I arrive.",
+    "cn": "我一到就给你打电话。",
+    "tip": "as soon as 从句用一般现在时",
+    "grade": "junior2",
+    "audio_slow": "junior2_s032_slow.mp3",
+    "audio_normal": "junior2_s032_normal.mp3"
+  }
 ]

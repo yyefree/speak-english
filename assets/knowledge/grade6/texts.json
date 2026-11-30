@@ -1,12 +1,52 @@
 [
- {
-  "id": "grade6_t001",
-  "type": "text",
-  "en": "Everyone has hobbies. Some like reading, and some like sports. Hobbies make our life colourful and help us relax after school.",
-  "cn": "每个人都有爱好。有人喜欢阅读，有人喜欢运动。爱好让生活多彩，也帮我们放学后放松。",
-  "tip": "议论文小段落",
-  "grade": "grade6",
-  "audio_slow": "grade6_t001_slow.mp3",
-  "audio_normal": "grade6_t001_normal.mp3"
- }
+  {
+    "id": "grade6_t001",
+    "type": "text",
+    "en": "Everyone has hobbies. Some like reading, and some like sports. Hobbies make our life colourful and help us relax after school.",
+    "cn": "每个人都有爱好。有人喜欢阅读，有人喜欢运动。爱好让生活多彩，也帮我们放学后放松。",
+    "tip": "议论文小段落",
+    "grade": "grade6",
+    "audio_slow": "grade6_t001_slow.mp3",
+    "audio_normal": "grade6_t001_normal.mp3"
+  },
+  {
+    "id": "grade6_t002",
+    "type": "text",
+    "en": "A Letter to My Future Self\nDear future me, I hope you are healthy and happy. Right now I am a student in Grade Six. I am a little afraid of the new school, but I am also excited. I will work hard and make new friends. Please remember: be kind, be brave, and never give up.",
+    "cn": "写给未来的自己\n亲爱的未来的我，希望你健康快乐。现在的我是六年级学生，对新学校有点害怕，但也很兴奋。我会努力学习、交新朋友。请记住：善良、勇敢、永不放弃。",
+    "tip": "六年级短文，书信体",
+    "grade": "grade6",
+    "audio_slow": "grade6_t002_slow.mp3",
+    "audio_normal": "grade6_t002_normal.mp3"
+  },
+  {
+    "id": "grade6_t003",
+    "type": "text",
+    "en": "Small Habits, Big Change\nNobody can change the world in one day, but everyone can change a little every day. Getting up ten minutes earlier gives you a calm morning. Reading for twenty minutes adds up to over a hundred hours a year. Small habits are like seeds: invisible today, powerful tomorrow.",
+    "cn": "小习惯，大改变\n没有人能一天改变世界，但每个人都能每天改变一点。早起床十分钟，你就有从容的早晨；每天读二十分钟书，一年就是一百多个小时。小习惯像种子：今天看不见，明天很有力。",
+    "tip": "六年级短文，习惯与坚持",
+    "grade": "grade6",
+    "audio_slow": "grade6_t003_slow.mp3",
+    "audio_normal": "grade6_t003_normal.mp3"
+  },
+  {
+    "id": "grade6_t004",
+    "type": "text",
+    "en": "The Power of Teamwork\nLast term our class had a singing competition. At first we argued about the song. Then we decided to vote. Everyone practiced at noon and helped each other. On the day of the competition, we sang together and won second prize. I learned that teamwork makes ordinary people do extraordinary things.",
+    "cn": "团队合作的力量\n上学期我们班参加歌唱比赛。起初大家为选歌争论，后来决定投票。每个人中午都练习、互相帮助。比赛那天我们一起唱，得了二等奖。我明白了团队合作能让普通人做出不平凡的事。",
+    "tip": "六年级短文，团队合作",
+    "grade": "grade6",
+    "audio_slow": "grade6_t004_slow.mp3",
+    "audio_normal": "grade6_t004_normal.mp3"
+  },
+  {
+    "id": "grade6_t005",
+    "type": "text",
+    "en": "Why We Should Read\nReading opens a window to the world. It takes us to places we have never been and lets us meet people we will never know. Reading also makes us patient, because a good story needs time. When you feel bored, pick up a book; when you feel sad, a book can be a quiet friend.",
+    "cn": "为什么要读书\n阅读为我们打开一扇看世界的窗，带我们去没去过的地方，遇见不会认识的人。阅读也让我们变得有耐心，因为好故事需要时间。无聊时拿起一本书，难过时书是安静的朋友。",
+    "tip": "六年级短文，阅读主题",
+    "grade": "grade6",
+    "audio_slow": "grade6_t005_slow.mp3",
+    "audio_normal": "grade6_t005_normal.mp3"
+  }
 ]

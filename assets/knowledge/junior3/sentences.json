@@ -1,62 +1,322 @@
 [
- {
-  "id": "junior3_s001",
-  "type": "sentence",
-  "en": "Life is full of challenges and chances.",
-  "cn": "生活充满挑战与机会。",
-  "tip": "be full of 后接名词",
-  "grade": "junior3",
-  "audio_slow": "junior3_s001_slow.mp3",
-  "audio_normal": "junior3_s001_normal.mp3"
- },
- {
-  "id": "junior3_s002",
-  "type": "sentence",
-  "en": "I have realized that nothing is impossible.",
-  "cn": "我意识到一切皆有可能。",
-  "tip": "that 引导宾语从句",
-  "grade": "junior3",
-  "audio_slow": "junior3_s002_slow.mp3",
-  "audio_normal": "junior3_s002_normal.mp3"
- },
- {
-  "id": "junior3_s003",
-  "type": "sentence",
-  "en": "We should take responsibility for our choices.",
-  "cn": "我们应该为自己的选择负责。",
-  "tip": "take responsibility for 固定搭配",
-  "grade": "junior3",
-  "audio_slow": "junior3_s003_slow.mp3",
-  "audio_normal": "junior3_s003_normal.mp3"
- },
- {
-  "id": "junior3_s004",
-  "type": "sentence",
-  "en": "It is our effort that makes us stronger.",
-  "cn": "是我们的努力让我们更强大。",
-  "tip": "强调句 It is … that …",
-  "grade": "junior3",
-  "audio_slow": "junior3_s004_slow.mp3",
-  "audio_normal": "junior3_s004_normal.mp3"
- },
- {
-  "id": "junior3_s005",
-  "type": "sentence",
-  "en": "Keep a balanced attitude towards exams.",
-  "cn": "以平衡的心态对待考试。",
-  "tip": "attitude towards 对…的态度",
-  "grade": "junior3",
-  "audio_slow": "junior3_s005_slow.mp3",
-  "audio_normal": "junior3_s005_normal.mp3"
- },
- {
-  "id": "junior3_s006",
-  "type": "sentence",
-  "en": "Never give up, whatever happens.",
-  "cn": "无论发生什么，都不要放弃。",
-  "tip": "whatever 引导让步状语从句",
-  "grade": "junior3",
-  "audio_slow": "junior3_s006_slow.mp3",
-  "audio_normal": "junior3_s006_normal.mp3"
- }
+  {
+    "id": "junior3_s001",
+    "type": "sentence",
+    "en": "Life is full of challenges and chances.",
+    "cn": "生活充满挑战与机会。",
+    "tip": "be full of 后接名词",
+    "grade": "junior3",
+    "audio_slow": "junior3_s001_slow.mp3",
+    "audio_normal": "junior3_s001_normal.mp3"
+  },
+  {
+    "id": "junior3_s002",
+    "type": "sentence",
+    "en": "I have realized that nothing is impossible.",
+    "cn": "我意识到一切皆有可能。",
+    "tip": "that 引导宾语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s002_slow.mp3",
+    "audio_normal": "junior3_s002_normal.mp3"
+  },
+  {
+    "id": "junior3_s003",
+    "type": "sentence",
+    "en": "We should take responsibility for our choices.",
+    "cn": "我们应该为自己的选择负责。",
+    "tip": "take responsibility for 固定搭配",
+    "grade": "junior3",
+    "audio_slow": "junior3_s003_slow.mp3",
+    "audio_normal": "junior3_s003_normal.mp3"
+  },
+  {
+    "id": "junior3_s004",
+    "type": "sentence",
+    "en": "It is our effort that makes us stronger.",
+    "cn": "是我们的努力让我们更强大。",
+    "tip": "强调句 It is … that …",
+    "grade": "junior3",
+    "audio_slow": "junior3_s004_slow.mp3",
+    "audio_normal": "junior3_s004_normal.mp3"
+  },
+  {
+    "id": "junior3_s005",
+    "type": "sentence",
+    "en": "Keep a balanced attitude towards exams.",
+    "cn": "以平衡的心态对待考试。",
+    "tip": "attitude towards 对…的态度",
+    "grade": "junior3",
+    "audio_slow": "junior3_s005_slow.mp3",
+    "audio_normal": "junior3_s005_normal.mp3"
+  },
+  {
+    "id": "junior3_s006",
+    "type": "sentence",
+    "en": "Never give up, whatever happens.",
+    "cn": "无论发生什么，都不要放弃。",
+    "tip": "whatever 引导让步状语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s006_slow.mp3",
+    "audio_normal": "junior3_s006_normal.mp3"
+  },
+  {
+    "id": "junior3_s007",
+    "type": "sentence",
+    "en": "You should concentrate on what the teacher says.",
+    "cn": "你应该集中注意力听老师讲。",
+    "tip": "concentrate on",
+    "grade": "junior3",
+    "audio_slow": "junior3_s007_slow.mp3",
+    "audio_normal": "junior3_s007_normal.mp3"
+  },
+  {
+    "id": "junior3_s008",
+    "type": "sentence",
+    "en": "It is not easy to overcome difficulties alone.",
+    "cn": "独自克服困难并不容易。",
+    "tip": "It is + adj + to do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s008_slow.mp3",
+    "audio_normal": "junior3_s008_normal.mp3"
+  },
+  {
+    "id": "junior3_s009",
+    "type": "sentence",
+    "en": "She insisted on practicing speaking every day.",
+    "cn": "她坚持每天练习口语。",
+    "tip": "insist on doing",
+    "grade": "junior3",
+    "audio_slow": "junior3_s009_slow.mp3",
+    "audio_normal": "junior3_s009_normal.mp3"
+  },
+  {
+    "id": "junior3_s010",
+    "type": "sentence",
+    "en": "Good attitude matters more than talent sometimes.",
+    "cn": "有时好的态度比天赋更重要。",
+    "tip": "matter 作动词",
+    "grade": "junior3",
+    "audio_slow": "junior3_s010_slow.mp3",
+    "audio_normal": "junior3_s010_normal.mp3"
+  },
+  {
+    "id": "junior3_s011",
+    "type": "sentence",
+    "en": "I gradually became confident in my own ability.",
+    "cn": "我逐渐对自己的能力有了信心。",
+    "tip": "be confident in",
+    "grade": "junior3",
+    "audio_slow": "junior3_s011_slow.mp3",
+    "audio_normal": "junior3_s011_normal.mp3"
+  },
+  {
+    "id": "junior3_s012",
+    "type": "sentence",
+    "en": "Are you aware of the importance of sleep?",
+    "cn": "你意识到睡眠的重要性了吗？",
+    "tip": "be aware of",
+    "grade": "junior3",
+    "audio_slow": "junior3_s012_slow.mp3",
+    "audio_normal": "junior3_s012_normal.mp3"
+  },
+  {
+    "id": "junior3_s013",
+    "type": "sentence",
+    "en": "Stress can be harmful to our mental health.",
+    "cn": "压力可能对我们的心理健康有害。",
+    "tip": "be harmful to",
+    "grade": "junior3",
+    "audio_slow": "junior3_s013_slow.mp3",
+    "audio_normal": "junior3_s013_normal.mp3"
+  },
+  {
+    "id": "junior3_s014",
+    "type": "sentence",
+    "en": "He determined to study harder this term.",
+    "cn": "他决心这学期更努力学习。",
+    "tip": "determine to do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s014_slow.mp3",
+    "audio_normal": "junior3_s014_normal.mp3"
+  },
+  {
+    "id": "junior3_s015",
+    "type": "sentence",
+    "en": "Doing sports is an efficient way to relax.",
+    "cn": "运动是放松的高效方式。",
+    "tip": "动名词 + is",
+    "grade": "junior3",
+    "audio_slow": "junior3_s015_slow.mp3",
+    "audio_normal": "junior3_s015_normal.mp3"
+  },
+  {
+    "id": "junior3_s016",
+    "type": "sentence",
+    "en": "We should take responsibility for our own choices.",
+    "cn": "我们应该为自己的选择负责。",
+    "tip": "take responsibility for",
+    "grade": "junior3",
+    "audio_slow": "junior3_s016_slow.mp3",
+    "audio_normal": "junior3_s016_normal.mp3"
+  },
+  {
+    "id": "junior3_s017",
+    "type": "sentence",
+    "en": "Regretting the past will not change anything.",
+    "cn": "后悔过去改变不了什么。",
+    "tip": "动名词作主语",
+    "grade": "junior3",
+    "audio_slow": "junior3_s017_slow.mp3",
+    "audio_normal": "junior3_s017_normal.mp3"
+  },
+  {
+    "id": "junior3_s018",
+    "type": "sentence",
+    "en": "Various activities help us develop different skills.",
+    "cn": "各种活动帮助我们发展不同的技能。",
+    "tip": "help sb do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s018_slow.mp3",
+    "audio_normal": "junior3_s018_normal.mp3"
+  },
+  {
+    "id": "junior3_s019",
+    "type": "sentence",
+    "en": "Her words motivated me to keep going.",
+    "cn": "她的话激励我继续前进。",
+    "tip": "motivate sb to do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s019_slow.mp3",
+    "audio_normal": "junior3_s019_normal.mp3"
+  },
+  {
+    "id": "junior3_s020",
+    "type": "sentence",
+    "en": "If you make a clear target, you will see progress.",
+    "cn": "如果定下明确目标，你会看到进步。",
+    "tip": "if 从句 + 主句 will",
+    "grade": "junior3",
+    "audio_slow": "junior3_s020_slow.mp3",
+    "audio_normal": "junior3_s020_normal.mp3"
+  },
+  {
+    "id": "junior3_s021",
+    "type": "sentence",
+    "en": "The more you practice, the better you will be.",
+    "cn": "练得越多，你就会越好。",
+    "tip": "the more ... the better",
+    "grade": "junior3",
+    "audio_slow": "junior3_s021_slow.mp3",
+    "audio_normal": "junior3_s021_normal.mp3"
+  },
+  {
+    "id": "junior3_s022",
+    "type": "sentence",
+    "en": "It was not until midnight that he stopped working.",
+    "cn": "直到半夜他才停止工作。",
+    "tip": "not until 强调句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s022_slow.mp3",
+    "audio_normal": "junior3_s022_normal.mp3"
+  },
+  {
+    "id": "junior3_s023",
+    "type": "sentence",
+    "en": "Although it was raining, they went on with the game.",
+    "cn": "尽管下着雨，他们继续比赛。",
+    "tip": "although 不与 but 连用",
+    "grade": "junior3",
+    "audio_slow": "junior3_s023_slow.mp3",
+    "audio_normal": "junior3_s023_normal.mp3"
+  },
+  {
+    "id": "junior3_s024",
+    "type": "sentence",
+    "en": "I am sure that he will pass the exam.",
+    "cn": "我确信他会通过考试。",
+    "tip": "be sure that 从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s024_slow.mp3",
+    "audio_normal": "junior3_s024_normal.mp3"
+  },
+  {
+    "id": "junior3_s025",
+    "type": "sentence",
+    "en": "The teacher asked us not to waste time.",
+    "cn": "老师让我们不要浪费时间。",
+    "tip": "ask sb not to do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s025_slow.mp3",
+    "audio_normal": "junior3_s025_normal.mp3"
+  },
+  {
+    "id": "junior3_s026",
+    "type": "sentence",
+    "en": "Neither of the answers is correct.",
+    "cn": "两个答案都不正确。",
+    "tip": "neither of + 复数，谓语用单数",
+    "grade": "junior3",
+    "audio_slow": "junior3_s026_slow.mp3",
+    "audio_normal": "junior3_s026_normal.mp3"
+  },
+  {
+    "id": "junior3_s027",
+    "type": "sentence",
+    "en": "He explained why he was late for class.",
+    "cn": "他解释了上课迟到的原因。",
+    "tip": "why 引导宾语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s027_slow.mp3",
+    "audio_normal": "junior3_s027_normal.mp3"
+  },
+  {
+    "id": "junior3_s028",
+    "type": "sentence",
+    "en": "I wish I could speak English as fluently as you.",
+    "cn": "我希望我能像你一样流利地说英语。",
+    "tip": "wish + 虚拟语气",
+    "grade": "junior3",
+    "audio_slow": "junior3_s028_slow.mp3",
+    "audio_normal": "junior3_s028_normal.mp3"
+  },
+  {
+    "id": "junior3_s029",
+    "type": "sentence",
+    "en": "The problem is how we can finish it on time.",
+    "cn": "问题是我们如何按时完成。",
+    "tip": "how 引导表语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s029_slow.mp3",
+    "audio_normal": "junior3_s029_normal.mp3"
+  },
+  {
+    "id": "junior3_s030",
+    "type": "sentence",
+    "en": "Do you mind if I open the window?",
+    "cn": "我开窗你介意吗？",
+    "tip": "Do you mind if 从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s030_slow.mp3",
+    "audio_normal": "junior3_s030_normal.mp3"
+  },
+  {
+    "id": "junior3_s031",
+    "type": "sentence",
+    "en": "It is three years since we met last time.",
+    "cn": "我们上次见面已三年了。",
+    "tip": "It is + 时间 + since",
+    "grade": "junior3",
+    "audio_slow": "junior3_s031_slow.mp3",
+    "audio_normal": "junior3_s031_normal.mp3"
+  },
+  {
+    "id": "junior3_s032",
+    "type": "sentence",
+    "en": "Practice makes it possible to master a skill.",
+    "cn": "练习让掌握技能成为可能。",
+    "tip": "make it + adj + to do",
+    "grade": "junior3",
+    "audio_slow": "junior3_s032_slow.mp3",
+    "audio_normal": "junior3_s032_normal.mp3"
+  }
 ]
