@@ -46,6 +46,20 @@ bash build.sh          # 产物：build/… 与根目录 开口说英语-v<版�
 - 模型为英文小模型（约 40MB），识别对安静环境更友好；嘈杂环境建议用打字模式兜底
 - 仅 Android，未适配 iOS / 平板横屏
 
+## 许可证
+
+本项目代码以 **MIT License** 发布，见 [LICENSE](LICENSE)。
+
+第三方组件与其授权（各自保留原许可）：
+
+| 组件 | 用途 | 许可 |
+| --- | --- | --- |
+| [alphacep/vosk-api](https://github.com/alphacep/vosk-api)（`vosk.aar`） | 离线语音识别 | Apache-2.0 |
+| [vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models) | 英文识别模型 | Apache-2.0 |
+| [java-native-access/jna](https://github.com/java-native-access/jna)（`jna.aar`） | Vosk 的原生调用绑定 | LGPL-2.1 / Apache-2.0 双许可 |
+
+> 二次分发时请保留上述组件的版权与许可声明；`assets/wav` 下的示范音为本项目自制素材，随 MIT 一并授权。
+
 ## 反馈
 
 遇到闪退可看 App 内「运行自检」面板的日志；提 issue 时附上机型、Android 版本、复现步骤。
