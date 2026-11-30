@@ -29,18 +29,25 @@ jobs:
           java-version: '11'
 
       - name: 准备 Android SDK（platform-33 + build-tools 33.0.2）
+        shell: bash
         run: |
           SDK="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
-          if [ ! -x "$SDK/cmdline-tools/latest/bin/sdkmanager" ]; then
-            echo "::error::找不到 sdkmanager：$SDK/cmdline-tools/latest/bin"
+          BT="$SDK/build-tools/33.0.2"
+          SDKM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$BT/aapt2" ] || [ ! -f "$SDK/platforms/android-33/android.jar" ]; then
+            echo "runner 缺组件，尝试安装"
+            if [ -x "$SDKM" ]; then
+              yes | "$SDKM" --licenses > /dev/null 2>&1 || true
+              "$SDKM" "platforms;android-33" "build-tools;33.0.2" || true
+            fi
+          fi
+          if [ ! -x "$BT/aapt2" ]; then
+            echo "::error::aapt2 缺失：$BT/aapt2（runner 镜像变了？）"
             exit 1
           fi
           echo "SDK = $SDK"
-          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
-          "$SDK/cmdline-tools/latest/bin/sdkmanager" \
-            "platforms;android-33" "build-tools;33.0.2" > /dev/null
           echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
-          "$SDK/build-tools/33.0.2/aapt2" version
+          "$BT/aapt2" version
 
       - name: 编译
         run: |
