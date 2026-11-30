@@ -1,0 +1,33 @@
+开口说英语（speak-english）
+Copyright 2026 yyefree
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+--------------------------------------------------------------------------------
+本软件包含的第三方组件，其版权与许可归各自权利人所有：
+
+1. Vosk (vosk.aar) — https://github.com/alphacep/vosk-api
+   Copyright 2019 Alpha Cephei Inc.
+   Licensed under the Apache License, Version 2.0
+
+2. vosk-model-small-en-us-0.15 — https://alphacephei.com/vosk/models
+   Copyright Alpha Cephei Inc.
+   Licensed under the Apache License, Version 2.0
+
+3. JNA (jna.aar) — https://github.com/java-native-access/jna
+   Copyright 2007-2024 Timothy Wall and contributors
+   Dual licensed under LGPL-2.1 and Apache License, Version 2.0
+   本项目按 Apache License, Version 2.0 使用
+
+--------------------------------------------------------------------------------
+assets/wav/ 下的英语示范音为本项目自制素材，随本许可证一并授权。

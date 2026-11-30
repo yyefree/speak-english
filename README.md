@@ -48,17 +48,19 @@ bash build.sh          # 产物：build/… 与根目录 开口说英语-v<版�
 
 ## 许可证
 
-本项目代码以 **MIT License** 发布，见 [LICENSE](LICENSE)。
+本项目以 **Apache License 2.0** 发布，全文见 [LICENSE](LICENSE)，版权与第三方归属见 [NOTICE](NOTICE)。
 
-第三方组件与其授权（各自保留原许可）：
+选 Apache-2.0 而不是 MIT 的原因：它带**明确的专利授权条款**（贡献者不因你使用本项目而对你主张专利），商用、公司内部分发都更稳；代价是要保留 NOTICE、并在修改文件时标注变更。
+
+第三方组件与其授权（各自保留原许可，均已列在 NOTICE）：
 
 | 组件 | 用途 | 许可 |
 | --- | --- | --- |
 | [alphacep/vosk-api](https://github.com/alphacep/vosk-api)（`vosk.aar`） | 离线语音识别 | Apache-2.0 |
 | [vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models) | 英文识别模型 | Apache-2.0 |
-| [java-native-access/jna](https://github.com/java-native-access/jna)（`jna.aar`） | Vosk 的原生调用绑定 | LGPL-2.1 / Apache-2.0 双许可 |
+| [java-native-access/jna](https://github.com/java-native-access/jna)（`jna.aar`） | Vosk 的原生调用绑定 | LGPL-2.1 / Apache-2.0 双许可（本项目按 Apache-2.0 用） |
 
-> 二次分发时请保留上述组件的版权与许可声明；`assets/wav` 下的示范音为本项目自制素材，随 MIT 一并授权。
+> 二次分发请保留 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)；`assets/wav` 下的示范音为本项目自制素材，随本许可证一并授权。
 
 ## 反馈
 
