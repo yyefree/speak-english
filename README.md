@@ -1,0 +1,51 @@
+# 开口说英语（Talk English）
+
+给小学生练口语的原生 Android App：**听示范 → 跟读 → 本地离线识别 → 逐词评分 → 亮星星**。全程离线，录音不上传。
+
+- 包名 `com.talkid.app`｜minSdk 23｜targetSdk 33｜语言：Java（无 Gradle，纯命令行构建）
+- 识别引擎：Vosk 0.3.47 + `vosk-model-small-en-us-0.15`（离线，模型打包在 assets）
+- 当前版本：**v1.2.7**
+
+## 功能
+
+1. **6 个单元 48 句**（小学三年级起步）：打招呼 · 数字 · 颜色 · 动物 · 食物 · 家庭，每单元 8 句，每句带中文与发音小贴士
+2. **听**：TTS / 预生成音频朗读，正常、慢速两档
+3. **说**：点麦克风开始，再点结束，实时显示「听到：…」中间结果
+4. **评分**：识别结果与目标句做词级对齐（LCS + 动态规划），逐词染色（读到绿、漏读红），三星制（≥85% 三星 / ≥60% 两星 / ≥30% 一星），并提示漏了哪些词
+5. **激励**：星星动画与提示音、单元进度、总星星、连续练习天数、今日已练句数
+6. **兜底**：麦克风或识别引擎不可用时，可切「打字」模式照样评分
+7. **隐私**：识别与评分全在本地，`RECORD_AUDIO` 只用于当次跟读，代码里没有任何上传逻辑
+
+## 目录结构
+
+```
+AndroidManifest.xml        清单（权限仅 INTERNET/RECORD_AUDIO 等本地所需）
+build.sh                   一键构建脚本（aapt2 + javac + d8 + zipalign + apksigner）
+java/com/talkid/app/       全部 Java 源码（10 个类）
+res/                       图标与字符串
+assets/wav/                预生成的示范音（每句正常/慢速两份，运行时播的就是它）
+assets/vosk-model.zip      离线识别模型（首次进入练习页解压到私有目录）
+vosk.aar / jna.aar         Vosk 与 JNA 依赖
+```
+
+## 怎么构建
+
+前置：JDK 11+、Android SDK（`platforms/android-33`、`build-tools/33.0.2`）、`zip`。
+
+```bash
+export JAVA_HOME=/path/to/jdk11
+export ANDROID_SDK_ROOT=~/android-sdk
+bash build.sh          # 产物：build/… 与根目录 开口说英语-v<版本>.apk
+```
+
+签名用自己生成的 keystore（仓库里**不含**任何签名密钥），`build.sh` 会在缺失时自动生成一个自用密钥。
+
+## 已知边界
+
+- 评分是「识别结果与目标句的词级重合度」，**不是音素级发音评分**，不做精度夸大
+- 模型为英文小模型（约 40MB），识别对安静环境更友好；嘈杂环境建议用打字模式兜底
+- 仅 Android，未适配 iOS / 平板横屏
+
+## 反馈
+
+遇到闪退可看 App 内「运行自检」面板的日志；提 issue 时附上机型、Android 版本、复现步骤。

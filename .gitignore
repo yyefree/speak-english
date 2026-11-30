@@ -1,0 +1,24 @@
+# 构建中间产物
+build/
+*.apk
+*.apk.idsig
+
+# 签名密钥：绝不入库
+keystore.jks
+*.jks
+
+# 依赖解包目录与原始模型副本（可由 aar / assets 还原）
+vosk_extract/
+jna_extract/
+vosk-model-small-en-us-0.15/
+model.zip
+
+# 未使用的旧版音源（已被 assets/wav 取代）
+assets/audio/
+
+# 系统与编辑器垃圾
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
