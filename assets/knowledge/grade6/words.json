@@ -78,5 +78,155 @@
     "grade": "grade6",
     "audio_slow": "grade6_w008_slow.wav",
     "audio_normal": "grade6_w008_normal.wav"
+  },
+  {
+    "id": "grade6_w010",
+    "grade": "grade6",
+    "type": "word",
+    "en": "dream",
+    "cn": "n. 梦想",
+    "tip": "职业话题",
+    "audio_slow": "grade6_w010_slow.wav",
+    "audio_normal": "grade6_w010_normal.wav"
+  },
+  {
+    "id": "grade6_w011",
+    "grade": "grade6",
+    "type": "word",
+    "en": "engineer",
+    "cn": "n. 工程师",
+    "tip": "职业",
+    "audio_slow": "grade6_w011_slow.wav",
+    "audio_normal": "grade6_w011_normal.wav"
+  },
+  {
+    "id": "grade6_w012",
+    "grade": "grade6",
+    "type": "word",
+    "en": "doctor",
+    "cn": "n. 医生",
+    "tip": "职业",
+    "audio_slow": "grade6_w012_slow.wav",
+    "audio_normal": "grade6_w012_normal.wav"
+  },
+  {
+    "id": "grade6_w013",
+    "grade": "grade6",
+    "type": "word",
+    "en": "save",
+    "cn": "v. 节省；救",
+    "tip": "环保话题",
+    "audio_slow": "grade6_w013_slow.wav",
+    "audio_normal": "grade6_w013_normal.wav"
+  },
+  {
+    "id": "grade6_w014",
+    "grade": "grade6",
+    "type": "word",
+    "en": "recycle",
+    "cn": "v. 回收",
+    "tip": "环保",
+    "audio_slow": "grade6_w014_slow.wav",
+    "audio_normal": "grade6_w014_normal.wav"
+  },
+  {
+    "id": "grade6_w015",
+    "grade": "grade6",
+    "type": "word",
+    "en": "waste",
+    "cn": "v./n. 浪费",
+    "tip": "环保",
+    "audio_slow": "grade6_w015_slow.wav",
+    "audio_normal": "grade6_w015_normal.wav"
+  },
+  {
+    "id": "grade6_w016",
+    "grade": "grade6",
+    "type": "word",
+    "en": "energy",
+    "cn": "n. 能源",
+    "tip": "环保",
+    "audio_slow": "grade6_w016_slow.wav",
+    "audio_normal": "grade6_w016_normal.wav"
+  },
+  {
+    "id": "grade6_w017",
+    "grade": "grade6",
+    "type": "word",
+    "en": "trip",
+    "cn": "n. 旅行",
+    "tip": "旅行话题",
+    "audio_slow": "grade6_w017_slow.wav",
+    "audio_normal": "grade6_w017_normal.wav"
+  },
+  {
+    "id": "grade6_w018",
+    "grade": "grade6",
+    "type": "word",
+    "en": "guide",
+    "cn": "n. 导游；指南",
+    "tip": "旅行",
+    "audio_slow": "grade6_w018_slow.wav",
+    "audio_normal": "grade6_w018_normal.wav"
+  },
+  {
+    "id": "grade6_w019",
+    "grade": "grade6",
+    "type": "word",
+    "en": "camera",
+    "cn": "n. 相机",
+    "tip": "旅行",
+    "audio_slow": "grade6_w019_slow.wav",
+    "audio_normal": "grade6_w019_normal.wav"
+  },
+  {
+    "id": "grade6_w020",
+    "grade": "grade6",
+    "type": "word",
+    "en": "interesting",
+    "cn": "adj. 有趣的",
+    "tip": "评价",
+    "audio_slow": "grade6_w020_slow.wav",
+    "audio_normal": "grade6_w020_normal.wav"
+  },
+  {
+    "id": "grade6_w021",
+    "grade": "grade6",
+    "type": "word",
+    "en": "excited",
+    "cn": "adj. 兴奋的",
+    "tip": "-ed 修饰人",
+    "audio_slow": "grade6_w021_slow.wav",
+    "audio_normal": "grade6_w021_normal.wav"
+  },
+  {
+    "id": "grade6_w022",
+    "grade": "grade6",
+    "type": "word",
+    "en": "worried",
+    "cn": "adj. 担心的",
+    "tip": "-ed 修饰人",
+    "audio_slow": "grade6_w022_slow.wav",
+    "audio_normal": "grade6_w022_normal.wav"
+  },
+  {
+    "id": "grade6_w023",
+    "grade": "grade6",
+    "type": "word",
+    "en": "decide",
+    "cn": "v. 决定",
+    "tip": "decide to do",
+    "audio_slow": "grade6_w023_slow.wav",
+    "audio_normal": "grade6_w023_normal.wav"
+  },
+  {
+    "id": "grade6_w024",
+    "grade": "grade6",
+    "type": "word",
+    "en": "promise",
+    "cn": "v./n. 承诺",
+    "tip": "promise to do",
+    "audio_slow": "grade6_w024_slow.wav",
+    "audio_normal": "grade6_w024_normal.wav"
   }
 ]

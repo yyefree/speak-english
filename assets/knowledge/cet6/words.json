@@ -158,5 +158,245 @@
     "grade": "cet6",
     "audio_slow": "cet6_w016_slow.wav",
     "audio_normal": "cet6_w016_normal.wav"
+  },
+  {
+    "id": "cet6_w017",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abide",
+    "cn": "v. 遵守；忍受",
+    "tip": "abide by",
+    "audio_slow": "cet6_w017_slow.wav",
+    "audio_normal": "cet6_w017_normal.wav"
+  },
+  {
+    "id": "cet6_w018",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abolish",
+    "cn": "v. 废除",
+    "tip": "动词",
+    "audio_slow": "cet6_w018_slow.wav",
+    "audio_normal": "cet6_w018_normal.wav"
+  },
+  {
+    "id": "cet6_w019",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abrupt",
+    "cn": "adj. 突然的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w019_slow.wav",
+    "audio_normal": "cet6_w019_normal.wav"
+  },
+  {
+    "id": "cet6_w020",
+    "grade": "cet6",
+    "type": "word",
+    "en": "absurd",
+    "cn": "adj. 荒谬的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w020_slow.wav",
+    "audio_normal": "cet6_w020_normal.wav"
+  },
+  {
+    "id": "cet6_w021",
+    "grade": "cet6",
+    "type": "word",
+    "en": "abundant",
+    "cn": "adj. 丰富的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w021_slow.wav",
+    "audio_normal": "cet6_w021_normal.wav"
+  },
+  {
+    "id": "cet6_w022",
+    "grade": "cet6",
+    "type": "word",
+    "en": "accessible",
+    "cn": "adj. 可接近的",
+    "tip": "accessible to",
+    "audio_slow": "cet6_w022_slow.wav",
+    "audio_normal": "cet6_w022_normal.wav"
+  },
+  {
+    "id": "cet6_w023",
+    "grade": "cet6",
+    "type": "word",
+    "en": "accustomed",
+    "cn": "adj. 习惯的",
+    "tip": "be accustomed to",
+    "audio_slow": "cet6_w023_slow.wav",
+    "audio_normal": "cet6_w023_normal.wav"
+  },
+  {
+    "id": "cet6_w024",
+    "grade": "cet6",
+    "type": "word",
+    "en": "advocate",
+    "cn": "v. 提倡",
+    "tip": "advocate doing",
+    "audio_slow": "cet6_w024_slow.wav",
+    "audio_normal": "cet6_w024_normal.wav"
+  },
+  {
+    "id": "cet6_w025",
+    "grade": "cet6",
+    "type": "word",
+    "en": "aesthetic",
+    "cn": "adj. 审美的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w025_slow.wav",
+    "audio_normal": "cet6_w025_normal.wav"
+  },
+  {
+    "id": "cet6_w026",
+    "grade": "cet6",
+    "type": "word",
+    "en": "affiliate",
+    "cn": "v. 使隶属",
+    "tip": "动词",
+    "audio_slow": "cet6_w026_slow.wav",
+    "audio_normal": "cet6_w026_normal.wav"
+  },
+  {
+    "id": "cet6_w027",
+    "grade": "cet6",
+    "type": "word",
+    "en": "aggravate",
+    "cn": "v. 加剧",
+    "tip": "动词",
+    "audio_slow": "cet6_w027_slow.wav",
+    "audio_normal": "cet6_w027_normal.wav"
+  },
+  {
+    "id": "cet6_w028",
+    "grade": "cet6",
+    "type": "word",
+    "en": "alleviate",
+    "cn": "v. 缓解",
+    "tip": "动词",
+    "audio_slow": "cet6_w028_slow.wav",
+    "audio_normal": "cet6_w028_normal.wav"
+  },
+  {
+    "id": "cet6_w029",
+    "grade": "cet6",
+    "type": "word",
+    "en": "allocate",
+    "cn": "v. 分配",
+    "tip": "动词",
+    "audio_slow": "cet6_w029_slow.wav",
+    "audio_normal": "cet6_w029_normal.wav"
+  },
+  {
+    "id": "cet6_w030",
+    "grade": "cet6",
+    "type": "word",
+    "en": "alter",
+    "cn": "v. 改变",
+    "tip": "动词",
+    "audio_slow": "cet6_w030_slow.wav",
+    "audio_normal": "cet6_w030_normal.wav"
+  },
+  {
+    "id": "cet6_w031",
+    "grade": "cet6",
+    "type": "word",
+    "en": "analogy",
+    "cn": "n. 类比",
+    "tip": "名词",
+    "audio_slow": "cet6_w031_slow.wav",
+    "audio_normal": "cet6_w031_normal.wav"
+  },
+  {
+    "id": "cet6_w032",
+    "grade": "cet6",
+    "type": "word",
+    "en": "anticipate",
+    "cn": "v. 预期",
+    "tip": "动词",
+    "audio_slow": "cet6_w032_slow.wav",
+    "audio_normal": "cet6_w032_normal.wav"
+  },
+  {
+    "id": "cet6_w033",
+    "grade": "cet6",
+    "type": "word",
+    "en": "arbitrary",
+    "cn": "adj. 任意的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w033_slow.wav",
+    "audio_normal": "cet6_w033_normal.wav"
+  },
+  {
+    "id": "cet6_w034",
+    "grade": "cet6",
+    "type": "word",
+    "en": "articulate",
+    "cn": "v./adj. 清晰表达",
+    "tip": "动词/形容词",
+    "audio_slow": "cet6_w034_slow.wav",
+    "audio_normal": "cet6_w034_normal.wav"
+  },
+  {
+    "id": "cet6_w035",
+    "grade": "cet6",
+    "type": "word",
+    "en": "assert",
+    "cn": "v. 断言",
+    "tip": "动词",
+    "audio_slow": "cet6_w035_slow.wav",
+    "audio_normal": "cet6_w035_normal.wav"
+  },
+  {
+    "id": "cet6_w036",
+    "grade": "cet6",
+    "type": "word",
+    "en": "assess",
+    "cn": "v. 评估",
+    "tip": "动词",
+    "audio_slow": "cet6_w036_slow.wav",
+    "audio_normal": "cet6_w036_normal.wav"
+  },
+  {
+    "id": "cet6_w037",
+    "grade": "cet6",
+    "type": "word",
+    "en": "attain",
+    "cn": "v. 达到",
+    "tip": "动词",
+    "audio_slow": "cet6_w037_slow.wav",
+    "audio_normal": "cet6_w037_normal.wav"
+  },
+  {
+    "id": "cet6_w038",
+    "grade": "cet6",
+    "type": "word",
+    "en": "attribute",
+    "cn": "v. 归因于",
+    "tip": "attribute A to B",
+    "audio_slow": "cet6_w038_slow.wav",
+    "audio_normal": "cet6_w038_normal.wav"
+  },
+  {
+    "id": "cet6_w039",
+    "grade": "cet6",
+    "type": "word",
+    "en": "autonomous",
+    "cn": "adj. 自主的",
+    "tip": "形容词",
+    "audio_slow": "cet6_w039_slow.wav",
+    "audio_normal": "cet6_w039_normal.wav"
+  },
+  {
+    "id": "cet6_w040",
+    "grade": "cet6",
+    "type": "word",
+    "en": "bewilder",
+    "cn": "v. 使迷惑",
+    "tip": "动词",
+    "audio_slow": "cet6_w040_slow.wav",
+    "audio_normal": "cet6_w040_normal.wav"
   }
 ]

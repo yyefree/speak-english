@@ -223,6 +223,7 @@ def main():
             sentences = build_items(gk, "sentence", data["sentences"], "s")
             texts = build_items(gk, "text", data["texts"], "t")
 
+        words = merge_extra(gk, words)
         for name, arr in (("words", words), ("sentences", sentences), ("texts", texts)):
             with open(os.path.join(d, name + ".json"), "w", encoding="utf-8") as f:
                 json.dump(arr, f, ensure_ascii=False, indent=2)
@@ -254,6 +255,26 @@ SIMPLE_TEXTS = {
     "grade5": [("Last weekend, I visited a museum with my family. There were many old things. We had a wonderful time.", "上周末，我和家人参观了博物馆。那里有很多古老的东西。我们度过了愉快的时光。", "一般过去时，过去式动词注意")],
     "grade6": [("Everyone has hobbies. Some like reading, and some like sports. Hobbies make our life colourful and help us relax after school.", "每个人都有爱好。有人喜欢阅读，有人喜欢运动。爱好让生活多彩，也帮我们放学后放松。", "议论文小段落")],
 }
+
+
+from extra_words import EXTRA
+
+
+def merge_extra(gk, words):
+    """把补充词表按 id 追加到 words（去重：已存在的英文不重复加）"""
+    have = {w["en"].lower() for w in words}
+    start = len(words) + 1
+    for i, (en, cn, tip) in enumerate(EXTRA.get(gk, []), start):
+        if en.lower() in have:
+            continue
+        words.append({
+            "id": f"{gk}_w{i:03d}", "grade": gk, "type": "word",
+            "en": en, "cn": cn, "tip": tip,
+            "audio_slow": f"{gk}_w{i:03d}_slow.wav",
+            "audio_normal": f"{gk}_w{i:03d}_normal.wav",
+        })
+        have.add(en.lower())
+    return words
 
 
 if __name__ == "__main__":

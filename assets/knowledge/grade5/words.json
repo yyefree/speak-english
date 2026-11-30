@@ -78,5 +78,165 @@
     "grade": "grade5",
     "audio_slow": "grade5_w008_slow.wav",
     "audio_normal": "grade5_w008_normal.wav"
+  },
+  {
+    "id": "grade5_w009",
+    "grade": "grade5",
+    "type": "word",
+    "en": "train",
+    "cn": "n. 火车",
+    "tip": "出行方式",
+    "audio_slow": "grade5_w009_slow.wav",
+    "audio_normal": "grade5_w009_normal.wav"
+  },
+  {
+    "id": "grade5_w010",
+    "grade": "grade5",
+    "type": "word",
+    "en": "plane",
+    "cn": "n. 飞机",
+    "tip": "出行方式",
+    "audio_slow": "grade5_w010_slow.wav",
+    "audio_normal": "grade5_w010_normal.wav"
+  },
+  {
+    "id": "grade5_w011",
+    "grade": "grade5",
+    "type": "word",
+    "en": "station",
+    "cn": "n. 车站",
+    "tip": "地点",
+    "audio_slow": "grade5_w011_slow.wav",
+    "audio_normal": "grade5_w011_normal.wav"
+  },
+  {
+    "id": "grade5_w012",
+    "grade": "grade5",
+    "type": "word",
+    "en": "hospital",
+    "cn": "n. 医院",
+    "tip": "地点",
+    "audio_slow": "grade5_w012_slow.wav",
+    "audio_normal": "grade5_w012_normal.wav"
+  },
+  {
+    "id": "grade5_w013",
+    "grade": "grade5",
+    "type": "word",
+    "en": "post office",
+    "cn": "n. 邮局",
+    "tip": "地点",
+    "audio_slow": "grade5_w013_slow.wav",
+    "audio_normal": "grade5_w013_normal.wav"
+  },
+  {
+    "id": "grade5_w014",
+    "grade": "grade5",
+    "type": "word",
+    "en": "restaurant",
+    "cn": "n. 餐馆",
+    "tip": "地点",
+    "audio_slow": "grade5_w014_slow.wav",
+    "audio_normal": "grade5_w014_normal.wav"
+  },
+  {
+    "id": "grade5_w015",
+    "grade": "grade5",
+    "type": "word",
+    "en": "tomato",
+    "cn": "n. 西红柿",
+    "tip": "食物",
+    "audio_slow": "grade5_w015_slow.wav",
+    "audio_normal": "grade5_w015_normal.wav"
+  },
+  {
+    "id": "grade5_w016",
+    "grade": "grade5",
+    "type": "word",
+    "en": "potato",
+    "cn": "n. 土豆",
+    "tip": "食物",
+    "audio_slow": "grade5_w016_slow.wav",
+    "audio_normal": "grade5_w016_normal.wav"
+  },
+  {
+    "id": "grade5_w017",
+    "grade": "grade5",
+    "type": "word",
+    "en": "sweet",
+    "cn": "adj. 甜的",
+    "tip": "味道",
+    "audio_slow": "grade5_w017_slow.wav",
+    "audio_normal": "grade5_w017_normal.wav"
+  },
+  {
+    "id": "grade5_w018",
+    "grade": "grade5",
+    "type": "word",
+    "en": "healthy",
+    "cn": "adj. 健康的",
+    "tip": "健康话题",
+    "audio_slow": "grade5_w018_slow.wav",
+    "audio_normal": "grade5_w018_normal.wav"
+  },
+  {
+    "id": "grade5_w019",
+    "grade": "grade5",
+    "type": "word",
+    "en": "exercise",
+    "cn": "n./v. 锻炼",
+    "tip": "健康话题",
+    "audio_slow": "grade5_w019_slow.wav",
+    "audio_normal": "grade5_w019_normal.wav"
+  },
+  {
+    "id": "grade5_w020",
+    "grade": "grade5",
+    "type": "word",
+    "en": "sometimes",
+    "cn": "adv. 有时",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w020_slow.wav",
+    "audio_normal": "grade5_w020_normal.wav"
+  },
+  {
+    "id": "grade5_w021",
+    "grade": "grade5",
+    "type": "word",
+    "en": "always",
+    "cn": "adv. 总是",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w021_slow.wav",
+    "audio_normal": "grade5_w021_normal.wav"
+  },
+  {
+    "id": "grade5_w022",
+    "grade": "grade5",
+    "type": "word",
+    "en": "never",
+    "cn": "adv. 从不",
+    "tip": "频度副词",
+    "audio_slow": "grade5_w022_slow.wav",
+    "audio_normal": "grade5_w022_normal.wav"
+  },
+  {
+    "id": "grade5_w023",
+    "grade": "grade5",
+    "type": "word",
+    "en": "buy",
+    "cn": "v. 买",
+    "tip": "购物",
+    "audio_slow": "grade5_w023_slow.wav",
+    "audio_normal": "grade5_w023_normal.wav"
+  },
+  {
+    "id": "grade5_w024",
+    "grade": "grade5",
+    "type": "word",
+    "en": "cheap",
+    "cn": "adj. 便宜的",
+    "tip": "购物",
+    "audio_slow": "grade5_w024_slow.wav",
+    "audio_normal": "grade5_w024_normal.wav"
   }
 ]
