@@ -6,6 +6,18 @@
 - 识别引擎：Vosk 0.3.47 + `vosk-model-small-en-us-0.15`（离线，模型打包在 assets）
 - 当前版本：**v1.2.7**
 
+## 截图
+
+| 主页：22 主题 176 句、继续上次 | 按年级分节 |
+| --- | --- |
+| ![主页](docs/screenshots/home.png) | ![分节](docs/screenshots/grades.png) |
+
+| 三星：整句读对 | 两星：标红漏读的词（漏了 where） |
+| --- | --- |
+| ![三星](docs/screenshots/score-3star.png) | ![漏词](docs/screenshots/score-miss.png) |
+
+> 截图取自 Android 10 x86 模拟器。该 ABI 跑不了 Vosk 离线识别（页面会提示可切打字模式），所以练习页只保留了上半部分的评分结果区；真机识别正常。
+
 ## 功能
 
 1. **22 个主题 176 句**，覆盖小学三到六年级：
