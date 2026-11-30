@@ -1,0 +1,62 @@
+[
+  {
+    "id": "senior3_s001",
+    "type": "sentence",
+    "en": "We should view things from a long-term perspective.",
+    "cn": "我们应从长远角度看待事物。",
+    "tip": "from a … perspective 固定搭配",
+    "grade": "senior3",
+    "audio_slow": "senior3_s001_slow.wav",
+    "audio_normal": "senior3_s001_normal.wav"
+  },
+  {
+    "id": "senior3_s002",
+    "type": "sentence",
+    "en": "The task was difficult; nevertheless, we finished it on time.",
+    "cn": "任务很难，不过我们按时完成了。",
+    "tip": "nevertheless 表转折，书面语",
+    "grade": "senior3",
+    "audio_slow": "senior3_s002_slow.wav",
+    "audio_normal": "senior3_s002_normal.wav"
+  },
+  {
+    "id": "senior3_s003",
+    "type": "sentence",
+    "en": "It is inevitable that we will meet setbacks.",
+    "cn": "遇到挫折是不可避免的。",
+    "tip": "It is inevitable that 主语从句",
+    "grade": "senior3",
+    "audio_slow": "senior3_s003_slow.wav",
+    "audio_normal": "senior3_s003_normal.wav"
+  },
+  {
+    "id": "senior3_s004",
+    "type": "sentence",
+    "en": "Only by working together can we solve the problem.",
+    "cn": "只有合作才能解决问题。",
+    "tip": "Only by 置于句首需部分倒装",
+    "grade": "senior3",
+    "audio_slow": "senior3_s004_slow.wav",
+    "audio_normal": "senior3_s004_normal.wav"
+  },
+  {
+    "id": "senior3_s005",
+    "type": "sentence",
+    "en": "What we need is not complaint but action.",
+    "cn": "我们需要的不是抱怨而是行动。",
+    "tip": "not … but … 并列结构",
+    "grade": "senior3",
+    "audio_slow": "senior3_s005_slow.wav",
+    "audio_normal": "senior3_s005_normal.wav"
+  },
+  {
+    "id": "senior3_s006",
+    "type": "sentence",
+    "en": "Reading enables us to perceive the world differently.",
+    "cn": "阅读让我们以不同方式感知世界。",
+    "tip": "enable sb. to do sth.",
+    "grade": "senior3",
+    "audio_slow": "senior3_s006_slow.wav",
+    "audio_normal": "senior3_s006_normal.wav"
+  }
+]

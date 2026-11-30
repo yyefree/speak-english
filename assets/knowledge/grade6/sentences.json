@@ -1,0 +1,322 @@
+[
+  {
+    "id": "grade6_s001",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Where are you going this summer?",
+    "cn": "今年夏天你去哪儿？",
+    "tip": "旅行 · summer 的 er 卷舌",
+    "audio_slow": "grade6_s001_slow.wav",
+    "audio_normal": "grade6_s001_normal.wav"
+  },
+  {
+    "id": "grade6_s002",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I am going to Beijing.",
+    "cn": "我要去北京。",
+    "tip": "旅行 · going to 口语里常读成 gonna",
+    "audio_slow": "grade6_s002_slow.wav",
+    "audio_normal": "grade6_s002_normal.wav"
+  },
+  {
+    "id": "grade6_s003",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "How long will you stay?",
+    "cn": "你会待多久？",
+    "tip": "旅行 · stay 的 ay 饱满",
+    "audio_slow": "grade6_s003_slow.wav",
+    "audio_normal": "grade6_s003_normal.wav"
+  },
+  {
+    "id": "grade6_s004",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I will stay for a week.",
+    "cn": "我会待一周。",
+    "tip": "旅行 · week 的 ee 长音",
+    "audio_slow": "grade6_s004_slow.wav",
+    "audio_normal": "grade6_s004_normal.wav"
+  },
+  {
+    "id": "grade6_s005",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "The Great Wall is amazing.",
+    "cn": "长城太壮观了。",
+    "tip": "旅行 · amazing 重音在 ma",
+    "audio_slow": "grade6_s005_slow.wav",
+    "audio_normal": "grade6_s005_normal.wav"
+  },
+  {
+    "id": "grade6_s006",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Don't forget your passport.",
+    "cn": "别忘了护照。",
+    "tip": "旅行 · passport 的 ss 发 /s/",
+    "audio_slow": "grade6_s006_slow.wav",
+    "audio_normal": "grade6_s006_normal.wav"
+  },
+  {
+    "id": "grade6_s007",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I want to try local food.",
+    "cn": "我想尝尝当地美食。",
+    "tip": "旅行 · local 的 o 发 /oʊ/",
+    "audio_slow": "grade6_s007_slow.wav",
+    "audio_normal": "grade6_s007_normal.wav"
+  },
+  {
+    "id": "grade6_s008",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Have a nice trip!",
+    "cn": "旅途愉快！",
+    "tip": "旅行 · trip 的 tr 连读",
+    "audio_slow": "grade6_s008_slow.wav",
+    "audio_normal": "grade6_s008_normal.wav"
+  },
+  {
+    "id": "grade6_s009",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "How do you feel today?",
+    "cn": "你今天感觉怎么样？",
+    "tip": "情绪 · feel 的 ee 长音",
+    "audio_slow": "grade6_s009_slow.wav",
+    "audio_normal": "grade6_s009_normal.wav"
+  },
+  {
+    "id": "grade6_s010",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I feel very happy.",
+    "cn": "我觉得很开心。",
+    "tip": "情绪 · happy 的 h 吐气",
+    "audio_slow": "grade6_s010_slow.wav",
+    "audio_normal": "grade6_s010_normal.wav"
+  },
+  {
+    "id": "grade6_s011",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I am a little nervous.",
+    "cn": "我有点紧张。",
+    "tip": "情绪 · nervous 的 v 咬唇",
+    "audio_slow": "grade6_s011_slow.wav",
+    "audio_normal": "grade6_s011_normal.wav"
+  },
+  {
+    "id": "grade6_s012",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Don't be sad.",
+    "cn": "别难过。",
+    "tip": "情绪 · sad 的 a 短",
+    "audio_slow": "grade6_s012_slow.wav",
+    "audio_normal": "grade6_s012_normal.wav"
+  },
+  {
+    "id": "grade6_s013",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I am proud of myself.",
+    "cn": "我为自己骄傲。",
+    "tip": "情绪 · proud 的 ou 发 /aʊ/",
+    "audio_slow": "grade6_s013_slow.wav",
+    "audio_normal": "grade6_s013_normal.wav"
+  },
+  {
+    "id": "grade6_s014",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "That makes me angry.",
+    "cn": "那让我很生气。",
+    "tip": "情绪 · angry 的 g 要发出来",
+    "audio_slow": "grade6_s014_slow.wav",
+    "audio_normal": "grade6_s014_normal.wav"
+  },
+  {
+    "id": "grade6_s015",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Take a deep breath.",
+    "cn": "深呼吸。",
+    "tip": "情绪 · breath 的 ea 发 /iː/",
+    "audio_slow": "grade6_s015_slow.wav",
+    "audio_normal": "grade6_s015_normal.wav"
+  },
+  {
+    "id": "grade6_s016",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Everything will be fine.",
+    "cn": "一切都会好起来的。",
+    "tip": "情绪 · everything 的 th 咬舌",
+    "audio_slow": "grade6_s016_slow.wav",
+    "audio_normal": "grade6_s016_normal.wav"
+  },
+  {
+    "id": "grade6_s017",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "What do you want to be?",
+    "cn": "你长大想做什么？",
+    "tip": "职业梦想 · want to 连读",
+    "audio_slow": "grade6_s017_slow.wav",
+    "audio_normal": "grade6_s017_normal.wav"
+  },
+  {
+    "id": "grade6_s018",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I want to be a doctor.",
+    "cn": "我想当医生。",
+    "tip": "职业梦想 · doctor 的 or 卷舌",
+    "audio_slow": "grade6_s018_slow.wav",
+    "audio_normal": "grade6_s018_normal.wav"
+  },
+  {
+    "id": "grade6_s019",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "My mother is a nurse.",
+    "cn": "我妈妈是护士。",
+    "tip": "职业梦想 · nurse 的 ur 卷舌",
+    "audio_slow": "grade6_s019_slow.wav",
+    "audio_normal": "grade6_s019_normal.wav"
+  },
+  {
+    "id": "grade6_s020",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "He works in a hospital.",
+    "cn": "他在医院工作。",
+    "tip": "职业梦想 · hospital 的 h 吐气",
+    "audio_slow": "grade6_s020_slow.wav",
+    "audio_normal": "grade6_s020_normal.wav"
+  },
+  {
+    "id": "grade6_s021",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I like to help people.",
+    "cn": "我喜欢帮助别人。",
+    "tip": "职业梦想 · help 的 l 发 /l/",
+    "audio_slow": "grade6_s021_slow.wav",
+    "audio_normal": "grade6_s021_normal.wav"
+  },
+  {
+    "id": "grade6_s022",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Being a teacher is great.",
+    "cn": "当老师很棒。",
+    "tip": "职业梦想 · teacher 的 ch 发 /tʃ/",
+    "audio_slow": "grade6_s022_slow.wav",
+    "audio_normal": "grade6_s022_normal.wav"
+  },
+  {
+    "id": "grade6_s023",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "I will study hard for my dream.",
+    "cn": "我会为梦想努力学习。",
+    "tip": "职业梦想 · study 的 u 发 /ʌ/",
+    "audio_slow": "grade6_s023_slow.wav",
+    "audio_normal": "grade6_s023_normal.wav"
+  },
+  {
+    "id": "grade6_s024",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Dreams can come true.",
+    "cn": "梦想可以实现。",
+    "tip": "职业梦想 · true 的 tr 连读",
+    "audio_slow": "grade6_s024_slow.wav",
+    "audio_normal": "grade6_s024_normal.wav"
+  },
+  {
+    "id": "grade6_s025",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "We should protect the earth.",
+    "cn": "我们应该保护地球。",
+    "tip": "环保 · earth 的 th 发 /θ/",
+    "audio_slow": "grade6_s025_slow.wav",
+    "audio_normal": "grade6_s025_normal.wav"
+  },
+  {
+    "id": "grade6_s026",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Don't throw rubbish everywhere.",
+    "cn": "不要乱扔垃圾。",
+    "tip": "环保 · rubbish 的 sh 发 /ʃ/",
+    "audio_slow": "grade6_s026_slow.wav",
+    "audio_normal": "grade6_s026_normal.wav"
+  },
+  {
+    "id": "grade6_s027",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Turn off the lights.",
+    "cn": "关灯。",
+    "tip": "环保 · turn off 连读",
+    "audio_slow": "grade6_s027_slow.wav",
+    "audio_normal": "grade6_s027_normal.wav"
+  },
+  {
+    "id": "grade6_s028",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Save water every day.",
+    "cn": "每天节约用水。",
+    "tip": "环保 · save 的 v 咬唇",
+    "audio_slow": "grade6_s028_slow.wav",
+    "audio_normal": "grade6_s028_normal.wav"
+  },
+  {
+    "id": "grade6_s029",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Plant more trees.",
+    "cn": "多种树。",
+    "tip": "环保 · trees 的 tr 连读",
+    "audio_slow": "grade6_s029_slow.wav",
+    "audio_normal": "grade6_s029_normal.wav"
+  },
+  {
+    "id": "grade6_s030",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Use both sides of the paper.",
+    "cn": "纸要双面用。",
+    "tip": "环保 · sides 的 s 发 /z/",
+    "audio_slow": "grade6_s030_slow.wav",
+    "audio_normal": "grade6_s030_normal.wav"
+  },
+  {
+    "id": "grade6_s031",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "Ride a bike to school.",
+    "cn": "骑车上学。",
+    "tip": "环保 · bike 的 k 送气",
+    "audio_slow": "grade6_s031_slow.wav",
+    "audio_normal": "grade6_s031_normal.wav"
+  },
+  {
+    "id": "grade6_s032",
+    "grade": "grade6",
+    "type": "sentence",
+    "en": "The earth is our home.",
+    "cn": "地球是我们的家。",
+    "tip": "环保 · earth 的 th 咬舌",
+    "audio_slow": "grade6_s032_slow.wav",
+    "audio_normal": "grade6_s032_normal.wav"
+  }
+]

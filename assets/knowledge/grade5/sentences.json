@@ -1,0 +1,482 @@
+[
+  {
+    "id": "grade5_s001",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "How much is it?",
+    "cn": "这个多少钱？",
+    "tip": "购物 · much 的 u 短促",
+    "audio_slow": "grade5_s001_slow.wav",
+    "audio_normal": "grade5_s001_normal.wav"
+  },
+  {
+    "id": "grade5_s002",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "It's ten yuan.",
+    "cn": "十元。",
+    "tip": "购物 · yuan 不要读成 /jʊən/",
+    "audio_slow": "grade5_s002_slow.wav",
+    "audio_normal": "grade5_s002_normal.wav"
+  },
+  {
+    "id": "grade5_s003",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I want to buy this book.",
+    "cn": "我想买这本书。",
+    "tip": "购物 · buy 的 y 发音饱满",
+    "audio_slow": "grade5_s003_slow.wav",
+    "audio_normal": "grade5_s003_normal.wav"
+  },
+  {
+    "id": "grade5_s004",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Can I have a discount?",
+    "cn": "可以便宜一点吗？",
+    "tip": "购物 · discount 重音在 count",
+    "audio_slow": "grade5_s004_slow.wav",
+    "audio_normal": "grade5_s004_normal.wav"
+  },
+  {
+    "id": "grade5_s005",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Here is your change.",
+    "cn": "这是您的找零。",
+    "tip": "购物 · change 的 ch 发 /tʃ/",
+    "audio_slow": "grade5_s005_slow.wav",
+    "audio_normal": "grade5_s005_normal.wav"
+  },
+  {
+    "id": "grade5_s006",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Do you have a smaller size?",
+    "cn": "有小一点的尺码吗？",
+    "tip": "购物 · smaller 的 er 卷舌",
+    "audio_slow": "grade5_s006_slow.wav",
+    "audio_normal": "grade5_s006_normal.wav"
+  },
+  {
+    "id": "grade5_s007",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I will take this one.",
+    "cn": "我要这个。",
+    "tip": "购物 · take 的 a 饱满",
+    "audio_slow": "grade5_s007_slow.wav",
+    "audio_normal": "grade5_s007_normal.wav"
+  },
+  {
+    "id": "grade5_s008",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Thank you for your help.",
+    "cn": "谢谢你的帮助。",
+    "tip": "购物 · thank 的 th 咬舌",
+    "audio_slow": "grade5_s008_slow.wav",
+    "audio_normal": "grade5_s008_normal.wav"
+  },
+  {
+    "id": "grade5_s009",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Excuse me, where is the bank?",
+    "cn": "打扰一下，银行在哪里？",
+    "tip": "问路 · Excuse 的 x 发 /ks/",
+    "audio_slow": "grade5_s009_slow.wav",
+    "audio_normal": "grade5_s009_normal.wav"
+  },
+  {
+    "id": "grade5_s010",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Go straight ahead.",
+    "cn": "一直往前走。",
+    "tip": "问路 · straight 的 ai 饱满",
+    "audio_slow": "grade5_s010_slow.wav",
+    "audio_normal": "grade5_s010_normal.wav"
+  },
+  {
+    "id": "grade5_s011",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Turn left at the corner.",
+    "cn": "在拐角处左转。",
+    "tip": "问路 · corner 的 or 卷舌",
+    "audio_slow": "grade5_s011_slow.wav",
+    "audio_normal": "grade5_s011_normal.wav"
+  },
+  {
+    "id": "grade5_s012",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "It's next to the post office.",
+    "cn": "在邮局旁边。",
+    "tip": "问路 · next to 连读",
+    "audio_slow": "grade5_s012_slow.wav",
+    "audio_normal": "grade5_s012_normal.wav"
+  },
+  {
+    "id": "grade5_s013",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "How far is it from here?",
+    "cn": "离这里有多远？",
+    "tip": "问路 · far 的 ar 卷舌",
+    "audio_slow": "grade5_s013_slow.wav",
+    "audio_normal": "grade5_s013_normal.wav"
+  },
+  {
+    "id": "grade5_s014",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "It's about five minutes on foot.",
+    "cn": "走路大约五分钟。",
+    "tip": "问路 · minutes 的 t 轻读",
+    "audio_slow": "grade5_s014_slow.wav",
+    "audio_normal": "grade5_s014_normal.wav"
+  },
+  {
+    "id": "grade5_s015",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "You can take the bus number two.",
+    "cn": "你可以坐二路公交。",
+    "tip": "问路 · number 的 b 爆破",
+    "audio_slow": "grade5_s015_slow.wav",
+    "audio_normal": "grade5_s015_normal.wav"
+  },
+  {
+    "id": "grade5_s016",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Thank you very much.",
+    "cn": "非常感谢。",
+    "tip": "问路 · very 的 v 咬唇",
+    "audio_slow": "grade5_s016_slow.wav",
+    "audio_normal": "grade5_s016_normal.wav"
+  },
+  {
+    "id": "grade5_s017",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Hello, may I speak to Tom?",
+    "cn": "你好，我能和汤姆通话吗？",
+    "tip": "打电话 · speak to 连读",
+    "audio_slow": "grade5_s017_slow.wav",
+    "audio_normal": "grade5_s017_normal.wav"
+  },
+  {
+    "id": "grade5_s018",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "This is Tom speaking.",
+    "cn": "我是汤姆。",
+    "tip": "打电话 · speaking 重音在前",
+    "audio_slow": "grade5_s018_slow.wav",
+    "audio_normal": "grade5_s018_normal.wav"
+  },
+  {
+    "id": "grade5_s019",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Hold on, please.",
+    "cn": "请稍等。",
+    "tip": "打电话 · hold on 连读",
+    "audio_slow": "grade5_s019_slow.wav",
+    "audio_normal": "grade5_s019_normal.wav"
+  },
+  {
+    "id": "grade5_s020",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Can you call back later?",
+    "cn": "你能稍后再打吗？",
+    "tip": "打电话 · call back 连读",
+    "audio_slow": "grade5_s020_slow.wav",
+    "audio_normal": "grade5_s020_normal.wav"
+  },
+  {
+    "id": "grade5_s021",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Sorry, you have the wrong number.",
+    "cn": "抱歉，你打错号码了。",
+    "tip": "打电话 · wrong 的 w 不发音",
+    "audio_slow": "grade5_s021_slow.wav",
+    "audio_normal": "grade5_s021_normal.wav"
+  },
+  {
+    "id": "grade5_s022",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I will leave a message.",
+    "cn": "我会留个口信。",
+    "tip": "打电话 · message 重音在前",
+    "audio_slow": "grade5_s022_slow.wav",
+    "audio_normal": "grade5_s022_normal.wav"
+  },
+  {
+    "id": "grade5_s023",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Please tell him to call me.",
+    "cn": "请让他给我回电话。",
+    "tip": "打电话 · tell 的 ll 发 /l/",
+    "audio_slow": "grade5_s023_slow.wav",
+    "audio_normal": "grade5_s023_normal.wav"
+  },
+  {
+    "id": "grade5_s024",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Goodbye, have a nice day.",
+    "cn": "再见，祝你愉快。",
+    "tip": "打电话 · nice day 连读",
+    "audio_slow": "grade5_s024_slow.wav",
+    "audio_normal": "grade5_s024_normal.wav"
+  },
+  {
+    "id": "grade5_s025",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Happy New Year!",
+    "cn": "新年快乐！",
+    "tip": "节日 · Happy New Year 连读",
+    "audio_slow": "grade5_s025_slow.wav",
+    "audio_normal": "grade5_s025_normal.wav"
+  },
+  {
+    "id": "grade5_s026",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Spring Festival is my favorite.",
+    "cn": "春节是我最喜欢的。",
+    "tip": "节日 · favorite 重音在 fa",
+    "audio_slow": "grade5_s026_slow.wav",
+    "audio_normal": "grade5_s026_normal.wav"
+  },
+  {
+    "id": "grade5_s027",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "We eat mooncakes at Mid-Autumn.",
+    "cn": "中秋节我们吃月饼。",
+    "tip": "节日 · mooncakes 的 oo 长",
+    "audio_slow": "grade5_s027_slow.wav",
+    "audio_normal": "grade5_s027_normal.wav"
+  },
+  {
+    "id": "grade5_s028",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I got a red packet.",
+    "cn": "我收到了一个红包。",
+    "tip": "节日 · packet 的 t 轻读",
+    "audio_slow": "grade5_s028_slow.wav",
+    "audio_normal": "grade5_s028_normal.wav"
+  },
+  {
+    "id": "grade5_s029",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Let's watch the dragon boat race.",
+    "cn": "我们去看龙舟赛吧。",
+    "tip": "节日 · dragon 的 a 张大嘴",
+    "audio_slow": "grade5_s029_slow.wav",
+    "audio_normal": "grade5_s029_normal.wav"
+  },
+  {
+    "id": "grade5_s030",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "We say Merry Christmas.",
+    "cn": "我们说圣诞快乐。",
+    "tip": "节日 · Christmas 的 t 不发音",
+    "audio_slow": "grade5_s030_slow.wav",
+    "audio_normal": "grade5_s030_normal.wav"
+  },
+  {
+    "id": "grade5_s031",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "It's a time for family.",
+    "cn": "这是家人团聚的时刻。",
+    "tip": "节日 · family 重音在前",
+    "audio_slow": "grade5_s031_slow.wav",
+    "audio_normal": "grade5_s031_normal.wav"
+  },
+  {
+    "id": "grade5_s032",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "The fireworks are beautiful.",
+    "cn": "烟花很漂亮。",
+    "tip": "节日 · fireworks 连读",
+    "audio_slow": "grade5_s032_slow.wav",
+    "audio_normal": "grade5_s032_normal.wav"
+  },
+  {
+    "id": "grade5_s033",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Let's play basketball.",
+    "cn": "我们打篮球吧。",
+    "tip": "运动 · basketball 重音在 bas",
+    "audio_slow": "grade5_s033_slow.wav",
+    "audio_normal": "grade5_s033_normal.wav"
+  },
+  {
+    "id": "grade5_s034",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I can jump very high.",
+    "cn": "我能跳得很高。",
+    "tip": "运动 · high 的 gh 不发音",
+    "audio_slow": "grade5_s034_slow.wav",
+    "audio_normal": "grade5_s034_normal.wav"
+  },
+  {
+    "id": "grade5_s035",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "He runs fast.",
+    "cn": "他跑得快。",
+    "tip": "运动 · runs 的 s 发 /s/",
+    "audio_slow": "grade5_s035_slow.wav",
+    "audio_normal": "grade5_s035_normal.wav"
+  },
+  {
+    "id": "grade5_s036",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I am good at swimming.",
+    "cn": "我擅长游泳。",
+    "tip": "运动 · good at 连读",
+    "audio_slow": "grade5_s036_slow.wav",
+    "audio_normal": "grade5_s036_normal.wav"
+  },
+  {
+    "id": "grade5_s037",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Pass the ball to me.",
+    "cn": "把球传给我。",
+    "tip": "运动 · pass 的 a 短",
+    "audio_slow": "grade5_s037_slow.wav",
+    "audio_normal": "grade5_s037_normal.wav"
+  },
+  {
+    "id": "grade5_s038",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "We won the game!",
+    "cn": "我们赢了！",
+    "tip": "运动 · won 的 o 发 /ʌ/",
+    "audio_slow": "grade5_s038_slow.wav",
+    "audio_normal": "grade5_s038_normal.wav"
+  },
+  {
+    "id": "grade5_s039",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Practice makes perfect.",
+    "cn": "熟能生巧。",
+    "tip": "运动 · practice 重音在前",
+    "audio_slow": "grade5_s039_slow.wav",
+    "audio_normal": "grade5_s039_normal.wav"
+  },
+  {
+    "id": "grade5_s040",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Sports make me strong.",
+    "cn": "运动让我强壮。",
+    "tip": "运动 · strong 的 str 连读",
+    "audio_slow": "grade5_s040_slow.wav",
+    "audio_normal": "grade5_s040_normal.wav"
+  },
+  {
+    "id": "grade5_s041",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "What's the matter?",
+    "cn": "怎么了？",
+    "tip": "健康 · matter 的 tt 轻读",
+    "audio_slow": "grade5_s041_slow.wav",
+    "audio_normal": "grade5_s041_normal.wav"
+  },
+  {
+    "id": "grade5_s042",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I have a headache.",
+    "cn": "我头疼。",
+    "tip": "健康 · headache 的 ch 发 /k/",
+    "audio_slow": "grade5_s042_slow.wav",
+    "audio_normal": "grade5_s042_normal.wav"
+  },
+  {
+    "id": "grade5_s043",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "You should drink more water.",
+    "cn": "你应该多喝水。",
+    "tip": "健康 · should 的 l 不发音",
+    "audio_slow": "grade5_s043_slow.wav",
+    "audio_normal": "grade5_s043_normal.wav"
+  },
+  {
+    "id": "grade5_s044",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "I feel much better now.",
+    "cn": "我现在感觉好多了。",
+    "tip": "健康 · better 的 tt 轻读",
+    "audio_slow": "grade5_s044_slow.wav",
+    "audio_normal": "grade5_s044_normal.wav"
+  },
+  {
+    "id": "grade5_s045",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Go to see a doctor.",
+    "cn": "去看医生。",
+    "tip": "健康 · doctor 的 or 卷舌",
+    "audio_slow": "grade5_s045_slow.wav",
+    "audio_normal": "grade5_s045_normal.wav"
+  },
+  {
+    "id": "grade5_s046",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Take this medicine twice a day.",
+    "cn": "这药一天吃两次。",
+    "tip": "健康 · medicine 重音在前",
+    "audio_slow": "grade5_s046_slow.wav",
+    "audio_normal": "grade5_s046_normal.wav"
+  },
+  {
+    "id": "grade5_s047",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Don't eat too much candy.",
+    "cn": "别吃太多糖。",
+    "tip": "健康 · candy 的 a 短",
+    "audio_slow": "grade5_s047_slow.wav",
+    "audio_normal": "grade5_s047_normal.wav"
+  },
+  {
+    "id": "grade5_s048",
+    "grade": "grade5",
+    "type": "sentence",
+    "en": "Early to bed, early to rise.",
+    "cn": "早睡早起。",
+    "tip": "健康 · rise 的 s 发 /z/",
+    "audio_slow": "grade5_s048_slow.wav",
+    "audio_normal": "grade5_s048_normal.wav"
+  }
+]

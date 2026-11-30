@@ -1,0 +1,162 @@
+[
+  {
+    "id": "senior1_w001",
+    "type": "word",
+    "en": "explore",
+    "cn": "v. 探索",
+    "tip": "/ɪkˈsplɔː/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w001_slow.wav",
+    "audio_normal": "senior1_w001_normal.wav"
+  },
+  {
+    "id": "senior1_w002",
+    "type": "word",
+    "en": "persuade",
+    "cn": "v. 说服",
+    "tip": "/pəˈsweɪd/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w002_slow.wav",
+    "audio_normal": "senior1_w002_normal.wav"
+  },
+  {
+    "id": "senior1_w003",
+    "type": "word",
+    "en": "disadvantage",
+    "cn": "n. 缺点",
+    "tip": "/ˌdɪsədˈvɑːntɪdʒ/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w003_slow.wav",
+    "audio_normal": "senior1_w003_normal.wav"
+  },
+  {
+    "id": "senior1_w004",
+    "type": "word",
+    "en": "curious",
+    "cn": "adj. 好奇的",
+    "tip": "/ˈkjʊəriəs/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w004_slow.wav",
+    "audio_normal": "senior1_w004_normal.wav"
+  },
+  {
+    "id": "senior1_w005",
+    "type": "word",
+    "en": "solution",
+    "cn": "n. 解决方案",
+    "tip": "/səˈluːʃn/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w005_slow.wav",
+    "audio_normal": "senior1_w005_normal.wav"
+  },
+  {
+    "id": "senior1_w006",
+    "type": "word",
+    "en": "consequence",
+    "cn": "n. 结果，后果",
+    "tip": "/ˈkɒnsɪkwəns/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w006_slow.wav",
+    "audio_normal": "senior1_w006_normal.wav"
+  },
+  {
+    "id": "senior1_w007",
+    "type": "word",
+    "en": "approach",
+    "cn": "n./v. 方法；接近",
+    "tip": "/əˈprəʊtʃ/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w007_slow.wav",
+    "audio_normal": "senior1_w007_normal.wav"
+  },
+  {
+    "id": "senior1_w008",
+    "type": "word",
+    "en": "typical",
+    "cn": "adj. 典型的",
+    "tip": "/ˈtɪpɪkl/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w008_slow.wav",
+    "audio_normal": "senior1_w008_normal.wav"
+  },
+  {
+    "id": "senior1_w009",
+    "type": "word",
+    "en": "arrange",
+    "cn": "v. 安排",
+    "tip": "/əˈreɪndʒ/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w009_slow.wav",
+    "audio_normal": "senior1_w009_normal.wav"
+  },
+  {
+    "id": "senior1_w010",
+    "type": "word",
+    "en": "inspire",
+    "cn": "v. 激励，启发",
+    "tip": "/ɪnˈspaɪə/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w010_slow.wav",
+    "audio_normal": "senior1_w010_normal.wav"
+  },
+  {
+    "id": "senior1_w011",
+    "type": "word",
+    "en": "independent",
+    "cn": "adj. 独立的",
+    "tip": "/ˌɪndɪˈpendənt/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w011_slow.wav",
+    "audio_normal": "senior1_w011_normal.wav"
+  },
+  {
+    "id": "senior1_w012",
+    "type": "word",
+    "en": "obviously",
+    "cn": "adv. 显然",
+    "tip": "/ˈɒbviəsli/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w012_slow.wav",
+    "audio_normal": "senior1_w012_normal.wav"
+  },
+  {
+    "id": "senior1_w013",
+    "type": "word",
+    "en": "variety",
+    "cn": "n. 多样，种类",
+    "tip": "/vəˈraɪəti/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w013_slow.wav",
+    "audio_normal": "senior1_w013_normal.wav"
+  },
+  {
+    "id": "senior1_w014",
+    "type": "word",
+    "en": "benefit",
+    "cn": "n./v. 好处；受益",
+    "tip": "/ˈbenɪfɪt/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w014_slow.wav",
+    "audio_normal": "senior1_w014_normal.wav"
+  },
+  {
+    "id": "senior1_w015",
+    "type": "word",
+    "en": "require",
+    "cn": "v. 需要，要求",
+    "tip": "/rɪˈkwaɪə/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w015_slow.wav",
+    "audio_normal": "senior1_w015_normal.wav"
+  },
+  {
+    "id": "senior1_w016",
+    "type": "word",
+    "en": "achieve",
+    "cn": "v. 达成",
+    "tip": "/əˈtʃiːv/",
+    "grade": "senior1",
+    "audio_slow": "senior1_w016_slow.wav",
+    "audio_normal": "senior1_w016_normal.wav"
+  }
+]

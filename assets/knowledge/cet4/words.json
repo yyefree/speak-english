@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cet4_w001",
+    "type": "word",
+    "en": "abandon",
+    "cn": "v. 抛弃，放弃",
+    "tip": "/əˈbændən/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w001_slow.wav",
+    "audio_normal": "cet4_w001_normal.wav"
+  },
+  {
+    "id": "cet4_w002",
+    "type": "word",
+    "en": "adequate",
+    "cn": "adj. 充足的",
+    "tip": "/ˈædɪkwət/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w002_slow.wav",
+    "audio_normal": "cet4_w002_normal.wav"
+  },
+  {
+    "id": "cet4_w003",
+    "type": "word",
+    "en": "analyze",
+    "cn": "v. 分析",
+    "tip": "/ˈænəlaɪz/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w003_slow.wav",
+    "audio_normal": "cet4_w003_normal.wav"
+  },
+  {
+    "id": "cet4_w004",
+    "type": "word",
+    "en": "capacity",
+    "cn": "n. 容量；能力",
+    "tip": "/kəˈpæsəti/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w004_slow.wav",
+    "audio_normal": "cet4_w004_normal.wav"
+  },
+  {
+    "id": "cet4_w005",
+    "type": "word",
+    "en": "consequence",
+    "cn": "n. 后果",
+    "tip": "/ˈkɒnsɪkwəns/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w005_slow.wav",
+    "audio_normal": "cet4_w005_normal.wav"
+  },
+  {
+    "id": "cet4_w006",
+    "type": "word",
+    "en": "efficient",
+    "cn": "adj. 高效的",
+    "tip": "/ɪˈfɪʃnt/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w006_slow.wav",
+    "audio_normal": "cet4_w006_normal.wav"
+  },
+  {
+    "id": "cet4_w007",
+    "type": "word",
+    "en": "emphasize",
+    "cn": "v. 强调",
+    "tip": "/ˈemfəsaɪz/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w007_slow.wav",
+    "audio_normal": "cet4_w007_normal.wav"
+  },
+  {
+    "id": "cet4_w008",
+    "type": "word",
+    "en": "establish",
+    "cn": "v. 建立",
+    "tip": "/ɪˈstæblɪʃ/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w008_slow.wav",
+    "audio_normal": "cet4_w008_normal.wav"
+  },
+  {
+    "id": "cet4_w009",
+    "type": "word",
+    "en": "evidence",
+    "cn": "n. 证据",
+    "tip": "/ˈevɪdəns/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w009_slow.wav",
+    "audio_normal": "cet4_w009_normal.wav"
+  },
+  {
+    "id": "cet4_w010",
+    "type": "word",
+    "en": "fundamental",
+    "cn": "adj. 基本的",
+    "tip": "/ˌfʌndəˈmentl/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w010_slow.wav",
+    "audio_normal": "cet4_w010_normal.wav"
+  },
+  {
+    "id": "cet4_w011",
+    "type": "word",
+    "en": "generate",
+    "cn": "v. 产生",
+    "tip": "/ˈdʒenəreɪt/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w011_slow.wav",
+    "audio_normal": "cet4_w011_normal.wav"
+  },
+  {
+    "id": "cet4_w012",
+    "type": "word",
+    "en": "impact",
+    "cn": "n./v. 影响",
+    "tip": "/ˈɪmpækt/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w012_slow.wav",
+    "audio_normal": "cet4_w012_normal.wav"
+  },
+  {
+    "id": "cet4_w013",
+    "type": "word",
+    "en": "maintain",
+    "cn": "v. 维持；主张",
+    "tip": "/meɪnˈteɪn/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w013_slow.wav",
+    "audio_normal": "cet4_w013_normal.wav"
+  },
+  {
+    "id": "cet4_w014",
+    "type": "word",
+    "en": "obtain",
+    "cn": "v. 获得",
+    "tip": "/əbˈteɪn/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w014_slow.wav",
+    "audio_normal": "cet4_w014_normal.wav"
+  },
+  {
+    "id": "cet4_w015",
+    "type": "word",
+    "en": "participate",
+    "cn": "v. 参与",
+    "tip": "/pɑːˈtɪsɪpeɪt/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w015_slow.wav",
+    "audio_normal": "cet4_w015_normal.wav"
+  },
+  {
+    "id": "cet4_w016",
+    "type": "word",
+    "en": "significant",
+    "cn": "adj. 显著的",
+    "tip": "/sɪɡˈnɪfɪkənt/",
+    "grade": "cet4",
+    "audio_slow": "cet4_w016_slow.wav",
+    "audio_normal": "cet4_w016_normal.wav"
+  }
+]

@@ -57,6 +57,29 @@ public class MainActivity extends Activity {
         sub.setPadding(0, Ui.dp(this, 6), 0, Ui.dp(this, 16));
         body.addView(sub);
 
+        // 知识库 / 收藏 入口
+        LinearLayout entries = new LinearLayout(this);
+        entries.setOrientation(LinearLayout.HORIZONTAL);
+        TextView kEntry = Cards.smallBtn(this, "📖 知识库 · 小学到六级");
+        kEntry.setTextSize(14);
+        kEntry.setGravity(Gravity.CENTER);
+        kEntry.setPadding(Ui.dp(this, 12), Ui.dp(this, 12), Ui.dp(this, 12), Ui.dp(this, 12));
+        kEntry.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, KnowledgeActivity.class)));
+        entries.addView(kEntry, new LinearLayout.LayoutParams(0, -2, 1f));
+
+        TextView fEntry = Cards.smallBtn(this, "⭐ 我的收藏");
+        fEntry.setTextSize(14);
+        fEntry.setGravity(Gravity.CENTER);
+        fEntry.setPadding(Ui.dp(this, 12), Ui.dp(this, 12), Ui.dp(this, 12), Ui.dp(this, 12));
+        fEntry.setOnClickListener(v -> startActivity(new Intent(MainActivity.this, FavoritesActivity.class)));
+        LinearLayout.LayoutParams fep = new LinearLayout.LayoutParams(0, -2, 1f);
+        fep.leftMargin = Ui.dp(this, 10);
+        entries.addView(fEntry, fep);
+
+        LinearLayout.LayoutParams enp = new LinearLayout.LayoutParams(-1, -2);
+        enp.bottomMargin = Ui.dp(this, 6);
+        body.addView(entries, enp);
+
         // 数据条
         LinearLayout chips = new LinearLayout(this);
         chips.setOrientation(LinearLayout.HORIZONTAL);

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "grade4_t001",
+    "type": "text",
+    "en": "This is my school. It is big and beautiful. I have many friends here. We play together every day.",
+    "cn": "这是我的学校。它又大又漂亮。我在这里有很多朋友。我们每天一起玩。",
+    "tip": "介绍学校，一般现在时",
+    "grade": "grade4",
+    "audio_slow": "grade4_t001_slow.wav",
+    "audio_normal": "grade4_t001_normal.wav"
+  }
+]

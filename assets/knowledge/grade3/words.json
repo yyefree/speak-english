@@ -1,0 +1,82 @@
+[
+  {
+    "id": "grade3_w001",
+    "type": "word",
+    "en": "hello",
+    "cn": "int. 你好",
+    "tip": "/həˈləʊ/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w001_slow.wav",
+    "audio_normal": "grade3_w001_normal.wav"
+  },
+  {
+    "id": "grade3_w002",
+    "type": "word",
+    "en": "morning",
+    "cn": "n. 早晨",
+    "tip": "/ˈmɔːnɪŋ/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w002_slow.wav",
+    "audio_normal": "grade3_w002_normal.wav"
+  },
+  {
+    "id": "grade3_w003",
+    "type": "word",
+    "en": "name",
+    "cn": "n. 名字",
+    "tip": "/neɪm/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w003_slow.wav",
+    "audio_normal": "grade3_w003_normal.wav"
+  },
+  {
+    "id": "grade3_w004",
+    "type": "word",
+    "en": "apple",
+    "cn": "n. 苹果",
+    "tip": "/ˈæpl/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w004_slow.wav",
+    "audio_normal": "grade3_w004_normal.wav"
+  },
+  {
+    "id": "grade3_w005",
+    "type": "word",
+    "en": "cat",
+    "cn": "n. 猫",
+    "tip": "/kæt/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w005_slow.wav",
+    "audio_normal": "grade3_w005_normal.wav"
+  },
+  {
+    "id": "grade3_w006",
+    "type": "word",
+    "en": "red",
+    "cn": "adj. 红色的",
+    "tip": "/red/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w006_slow.wav",
+    "audio_normal": "grade3_w006_normal.wav"
+  },
+  {
+    "id": "grade3_w007",
+    "type": "word",
+    "en": "two",
+    "cn": "num. 二",
+    "tip": "/tuː/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w007_slow.wav",
+    "audio_normal": "grade3_w007_normal.wav"
+  },
+  {
+    "id": "grade3_w008",
+    "type": "word",
+    "en": "happy",
+    "cn": "adj. 快乐的",
+    "tip": "/ˈhæpi/",
+    "grade": "grade3",
+    "audio_slow": "grade3_w008_slow.wav",
+    "audio_normal": "grade3_w008_normal.wav"
+  }
+]

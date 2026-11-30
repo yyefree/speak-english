@@ -1,0 +1,82 @@
+[
+  {
+    "id": "grade5_w001",
+    "type": "word",
+    "en": "festival",
+    "cn": "n. 节日",
+    "tip": "/ˈfestɪvl/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w001_slow.wav",
+    "audio_normal": "grade5_w001_normal.wav"
+  },
+  {
+    "id": "grade5_w002",
+    "type": "word",
+    "en": "country",
+    "cn": "n. 国家",
+    "tip": "/ˈkʌntri/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w002_slow.wav",
+    "audio_normal": "grade5_w002_normal.wav"
+  },
+  {
+    "id": "grade5_w003",
+    "type": "word",
+    "en": "visit",
+    "cn": "v. 参观",
+    "tip": "/ˈvɪzɪt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w003_slow.wav",
+    "audio_normal": "grade5_w003_normal.wav"
+  },
+  {
+    "id": "grade5_w004",
+    "type": "word",
+    "en": "museum",
+    "cn": "n. 博物馆",
+    "tip": "/mjuˈziːəm/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w004_slow.wav",
+    "audio_normal": "grade5_w004_normal.wav"
+  },
+  {
+    "id": "grade5_w005",
+    "type": "word",
+    "en": "weekend",
+    "cn": "n. 周末",
+    "tip": "/ˌwiːkˈend/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w005_slow.wav",
+    "audio_normal": "grade5_w005_normal.wav"
+  },
+  {
+    "id": "grade5_w006",
+    "type": "word",
+    "en": "delicious",
+    "cn": "adj. 美味的",
+    "tip": "/dɪˈlɪʃəs/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w006_slow.wav",
+    "audio_normal": "grade5_w006_normal.wav"
+  },
+  {
+    "id": "grade5_w007",
+    "type": "word",
+    "en": "travel",
+    "cn": "v./n. 旅行",
+    "tip": "/ˈtrævl/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w007_slow.wav",
+    "audio_normal": "grade5_w007_normal.wav"
+  },
+  {
+    "id": "grade5_w008",
+    "type": "word",
+    "en": "ticket",
+    "cn": "n. 票",
+    "tip": "/ˈtɪkɪt/",
+    "grade": "grade5",
+    "audio_slow": "grade5_w008_slow.wav",
+    "audio_normal": "grade5_w008_normal.wav"
+  }
+]

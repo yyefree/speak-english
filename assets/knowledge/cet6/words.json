@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cet6_w001",
+    "type": "word",
+    "en": "ambiguous",
+    "cn": "adj. 模棱两可的",
+    "tip": "/æmˈbɪɡjuəs/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w001_slow.wav",
+    "audio_normal": "cet6_w001_normal.wav"
+  },
+  {
+    "id": "cet6_w002",
+    "type": "word",
+    "en": "dilemma",
+    "cn": "n. 两难境地",
+    "tip": "/dɪˈlemə/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w002_slow.wav",
+    "audio_normal": "cet6_w002_normal.wav"
+  },
+  {
+    "id": "cet6_w003",
+    "type": "word",
+    "en": "facilitate",
+    "cn": "v. 促进，使便利",
+    "tip": "/fəˈsɪlɪteɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w003_slow.wav",
+    "audio_normal": "cet6_w003_normal.wav"
+  },
+  {
+    "id": "cet6_w004",
+    "type": "word",
+    "en": "coherent",
+    "cn": "adj. 连贯的",
+    "tip": "/kəʊˈhɪərənt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w004_slow.wav",
+    "audio_normal": "cet6_w004_normal.wav"
+  },
+  {
+    "id": "cet6_w005",
+    "type": "word",
+    "en": "comprehensive",
+    "cn": "adj. 全面的",
+    "tip": "/ˌkɒmprɪˈhensɪv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w005_slow.wav",
+    "audio_normal": "cet6_w005_normal.wav"
+  },
+  {
+    "id": "cet6_w006",
+    "type": "word",
+    "en": "constitute",
+    "cn": "v. 构成",
+    "tip": "/ˈkɒnstɪtjuːt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w006_slow.wav",
+    "audio_normal": "cet6_w006_normal.wav"
+  },
+  {
+    "id": "cet6_w007",
+    "type": "word",
+    "en": "diminish",
+    "cn": "v. 减少，削弱",
+    "tip": "/dɪˈmɪnɪʃ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w007_slow.wav",
+    "audio_normal": "cet6_w007_normal.wav"
+  },
+  {
+    "id": "cet6_w008",
+    "type": "word",
+    "en": "elaborate",
+    "cn": "adj./v. 详尽的；阐述",
+    "tip": "/ɪˈlæbərət/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w008_slow.wav",
+    "audio_normal": "cet6_w008_normal.wav"
+  },
+  {
+    "id": "cet6_w009",
+    "type": "word",
+    "en": "inevitable",
+    "cn": "adj. 不可避免的",
+    "tip": "/ɪnˈevɪtəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w009_slow.wav",
+    "audio_normal": "cet6_w009_normal.wav"
+  },
+  {
+    "id": "cet6_w010",
+    "type": "word",
+    "en": "integrate",
+    "cn": "v. 整合",
+    "tip": "/ˈɪntɪɡreɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w010_slow.wav",
+    "audio_normal": "cet6_w010_normal.wav"
+  },
+  {
+    "id": "cet6_w011",
+    "type": "word",
+    "en": "perceive",
+    "cn": "v. 感知，认为",
+    "tip": "/pəˈsiːv/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w011_slow.wav",
+    "audio_normal": "cet6_w011_normal.wav"
+  },
+  {
+    "id": "cet6_w012",
+    "type": "word",
+    "en": "preliminary",
+    "cn": "adj. 初步的",
+    "tip": "/prɪˈlɪmɪnəri/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w012_slow.wav",
+    "audio_normal": "cet6_w012_normal.wav"
+  },
+  {
+    "id": "cet6_w013",
+    "type": "word",
+    "en": "sustain",
+    "cn": "v. 维持",
+    "tip": "/səˈsteɪn/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w013_slow.wav",
+    "audio_normal": "cet6_w013_normal.wav"
+  },
+  {
+    "id": "cet6_w014",
+    "type": "word",
+    "en": "transmit",
+    "cn": "v. 传输",
+    "tip": "/trænzˈmɪt/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w014_slow.wav",
+    "audio_normal": "cet6_w014_normal.wav"
+  },
+  {
+    "id": "cet6_w015",
+    "type": "word",
+    "en": "underlying",
+    "cn": "adj. 潜在的，根本的",
+    "tip": "/ˌʌndəˈlaɪɪŋ/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w015_slow.wav",
+    "audio_normal": "cet6_w015_normal.wav"
+  },
+  {
+    "id": "cet6_w016",
+    "type": "word",
+    "en": "viable",
+    "cn": "adj. 可行的",
+    "tip": "/ˈvaɪəbl/",
+    "grade": "cet6",
+    "audio_slow": "cet6_w016_slow.wav",
+    "audio_normal": "cet6_w016_normal.wav"
+  }
+]

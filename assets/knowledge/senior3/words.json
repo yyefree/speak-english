@@ -1,0 +1,162 @@
+[
+  {
+    "id": "senior3_w001",
+    "type": "word",
+    "en": "sacrifice",
+    "cn": "n./v. 牺牲",
+    "tip": "/ˈsækrɪfaɪs/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w001_slow.wav",
+    "audio_normal": "senior3_w001_normal.wav"
+  },
+  {
+    "id": "senior3_w002",
+    "type": "word",
+    "en": "perspective",
+    "cn": "n. 视角",
+    "tip": "/pəˈspektɪv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w002_slow.wav",
+    "audio_normal": "senior3_w002_normal.wav"
+  },
+  {
+    "id": "senior3_w003",
+    "type": "word",
+    "en": "nevertheless",
+    "cn": "adv. 然而",
+    "tip": "/ˌnevəðəˈles/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w003_slow.wav",
+    "audio_normal": "senior3_w003_normal.wav"
+  },
+  {
+    "id": "senior3_w004",
+    "type": "word",
+    "en": "inevitable",
+    "cn": "adj. 不可避免的",
+    "tip": "/ɪnˈevɪtəbl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w004_slow.wav",
+    "audio_normal": "senior3_w004_normal.wav"
+  },
+  {
+    "id": "senior3_w005",
+    "type": "word",
+    "en": "sustainable",
+    "cn": "adj. 可持续的",
+    "tip": "/səˈsteɪnəbl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w005_slow.wav",
+    "audio_normal": "senior3_w005_normal.wav"
+  },
+  {
+    "id": "senior3_w006",
+    "type": "word",
+    "en": "advocate",
+    "cn": "v. 提倡",
+    "tip": "/ˈædvəkeɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w006_slow.wav",
+    "audio_normal": "senior3_w006_normal.wav"
+  },
+  {
+    "id": "senior3_w007",
+    "type": "word",
+    "en": "acknowledge",
+    "cn": "v. 承认",
+    "tip": "/əkˈnɒlɪdʒ/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w007_slow.wav",
+    "audio_normal": "senior3_w007_normal.wav"
+  },
+  {
+    "id": "senior3_w008",
+    "type": "word",
+    "en": "priority",
+    "cn": "n. 优先",
+    "tip": "/praɪˈɒrəti/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w008_slow.wav",
+    "audio_normal": "senior3_w008_normal.wav"
+  },
+  {
+    "id": "senior3_w009",
+    "type": "word",
+    "en": "fundamental",
+    "cn": "adj. 根本的",
+    "tip": "/ˌfʌndəˈmentl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w009_slow.wav",
+    "audio_normal": "senior3_w009_normal.wav"
+  },
+  {
+    "id": "senior3_w010",
+    "type": "word",
+    "en": "dilemma",
+    "cn": "n. 两难",
+    "tip": "/dɪˈlemə/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w010_slow.wav",
+    "audio_normal": "senior3_w010_normal.wav"
+  },
+  {
+    "id": "senior3_w011",
+    "type": "word",
+    "en": "compromise",
+    "cn": "n./v. 妥协",
+    "tip": "/ˈkɒmprəmaɪz/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w011_slow.wav",
+    "audio_normal": "senior3_w011_normal.wav"
+  },
+  {
+    "id": "senior3_w012",
+    "type": "word",
+    "en": "essential",
+    "cn": "adj. 必要的",
+    "tip": "/ɪˈsenʃl/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w012_slow.wav",
+    "audio_normal": "senior3_w012_normal.wav"
+  },
+  {
+    "id": "senior3_w013",
+    "type": "word",
+    "en": "motivate",
+    "cn": "v. 激励",
+    "tip": "/ˈməʊtɪveɪt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w013_slow.wav",
+    "audio_normal": "senior3_w013_normal.wav"
+  },
+  {
+    "id": "senior3_w014",
+    "type": "word",
+    "en": "perceive",
+    "cn": "v. 察觉，认为",
+    "tip": "/pəˈsiːv/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w014_slow.wav",
+    "audio_normal": "senior3_w014_normal.wav"
+  },
+  {
+    "id": "senior3_w015",
+    "type": "word",
+    "en": "resilient",
+    "cn": "adj. 有韧性的",
+    "tip": "/rɪˈzɪliənt/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w015_slow.wav",
+    "audio_normal": "senior3_w015_normal.wav"
+  },
+  {
+    "id": "senior3_w016",
+    "type": "word",
+    "en": "outcome",
+    "cn": "n. 结果",
+    "tip": "/ˈaʊtkʌm/",
+    "grade": "senior3",
+    "audio_slow": "senior3_w016_slow.wav",
+    "audio_normal": "senior3_w016_normal.wav"
+  }
+]

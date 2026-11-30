@@ -1,0 +1,82 @@
+[
+  {
+    "id": "grade4_w001",
+    "type": "word",
+    "en": "school",
+    "cn": "n. 学校",
+    "tip": "/skuːl/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w001_slow.wav",
+    "audio_normal": "grade4_w001_normal.wav"
+  },
+  {
+    "id": "grade4_w002",
+    "type": "word",
+    "en": "teacher",
+    "cn": "n. 老师",
+    "tip": "/ˈtiːtʃə/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w002_slow.wav",
+    "audio_normal": "grade4_w002_normal.wav"
+  },
+  {
+    "id": "grade4_w003",
+    "type": "word",
+    "en": "student",
+    "cn": "n. 学生",
+    "tip": "/ˈstjuːdnt/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w003_slow.wav",
+    "audio_normal": "grade4_w003_normal.wav"
+  },
+  {
+    "id": "grade4_w004",
+    "type": "word",
+    "en": "weather",
+    "cn": "n. 天气",
+    "tip": "/ˈweðə/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w004_slow.wav",
+    "audio_normal": "grade4_w004_normal.wav"
+  },
+  {
+    "id": "grade4_w005",
+    "type": "word",
+    "en": "sunny",
+    "cn": "adj. 晴朗的",
+    "tip": "/ˈsʌni/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w005_slow.wav",
+    "audio_normal": "grade4_w005_normal.wav"
+  },
+  {
+    "id": "grade4_w006",
+    "type": "word",
+    "en": "favourite",
+    "cn": "adj. 最喜欢的",
+    "tip": "/ˈfeɪvərɪt/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w006_slow.wav",
+    "audio_normal": "grade4_w006_normal.wav"
+  },
+  {
+    "id": "grade4_w007",
+    "type": "word",
+    "en": "draw",
+    "cn": "v. 画",
+    "tip": "/drɔː/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w007_slow.wav",
+    "audio_normal": "grade4_w007_normal.wav"
+  },
+  {
+    "id": "grade4_w008",
+    "type": "word",
+    "en": "music",
+    "cn": "n. 音乐",
+    "tip": "/ˈmjuːzɪk/",
+    "grade": "grade4",
+    "audio_slow": "grade4_w008_slow.wav",
+    "audio_normal": "grade4_w008_normal.wav"
+  }
+]

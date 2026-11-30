@@ -1,0 +1,162 @@
+[
+  {
+    "id": "senior2_w001",
+    "type": "word",
+    "en": "circumstance",
+    "cn": "n. 情况，环境",
+    "tip": "/ˈsɜːkəmstəns/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w001_slow.wav",
+    "audio_normal": "senior2_w001_normal.wav"
+  },
+  {
+    "id": "senior2_w002",
+    "type": "word",
+    "en": "accomplish",
+    "cn": "v. 完成",
+    "tip": "/əˈkʌmplɪʃ/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w002_slow.wav",
+    "audio_normal": "senior2_w002_normal.wav"
+  },
+  {
+    "id": "senior2_w003",
+    "type": "word",
+    "en": "significant",
+    "cn": "adj. 重大的",
+    "tip": "/sɪɡˈnɪfɪkənt/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w003_slow.wav",
+    "audio_normal": "senior2_w003_normal.wav"
+  },
+  {
+    "id": "senior2_w004",
+    "type": "word",
+    "en": "consequence",
+    "cn": "n. 后果",
+    "tip": "/ˈkɒnsɪkwəns/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w004_slow.wav",
+    "audio_normal": "senior2_w004_normal.wav"
+  },
+  {
+    "id": "senior2_w005",
+    "type": "word",
+    "en": "contribute",
+    "cn": "v. 贡献；促成",
+    "tip": "/kənˈtrɪbjuːt/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w005_slow.wav",
+    "audio_normal": "senior2_w005_normal.wav"
+  },
+  {
+    "id": "senior2_w006",
+    "type": "word",
+    "en": "emphasize",
+    "cn": "v. 强调",
+    "tip": "/ˈemfəsaɪz/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w006_slow.wav",
+    "audio_normal": "senior2_w006_normal.wav"
+  },
+  {
+    "id": "senior2_w007",
+    "type": "word",
+    "en": "maintain",
+    "cn": "v. 维持；坚持",
+    "tip": "/meɪnˈteɪn/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w007_slow.wav",
+    "audio_normal": "senior2_w007_normal.wav"
+  },
+  {
+    "id": "senior2_w008",
+    "type": "word",
+    "en": "potential",
+    "cn": "n./adj. 潜力；潜在的",
+    "tip": "/pəˈtenʃl/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w008_slow.wav",
+    "audio_normal": "senior2_w008_normal.wav"
+  },
+  {
+    "id": "senior2_w009",
+    "type": "word",
+    "en": "reluctant",
+    "cn": "adj. 不情愿的",
+    "tip": "/rɪˈlʌktənt/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w009_slow.wav",
+    "audio_normal": "senior2_w009_normal.wav"
+  },
+  {
+    "id": "senior2_w010",
+    "type": "word",
+    "en": "sufficient",
+    "cn": "adj. 充足的",
+    "tip": "/səˈfɪʃnt/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w010_slow.wav",
+    "audio_normal": "senior2_w010_normal.wav"
+  },
+  {
+    "id": "senior2_w011",
+    "type": "word",
+    "en": "tendency",
+    "cn": "n. 趋势",
+    "tip": "/ˈtendənsi/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w011_slow.wav",
+    "audio_normal": "senior2_w011_normal.wav"
+  },
+  {
+    "id": "senior2_w012",
+    "type": "word",
+    "en": "transform",
+    "cn": "v. 转变",
+    "tip": "/trænsˈfɔːm/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w012_slow.wav",
+    "audio_normal": "senior2_w012_normal.wav"
+  },
+  {
+    "id": "senior2_w013",
+    "type": "word",
+    "en": "initial",
+    "cn": "adj. 最初的",
+    "tip": "/ɪˈnɪʃl/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w013_slow.wav",
+    "audio_normal": "senior2_w013_normal.wav"
+  },
+  {
+    "id": "senior2_w014",
+    "type": "word",
+    "en": "identify",
+    "cn": "v. 识别，确认",
+    "tip": "/aɪˈdentɪfaɪ/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w014_slow.wav",
+    "audio_normal": "senior2_w014_normal.wav"
+  },
+  {
+    "id": "senior2_w015",
+    "type": "word",
+    "en": "sustain",
+    "cn": "v. 维持",
+    "tip": "/səˈsteɪn/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w015_slow.wav",
+    "audio_normal": "senior2_w015_normal.wav"
+  },
+  {
+    "id": "senior2_w016",
+    "type": "word",
+    "en": "priority",
+    "cn": "n. 优先事项",
+    "tip": "/praɪˈɒrəti/",
+    "grade": "senior2",
+    "audio_slow": "senior2_w016_slow.wav",
+    "audio_normal": "senior2_w016_normal.wav"
+  }
+]

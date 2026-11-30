@@ -1,0 +1,12 @@
+[
+  {
+    "id": "grade3_t001",
+    "type": "text",
+    "en": "I see a cat. The cat is black. I like it very much.",
+    "cn": "我看见一只猫。它是黑色的。我很喜欢它。",
+    "tip": "三句短段落，适合第一次跟读",
+    "grade": "grade3",
+    "audio_slow": "grade3_t001_slow.wav",
+    "audio_normal": "grade3_t001_normal.wav"
+  }
+]

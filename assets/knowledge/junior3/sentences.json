@@ -1,0 +1,62 @@
+[
+  {
+    "id": "junior3_s001",
+    "type": "sentence",
+    "en": "Life is full of challenges and chances.",
+    "cn": "生活充满挑战与机会。",
+    "tip": "be full of 后接名词",
+    "grade": "junior3",
+    "audio_slow": "junior3_s001_slow.wav",
+    "audio_normal": "junior3_s001_normal.wav"
+  },
+  {
+    "id": "junior3_s002",
+    "type": "sentence",
+    "en": "I have realized that nothing is impossible.",
+    "cn": "我意识到一切皆有可能。",
+    "tip": "that 引导宾语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s002_slow.wav",
+    "audio_normal": "junior3_s002_normal.wav"
+  },
+  {
+    "id": "junior3_s003",
+    "type": "sentence",
+    "en": "We should take responsibility for our choices.",
+    "cn": "我们应该为自己的选择负责。",
+    "tip": "take responsibility for 固定搭配",
+    "grade": "junior3",
+    "audio_slow": "junior3_s003_slow.wav",
+    "audio_normal": "junior3_s003_normal.wav"
+  },
+  {
+    "id": "junior3_s004",
+    "type": "sentence",
+    "en": "It is our effort that makes us stronger.",
+    "cn": "是我们的努力让我们更强大。",
+    "tip": "强调句 It is … that …",
+    "grade": "junior3",
+    "audio_slow": "junior3_s004_slow.wav",
+    "audio_normal": "junior3_s004_normal.wav"
+  },
+  {
+    "id": "junior3_s005",
+    "type": "sentence",
+    "en": "Keep a balanced attitude towards exams.",
+    "cn": "以平衡的心态对待考试。",
+    "tip": "attitude towards 对…的态度",
+    "grade": "junior3",
+    "audio_slow": "junior3_s005_slow.wav",
+    "audio_normal": "junior3_s005_normal.wav"
+  },
+  {
+    "id": "junior3_s006",
+    "type": "sentence",
+    "en": "Never give up, whatever happens.",
+    "cn": "无论发生什么，都不要放弃。",
+    "tip": "whatever 引导让步状语从句",
+    "grade": "junior3",
+    "audio_slow": "junior3_s006_slow.wav",
+    "audio_normal": "junior3_s006_normal.wav"
+  }
+]

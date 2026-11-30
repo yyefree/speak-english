@@ -1,0 +1,162 @@
+[
+  {
+    "id": "junior3_w001",
+    "type": "word",
+    "en": "challenge",
+    "cn": "n. 挑战",
+    "tip": "/ˈtʃælɪndʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w001_slow.wav",
+    "audio_normal": "junior3_w001_normal.wav"
+  },
+  {
+    "id": "junior3_w002",
+    "type": "word",
+    "en": "realize",
+    "cn": "v. 意识到；实现",
+    "tip": "/ˈrɪəlaɪz/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w002_slow.wav",
+    "audio_normal": "junior3_w002_normal.wav"
+  },
+  {
+    "id": "junior3_w003",
+    "type": "word",
+    "en": "responsibility",
+    "cn": "n. 责任",
+    "tip": "/rɪˌspɒnsəˈbɪləti/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w003_slow.wav",
+    "audio_normal": "junior3_w003_normal.wav"
+  },
+  {
+    "id": "junior3_w004",
+    "type": "word",
+    "en": "achievement",
+    "cn": "n. 成就",
+    "tip": "/əˈtʃiːvmənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w004_slow.wav",
+    "audio_normal": "junior3_w004_normal.wav"
+  },
+  {
+    "id": "junior3_w005",
+    "type": "word",
+    "en": "determined",
+    "cn": "adj. 坚定的",
+    "tip": "/dɪˈtɜːmɪnd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w005_slow.wav",
+    "audio_normal": "junior3_w005_normal.wav"
+  },
+  {
+    "id": "junior3_w006",
+    "type": "word",
+    "en": "opportunity",
+    "cn": "n. 机会",
+    "tip": "/ˌɒpəˈtjuːnəti/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w006_slow.wav",
+    "audio_normal": "junior3_w006_normal.wav"
+  },
+  {
+    "id": "junior3_w007",
+    "type": "word",
+    "en": "independent",
+    "cn": "adj. 独立的",
+    "tip": "/ˌɪndɪˈpendənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w007_slow.wav",
+    "audio_normal": "junior3_w007_normal.wav"
+  },
+  {
+    "id": "junior3_w008",
+    "type": "word",
+    "en": "confident",
+    "cn": "adj. 自信的",
+    "tip": "/ˈkɒnfɪdənt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w008_slow.wav",
+    "audio_normal": "junior3_w008_normal.wav"
+  },
+  {
+    "id": "junior3_w009",
+    "type": "word",
+    "en": "effort",
+    "cn": "n. 努力",
+    "tip": "/ˈefət/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w009_slow.wav",
+    "audio_normal": "junior3_w009_normal.wav"
+  },
+  {
+    "id": "junior3_w010",
+    "type": "word",
+    "en": "attitude",
+    "cn": "n. 态度",
+    "tip": "/ˈætɪtjuːd/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w010_slow.wav",
+    "audio_normal": "junior3_w010_normal.wav"
+  },
+  {
+    "id": "junior3_w011",
+    "type": "word",
+    "en": "manage",
+    "cn": "v. 设法完成",
+    "tip": "/ˈmænɪdʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w011_slow.wav",
+    "audio_normal": "junior3_w011_normal.wav"
+  },
+  {
+    "id": "junior3_w012",
+    "type": "word",
+    "en": "encourage",
+    "cn": "v. 鼓励",
+    "tip": "/ɪnˈkʌrɪdʒ/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w012_slow.wav",
+    "audio_normal": "junior3_w012_normal.wav"
+  },
+  {
+    "id": "junior3_w013",
+    "type": "word",
+    "en": "support",
+    "cn": "v./n. 支持",
+    "tip": "/səˈpɔːt/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w013_slow.wav",
+    "audio_normal": "junior3_w013_normal.wav"
+  },
+  {
+    "id": "junior3_w014",
+    "type": "word",
+    "en": "pressure",
+    "cn": "n. 压力",
+    "tip": "/ˈpreʃə/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w014_slow.wav",
+    "audio_normal": "junior3_w014_normal.wav"
+  },
+  {
+    "id": "junior3_w015",
+    "type": "word",
+    "en": "balanced",
+    "cn": "adj. 平衡的",
+    "tip": "/ˈbælənst/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w015_slow.wav",
+    "audio_normal": "junior3_w015_normal.wav"
+  },
+  {
+    "id": "junior3_w016",
+    "type": "word",
+    "en": "value",
+    "cn": "n./v. 价值；重视",
+    "tip": "/ˈvæljuː/",
+    "grade": "junior3",
+    "audio_slow": "junior3_w016_slow.wav",
+    "audio_normal": "junior3_w016_normal.wav"
+  }
+]

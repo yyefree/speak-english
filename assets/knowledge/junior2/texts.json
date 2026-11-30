@@ -1,0 +1,12 @@
+[
+  {
+    "id": "junior2_t001",
+    "type": "text",
+    "en": "Reading aloud is a good way to learn English. It helps us improve pronunciation and remember new words. We can also write down useful sentences and review them every week. If we keep practising, we will make progress step by step.",
+    "cn": "大声朗读是学英语的好方法。它能帮助我们改善发音、记住生词。我们也可以记下有用的句子，每周复习。只要坚持练习，我们就会一步步进步。",
+    "tip": "学习方法类短文，含定语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_t001_slow.wav",
+    "audio_normal": "junior2_t001_normal.wav"
+  }
+]

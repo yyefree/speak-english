@@ -1,0 +1,162 @@
+[
+  {
+    "id": "junior1_w001",
+    "type": "word",
+    "en": "subject",
+    "cn": "n. 科目",
+    "tip": "/ˈsʌbdʒɪkt/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w001_slow.wav",
+    "audio_normal": "junior1_w001_normal.wav"
+  },
+  {
+    "id": "junior1_w002",
+    "type": "word",
+    "en": "favorite",
+    "cn": "adj. 最喜欢的",
+    "tip": "/ˈfeɪvərɪt/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w002_slow.wav",
+    "audio_normal": "junior1_w002_normal.wav"
+  },
+  {
+    "id": "junior1_w003",
+    "type": "word",
+    "en": "because",
+    "cn": "conj. 因为",
+    "tip": "/bɪˈkɒz/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w003_slow.wav",
+    "audio_normal": "junior1_w003_normal.wav"
+  },
+  {
+    "id": "junior1_w004",
+    "type": "word",
+    "en": "lesson",
+    "cn": "n. 课；教训",
+    "tip": "/ˈlesn/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w004_slow.wav",
+    "audio_normal": "junior1_w004_normal.wav"
+  },
+  {
+    "id": "junior1_w005",
+    "type": "word",
+    "en": "different",
+    "cn": "adj. 不同的",
+    "tip": "/ˈdɪfrənt/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w005_slow.wav",
+    "audio_normal": "junior1_w005_normal.wav"
+  },
+  {
+    "id": "junior1_w006",
+    "type": "word",
+    "en": "important",
+    "cn": "adj. 重要的",
+    "tip": "/ɪmˈpɔːtnt/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w006_slow.wav",
+    "audio_normal": "junior1_w006_normal.wav"
+  },
+  {
+    "id": "junior1_w007",
+    "type": "word",
+    "en": "remember",
+    "cn": "v. 记得",
+    "tip": "/rɪˈmembə/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w007_slow.wav",
+    "audio_normal": "junior1_w007_normal.wav"
+  },
+  {
+    "id": "junior1_w008",
+    "type": "word",
+    "en": "borrow",
+    "cn": "v. 借入",
+    "tip": "/ˈbɒrəʊ/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w008_slow.wav",
+    "audio_normal": "junior1_w008_normal.wav"
+  },
+  {
+    "id": "junior1_w009",
+    "type": "word",
+    "en": "library",
+    "cn": "n. 图书馆",
+    "tip": "/ˈlaɪbrəri/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w009_slow.wav",
+    "audio_normal": "junior1_w009_normal.wav"
+  },
+  {
+    "id": "junior1_w010",
+    "type": "word",
+    "en": "careful",
+    "cn": "adj. 小心的",
+    "tip": "/ˈkeəfl/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w010_slow.wav",
+    "audio_normal": "junior1_w010_normal.wav"
+  },
+  {
+    "id": "junior1_w011",
+    "type": "word",
+    "en": "answer",
+    "cn": "v./n. 回答",
+    "tip": "/ˈɑːnsə/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w011_slow.wav",
+    "audio_normal": "junior1_w011_normal.wav"
+  },
+  {
+    "id": "junior1_w012",
+    "type": "word",
+    "en": "question",
+    "cn": "n. 问题",
+    "tip": "/ˈkwestʃən/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w012_slow.wav",
+    "audio_normal": "junior1_w012_normal.wav"
+  },
+  {
+    "id": "junior1_w013",
+    "type": "word",
+    "en": "between",
+    "cn": "prep. 在…之间",
+    "tip": "/bɪˈtwiːn/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w013_slow.wav",
+    "audio_normal": "junior1_w013_normal.wav"
+  },
+  {
+    "id": "junior1_w014",
+    "type": "word",
+    "en": "during",
+    "cn": "prep. 在…期间",
+    "tip": "/ˈdjʊərɪŋ/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w014_slow.wav",
+    "audio_normal": "junior1_w014_normal.wav"
+  },
+  {
+    "id": "junior1_w015",
+    "type": "word",
+    "en": "finish",
+    "cn": "v. 完成",
+    "tip": "/ˈfɪnɪʃ/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w015_slow.wav",
+    "audio_normal": "junior1_w015_normal.wav"
+  },
+  {
+    "id": "junior1_w016",
+    "type": "word",
+    "en": "prepare",
+    "cn": "v. 准备",
+    "tip": "/prɪˈpeə/",
+    "grade": "junior1",
+    "audio_slow": "junior1_w016_slow.wav",
+    "audio_normal": "junior1_w016_normal.wav"
+  }
+]

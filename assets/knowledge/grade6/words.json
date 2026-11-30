@@ -1,0 +1,82 @@
+[
+  {
+    "id": "grade6_w001",
+    "type": "word",
+    "en": "hobby",
+    "cn": "n. 爱好",
+    "tip": "/ˈhɒbi/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w001_slow.wav",
+    "audio_normal": "grade6_w001_normal.wav"
+  },
+  {
+    "id": "grade6_w002",
+    "type": "word",
+    "en": "collect",
+    "cn": "v. 收集",
+    "tip": "/kəˈlekt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w002_slow.wav",
+    "audio_normal": "grade6_w002_normal.wav"
+  },
+  {
+    "id": "grade6_w003",
+    "type": "word",
+    "en": "environment",
+    "cn": "n. 环境",
+    "tip": "/ɪnˈvaɪrənmənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w003_slow.wav",
+    "audio_normal": "grade6_w003_normal.wav"
+  },
+  {
+    "id": "grade6_w004",
+    "type": "word",
+    "en": "protect",
+    "cn": "v. 保护",
+    "tip": "/prəˈtekt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w004_slow.wav",
+    "audio_normal": "grade6_w004_normal.wav"
+  },
+  {
+    "id": "grade6_w005",
+    "type": "word",
+    "en": "future",
+    "cn": "n. 未来",
+    "tip": "/ˈfjuːtʃə/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w005_slow.wav",
+    "audio_normal": "grade6_w005_normal.wav"
+  },
+  {
+    "id": "grade6_w006",
+    "type": "word",
+    "en": "plan",
+    "cn": "n./v. 计划",
+    "tip": "/plæn/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w006_slow.wav",
+    "audio_normal": "grade6_w006_normal.wav"
+  },
+  {
+    "id": "grade6_w007",
+    "type": "word",
+    "en": "different",
+    "cn": "adj. 不同的",
+    "tip": "/ˈdɪfrənt/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w007_slow.wav",
+    "audio_normal": "grade6_w007_normal.wav"
+  },
+  {
+    "id": "grade6_w008",
+    "type": "word",
+    "en": "together",
+    "cn": "adv. 一起",
+    "tip": "/təˈɡeðə/",
+    "grade": "grade6",
+    "audio_slow": "grade6_w008_slow.wav",
+    "audio_normal": "grade6_w008_normal.wav"
+  }
+]

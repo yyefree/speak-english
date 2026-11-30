@@ -1,0 +1,162 @@
+[
+  {
+    "id": "junior2_w001",
+    "type": "word",
+    "en": "improve",
+    "cn": "v. 提高，改善",
+    "tip": "/ɪmˈpruːv/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w001_slow.wav",
+    "audio_normal": "junior2_w001_normal.wav"
+  },
+  {
+    "id": "junior2_w002",
+    "type": "word",
+    "en": "suggestion",
+    "cn": "n. 建议",
+    "tip": "/səˈdʒestʃən/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w002_slow.wav",
+    "audio_normal": "junior2_w002_normal.wav"
+  },
+  {
+    "id": "junior2_w003",
+    "type": "word",
+    "en": "communicate",
+    "cn": "v. 交流",
+    "tip": "/kəˈmjuːnɪkeɪt/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w003_slow.wav",
+    "audio_normal": "junior2_w003_normal.wav"
+  },
+  {
+    "id": "junior2_w004",
+    "type": "word",
+    "en": "compare",
+    "cn": "v. 比较",
+    "tip": "/kəmˈpeə/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w004_slow.wav",
+    "audio_normal": "junior2_w004_normal.wav"
+  },
+  {
+    "id": "junior2_w005",
+    "type": "word",
+    "en": "although",
+    "cn": "conj. 尽管",
+    "tip": "/ɔːlˈðəʊ/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w005_slow.wav",
+    "audio_normal": "junior2_w005_normal.wav"
+  },
+  {
+    "id": "junior2_w006",
+    "type": "word",
+    "en": "unless",
+    "cn": "conj. 除非",
+    "tip": "/ənˈles/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w006_slow.wav",
+    "audio_normal": "junior2_w006_normal.wav"
+  },
+  {
+    "id": "junior2_w007",
+    "type": "word",
+    "en": "instead",
+    "cn": "adv. 代替，反而",
+    "tip": "/ɪnˈsted/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w007_slow.wav",
+    "audio_normal": "junior2_w007_normal.wav"
+  },
+  {
+    "id": "junior2_w008",
+    "type": "word",
+    "en": "suppose",
+    "cn": "v. 假设，认为",
+    "tip": "/səˈpəʊz/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w008_slow.wav",
+    "audio_normal": "junior2_w008_normal.wav"
+  },
+  {
+    "id": "junior2_w009",
+    "type": "word",
+    "en": "succeed",
+    "cn": "v. 成功",
+    "tip": "/səkˈsiːd/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w009_slow.wav",
+    "audio_normal": "junior2_w009_normal.wav"
+  },
+  {
+    "id": "junior2_w010",
+    "type": "word",
+    "en": "distance",
+    "cn": "n. 距离",
+    "tip": "/ˈdɪstəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w010_slow.wav",
+    "audio_normal": "junior2_w010_normal.wav"
+  },
+  {
+    "id": "junior2_w011",
+    "type": "word",
+    "en": "prefer",
+    "cn": "v. 更喜欢",
+    "tip": "/prɪˈfɜː/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w011_slow.wav",
+    "audio_normal": "junior2_w011_normal.wav"
+  },
+  {
+    "id": "junior2_w012",
+    "type": "word",
+    "en": "advice",
+    "cn": "n. 建议（不可数）",
+    "tip": "/ədˈvaɪs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w012_slow.wav",
+    "audio_normal": "junior2_w012_normal.wav"
+  },
+  {
+    "id": "junior2_w013",
+    "type": "word",
+    "en": "experience",
+    "cn": "n. 经验，经历",
+    "tip": "/ɪkˈspɪəriəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w013_slow.wav",
+    "audio_normal": "junior2_w013_normal.wav"
+  },
+  {
+    "id": "junior2_w014",
+    "type": "word",
+    "en": "influence",
+    "cn": "v./n. 影响",
+    "tip": "/ˈɪnfluəns/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w014_slow.wav",
+    "audio_normal": "junior2_w014_normal.wav"
+  },
+  {
+    "id": "junior2_w015",
+    "type": "word",
+    "en": "reduce",
+    "cn": "v. 减少",
+    "tip": "/rɪˈdjuːs/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w015_slow.wav",
+    "audio_normal": "junior2_w015_normal.wav"
+  },
+  {
+    "id": "junior2_w016",
+    "type": "word",
+    "en": "progress",
+    "cn": "n. 进步",
+    "tip": "/ˈprəʊɡres/",
+    "grade": "junior2",
+    "audio_slow": "junior2_w016_slow.wav",
+    "audio_normal": "junior2_w016_normal.wav"
+  }
+]

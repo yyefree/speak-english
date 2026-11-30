@@ -1,0 +1,62 @@
+[
+  {
+    "id": "junior2_s001",
+    "type": "sentence",
+    "en": "How can I improve my spoken English?",
+    "cn": "我该怎么提高我的英语口语？",
+    "tip": "spoken English 是固定搭配",
+    "grade": "junior2",
+    "audio_slow": "junior2_s001_slow.wav",
+    "audio_normal": "junior2_s001_normal.wav"
+  },
+  {
+    "id": "junior2_s002",
+    "type": "sentence",
+    "en": "It is helpful to communicate with others.",
+    "cn": "和别人交流是有帮助的。",
+    "tip": "It is + adj. + to do 句型",
+    "grade": "junior2",
+    "audio_slow": "junior2_s002_slow.wav",
+    "audio_normal": "junior2_s002_normal.wav"
+  },
+  {
+    "id": "junior2_s003",
+    "type": "sentence",
+    "en": "Unless you practise, you will not make progress.",
+    "cn": "除非你练习，否则不会进步。",
+    "tip": "unless 引导条件状语从句",
+    "grade": "junior2",
+    "audio_slow": "junior2_s003_slow.wav",
+    "audio_normal": "junior2_s003_normal.wav"
+  },
+  {
+    "id": "junior2_s004",
+    "type": "sentence",
+    "en": "I prefer reading to watching TV.",
+    "cn": "比起看电视，我更喜欢读书。",
+    "tip": "prefer A to B 中 to 是介词",
+    "grade": "junior2",
+    "audio_slow": "junior2_s004_slow.wav",
+    "audio_normal": "junior2_s004_normal.wav"
+  },
+  {
+    "id": "junior2_s005",
+    "type": "sentence",
+    "en": "Although it was raining, we went out.",
+    "cn": "尽管下雨，我们还是出门了。",
+    "tip": "although 不与 but 连用",
+    "grade": "junior2",
+    "audio_slow": "junior2_s005_slow.wav",
+    "audio_normal": "junior2_s005_normal.wav"
+  },
+  {
+    "id": "junior2_s006",
+    "type": "sentence",
+    "en": "My teacher gave me some useful advice.",
+    "cn": "老师给了我一些有用的建议。",
+    "tip": "advice 不可数",
+    "grade": "junior2",
+    "audio_slow": "junior2_s006_slow.wav",
+    "audio_normal": "junior2_s006_normal.wav"
+  }
+]

@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.talkid.app"
-    android:versionCode="10"
-    android:versionName="1.2.7">
+    android:versionCode="11"
+    android:versionName="1.3.0">
 
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33" />
 
@@ -27,5 +27,10 @@
             android:name=".PracticeActivity"
             android:screenOrientation="portrait"
             android:exported="false" />
+        <activity android:name=".KnowledgeActivity" android:screenOrientation="portrait" android:exported="false" />
+        <activity android:name=".KnowledgeListActivity" android:screenOrientation="portrait" android:exported="false" />
+        <activity android:name=".KnowledgeDetailActivity" android:screenOrientation="portrait" android:exported="false" />
+        <activity android:name=".KnowledgeSearchActivity" android:screenOrientation="portrait" android:exported="false" />
+        <activity android:name=".FavoritesActivity" android:screenOrientation="portrait" android:exported="false" />
     </application>
 </manifest>
