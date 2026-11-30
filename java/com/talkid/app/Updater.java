@@ -48,14 +48,14 @@ public class Updater {
     /** 国内直连 GitHub 经常超时，检查更新依次尝试这几个清单地址（第一个是官方 API） */
     private static final String[] MANIFEST = {
             API,
-            "https://gh-proxy.com/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
             "https://ghfast.top/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
+            "https://gh-proxy.com/https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json",
             "https://raw.githubusercontent.com/yyefree/speak-english/main/docs/version.json"
     };
     /** 给 GitHub 资产套的加速前缀，按顺序试 */
     private static final String[] PROXIES = {
+            "https://ghfast.top/",      // 实测下载最快
             "https://gh-proxy.com/",
-            "https://ghfast.top/",
             "https://ghproxy.net/"
     };
 
@@ -66,6 +66,8 @@ public class Updater {
     }
 
     public interface ProgressCb {
+        /** 切换下载线路时回调（idx 从 1 开始）；host 是线路域名，用于界面提示 */
+        default void onRoute(int idx, int routes, String host) { }
         void onProgress(long done, long total);
         void onDone(File apk);
         void onFail(String msg);
@@ -313,6 +315,7 @@ public class Updater {
     }
 
     private void fetchFrom(String url, Release r, File f, ProgressCb cb, int idx, int routes) throws Exception {
+        cb.onRoute(idx, routes, hostOf(url));
         long have = f.exists() ? f.length() : 0;
         if (r.size > 0 && have == r.size) { cb.onProgress(have, r.size); return; }   // 上次下完了
         if (r.size > 0 && have > r.size) { f.delete(); have = 0; }
@@ -332,16 +335,18 @@ public class Updater {
             long done = append ? have : 0;
             long startAt = System.currentTimeMillis();
             long baseDone = done;
+            long lastByteAt = startAt;
             long lastUi = 0;
             int n;
             while ((n = in.read(buf)) > 0) {
                 out.write(buf, 0, n);
                 done += n;
                 long now = System.currentTimeMillis();
+                lastByteAt = now;
                 // 8 秒还没跑到 250KB，说明这条线路基本不通，换下一条
-                if (now - startAt > 8000 && done - baseDone < 250 * 1024) {
+                if (now - lastByteAt > 8000 || (now - startAt > 8000 && done - baseDone < 250 * 1024)) {
                     out.flush(); out.close(); in.close();
-                    throw new IOException("线路太慢（" + ((done - baseDone) / 1024) + "KB/8s），换源");
+                    throw new IOException("这条线路卡住了（8 秒没进展），换源");
                 }
                 if (now - lastUi > 300 || done == total) {
                     lastUi = now;
@@ -356,6 +361,16 @@ public class Updater {
             if (total > 0 && f.length() != total) throw new IOException("文件不完整，已下载 " + f.length() + "/" + total);
         } finally {
             c.disconnect();
+        }
+    }
+
+    /** 从下载地址里取域名，给界面显示用的 */
+    private static String hostOf(String url) {
+        try {
+            String h = new java.net.URI(url).getHost();
+            return h == null ? "线路" : h;
+        } catch (Exception e) {
+            return "线路";
         }
     }
 
@@ -391,27 +406,42 @@ public class Updater {
     // ---------------- 安装 ----------------
 
     public void install(Activity act, File apk) {
-        if (Build.VERSION.SDK_INT >= 26) {
-            if (!ctx.getPackageManager().canRequestPackageInstalls()) {
-                Toast.makeText(act, "先允许本应用安装未知来源应用，再回来点一次", Toast.LENGTH_LONG).show();
-                try {
-                    Intent s = new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                            Uri.parse("package:" + ctx.getPackageName()));
-                    act.startActivity(s);
-                } catch (Exception e) {
-                    Toast.makeText(act, "这台设备请在系统设置里开启「安装未知应用」", Toast.LENGTH_LONG).show();
-                }
-                return;
-            }
-        }
-        Uri uri = Uri.parse("content://" + PKG + ".fileprovider/" + apk.getName());
-        Intent i = new Intent(Intent.ACTION_VIEW);
-        i.setDataAndType(uri, "application/vnd.android.package-archive");
-        i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+        // 自己给自己升级：走 PackageInstaller 会话，系统会弹「更新」确认，
+        // 结果通过 InstallReceiver 回来；比 ACTION_VIEW 更可靠，也不依赖「未知来源」开关。
         try {
-            ctx.startActivity(i);
+            android.content.pm.PackageInstaller pi = ctx.getPackageManager().getPackageInstaller();
+            android.content.pm.PackageInstaller.SessionParams params =
+                    new android.content.pm.PackageInstaller.SessionParams(
+                            android.content.pm.PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+            params.setAppPackageName(ctx.getPackageName());
+            int id = pi.createSession(params);
+            android.content.pm.PackageInstaller.Session session = pi.openSession(id);
+            java.io.FileInputStream in = new java.io.FileInputStream(apk);
+            java.io.OutputStream out = session.openWrite("base.apk", 0, apk.length());
+            byte[] buf = new byte[64 * 1024];
+            int n;
+            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+            out.flush();
+            session.fsync(out);
+            out.close();
+            in.close();
+            android.app.PendingIntent done = android.app.PendingIntent.getBroadcast(
+                    ctx, id, new Intent(ctx, InstallReceiver.class).setAction(InstallReceiver.ACTION_RESULT),
+                    android.app.PendingIntent.FLAG_UPDATE_CURRENT | android.app.PendingIntent.FLAG_IMMUTABLE);
+            session.commit(done.getIntentSender());
+            session.close();
+            Toast.makeText(act, "已在系统里排队安装，按提示点「更新」即可", Toast.LENGTH_LONG).show();
         } catch (Exception e) {
-            Toast.makeText(act, "打不开系统安装器：" + e.getMessage(), Toast.LENGTH_LONG).show();
+            // 老设备兜底：走系统安装器
+            try {
+                Uri uri = Uri.parse("content://" + PKG + ".fileprovider/" + apk.getName());
+                Intent i = new Intent(Intent.ACTION_VIEW);
+                i.setDataAndType(uri, "application/vnd.android.package-archive");
+                i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+                ctx.startActivity(i);
+            } catch (Exception e2) {
+                Toast.makeText(act, "安装失败：" + e.getMessage(), Toast.LENGTH_LONG).show();
+            }
         }
     }
 
@@ -443,16 +473,35 @@ public class Updater {
                 .create();
 
         final boolean[] cancelled = {false};
+        final String[] route = {"", ""};
+        final long[] lastDone = {0, 0};
+        final long[] lastTime = {System.currentTimeMillis(), 0};
+        final long[] speed = {0};
         dlg.setOnDismissListener(d -> cancelled[0] = true);
         dlg.show();
 
         download(r, new ProgressCb() {
+            @Override public void onRoute(int idx, int routes, String host) {
+                if (cancelled[0]) return;
+                route[0] = host;
+                route[1] = routes > 1 ? String.format(Locale.US, "（线路 %d/%d）", idx, routes) : "";
+            }
+
             @Override public void onProgress(long done, long total) {
                 if (cancelled[0]) return;
                 int p = total > 0 ? (int) (done * 1000 / total) : 0;
                 bar.setProgress(p);
-                status.setText(String.format(Locale.US, "已下载 %s / %s（%d%%）",
-                        mb(done), mb(total), p / 10));
+                long now = System.currentTimeMillis();
+                long ddone = done - lastDone[0];
+                if (now - lastTime[0] >= 1000) {
+                    speed[0] = ddone * 1000 / Math.max(1, now - lastTime[0]);
+                    lastDone[0] = done;
+                    lastTime[0] = now;
+                }
+                String sp = speed[0] > 0 ? String.format(Locale.US, " · %s/s", kb(speed[0])) : "";
+                status.setText(String.format(Locale.US, "已下载 %s / %s（%d%%）%s%s\n来源：%s",
+                        mb(done), mb(total), p / 10, sp, route[1],
+                        route[0].isEmpty() ? "GitHub" : route[0]));
             }
 
             @Override public void onDone(File apk) {
@@ -495,6 +544,12 @@ public class Updater {
 
     // ---------------- 小工具 ----------------
 
+    /** 速度显示：KB/s 或 MB/s */
+    static String kb(long bytesPerSec) {
+        if (bytesPerSec >= 1048576) return String.format(Locale.US, "%.1f MB", bytesPerSec / 1048576.0);
+        return String.format(Locale.US, "%.0f KB", bytesPerSec / 1024.0);
+    }
+
     static String mb(long bytes) {
         if (bytes <= 0) return "未知大小";
         return String.format(Locale.US, "%.0f MB", bytes / 1048576.0);
@@ -509,8 +564,11 @@ public class Updater {
         c.setConnectTimeout(12000);
         c.setReadTimeout(20000);
         c.setInstanceFollowRedirects(true);
-        c.setRequestProperty("User-Agent", "TalkId-Updater/1.0 (Android)");
-        c.setRequestProperty("Accept", "application/vnd.github+json");
+        c.setRequestProperty("User-Agent",
+                "Mozilla/5.0 (Linux; Android 13; Pixel 6) AppleWebKit/537.36 (KHTML, like Gecko) "
+                        + "Chrome/120.0 Mobile Safari/537.36 TalkId/1.0");
+        c.setRequestProperty("Accept", "*/*");
+        c.setRequestProperty("Accept-Encoding", "identity");
         return c;
     }
 

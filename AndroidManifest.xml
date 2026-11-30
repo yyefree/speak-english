@@ -1,7 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.talkid.app"
-    android:versionCode="20"
-    android:versionName="1.5.2">
+    android:versionCode="21"
+    android:versionName="1.5.3">
 
     <uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33" />
 
@@ -20,6 +20,10 @@
             android:authorities="com.talkid.app.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true" />
+
+        <receiver
+            android:name=".InstallReceiver"
+            android:exported="false" />
 
         <activity
             android:name=".MainActivity"
