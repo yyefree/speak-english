@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""为知识库生成预置示范音（正常 / 慢速各一条，16kHz 单声道 32kbps MP3）。
+"""为知识库生成预置示范音（正常 / 慢速各一条，24kHz 单声道 48kbps MP3）。
 
 - 读 assets/knowledge/<学段>/{words,sentences,texts}.json
 - 输出 assets/knowledge/<学段>/audio/<id>_normal.mp3 / <id>_slow.mp3
@@ -8,9 +8,14 @@
 """
 import asyncio, json, os, subprocess, sys
 
+FORCE = "--force" in sys.argv
+
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KN = os.path.join(BASE, "assets", "knowledge")
-VOICE = "en-US-JennyNeural"
+VOICES = [os.environ.get("TTS_VOICE", "en-US-AvaMultilingualNeural"),
+          "en-US-AriaNeural", "en-US-AndrewMultilingualNeural", "en-US-JennyNeural"]
+SAMPLE_RATE = "24000"
+BITRATE = "48k"
 CONCURRENCY = 4
 TIMEOUT = 30
 
@@ -31,13 +36,16 @@ def list_items():
 async def synth(text, out_mp3, rate, sem, stat, item_id):
     tmp = out_mp3 + ".raw.mp3"
     async with sem:
-        for attempt in range(3):
+        for attempt in range(4):
+            voice = VOICES[attempt % len(VOICES)]
             try:
                 import edge_tts
                 await asyncio.wait_for(
-                    edge_tts.Communicate(text, VOICE, rate=rate).save(tmp), TIMEOUT)
+                    edge_tts.Communicate(text, voice, rate=rate).save(tmp), TIMEOUT)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp,
-                                "-ar", "16000", "-ac", "1", "-b:a", "32k", "-c:a", "libmp3lame", out_mp3],
+                                "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                                "-ar", SAMPLE_RATE, "-ac", "1", "-b:a", BITRATE,
+                                "-c:a", "libmp3lame", "-q:a", "2", out_mp3],
                                check=True, timeout=60)
                 if os.path.getsize(out_mp3) < 800:
                     raise ValueError("mp3 too small")
@@ -45,7 +53,7 @@ async def synth(text, out_mp3, rate, sem, stat, item_id):
                 stat["ok"] += 1
                 return True
             except Exception as e:
-                if attempt == 2:
+                if attempt == 3:
                     stat["fail"].append(f"{item_id} | {text} | {e}")
                     return False
                 await asyncio.sleep(2)
@@ -65,8 +73,10 @@ async def main():
         for suffix, rate in (("_normal", "+0%"), ("_slow", "-20%")):
             out = os.path.join(adir, it["id"] + suffix + ".mp3")
             if os.path.exists(out) and os.path.getsize(out) > 1000:
-                stat["skip"] += 1
-                continue
+                if not FORCE:
+                    stat["skip"] += 1
+                    continue
+                os.remove(out)
             tasks.append(synth(it["en"], out, rate, sem, stat, it["id"] + suffix))
 
     done = [0]

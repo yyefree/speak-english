@@ -1,9 +1,19 @@
 # 更新日志
 
-版本号规则：`versionName` 面向用户，`versionCode` 单调递增（当前 27）。所有版本**同签名**，可直接覆盖安装。
+版本号规则：`versionName` 面向用户，`versionCode` 单调递增（当前 28）。所有版本**同签名**，可直接覆盖安装。
 更细的排查过程见各版本发布说明与仓库 Release。
 
 ---
+
+## v1.6.1 · 2026-12-01（versionCode 28）
+
+**示范音质升级（2854 段全部重生成）**
+
+- 音色：`en-US-JennyNeural` → **`en-US-AvaMultilingualNeural`**（微软新一代多语种神经音色，语调与连读更自然；失败时按 Aria → AndrewMultilingual → Jenny 自动回退）
+- 采样率 16kHz → **24kHz**，码率 32kbps → **48kbps**（去掉高频缺失造成的“闷、糊”）
+- 音量统一：每段过 `loudnorm=I=-16:TP=-1.5:LRA=11` 响度归一，避免个别条目忽大忽小
+- 慢速档改为 `-25%` 语速（原来 -20%），跟读跟得更从容
+- 音频总量 42MB → 约 82MB，APK 98MB → 约 138MB
 
 ## v1.6.0 · 2026-12-01（versionCode 27）
 
