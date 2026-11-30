@@ -1,10 +1,18 @@
 # 更新日志
 
-版本号规则：`versionName` 面向用户，`versionCode` 单调递增（当前 17）。所有版本**同签名**，可直接覆盖安装。
+版本号规则：`versionName` 面向用户，`versionCode` 单调递增（当前 18）。所有版本**同签名**，可直接覆盖安装。
 更细的排查过程见各版本发布说明与仓库 Release。
 
 ---
 
+## v1.5.0 · 2026-11-30（versionCode 18）
+
+把安装包从 185MB 压到 71MB，功能不变。
+
+- 649 条知识库的 1298 段示范音由 16k PCM wav 改成 16k 单声道 32kbps mp3：100MB → 16MB
+- 主页那套 176 句练习音频（原来的 wav 32MB）改为只留已有 mp3 版本并删掉重复的 wav 目录
+- `WavPlayer` 从 AudioTrack 直出 PCM 改为 MediaPlayer 播 mp3（先拷到缓存再播，兼容性最好）；mp3 里没有 PCM 可算 RMS，波形改为按节拍的电平示意
+- 剩余大头是 Vosk 离线识别模型 40MB，识别仍完全离线
 ## v1.4.2 · 2026-11-30（versionCode 17）
 
 修一个会让「检查更新」永远报有新版本的比较 bug。

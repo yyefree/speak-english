@@ -1,242 +1,242 @@
 [
-  {
-    "id": "grade3_w001",
-    "type": "word",
-    "en": "hello",
-    "cn": "int. 你好",
-    "tip": "/həˈləʊ/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w001_slow.wav",
-    "audio_normal": "grade3_w001_normal.wav"
-  },
-  {
-    "id": "grade3_w002",
-    "type": "word",
-    "en": "morning",
-    "cn": "n. 早晨",
-    "tip": "/ˈmɔːnɪŋ/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w002_slow.wav",
-    "audio_normal": "grade3_w002_normal.wav"
-  },
-  {
-    "id": "grade3_w003",
-    "type": "word",
-    "en": "name",
-    "cn": "n. 名字",
-    "tip": "/neɪm/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w003_slow.wav",
-    "audio_normal": "grade3_w003_normal.wav"
-  },
-  {
-    "id": "grade3_w004",
-    "type": "word",
-    "en": "apple",
-    "cn": "n. 苹果",
-    "tip": "/ˈæpl/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w004_slow.wav",
-    "audio_normal": "grade3_w004_normal.wav"
-  },
-  {
-    "id": "grade3_w005",
-    "type": "word",
-    "en": "cat",
-    "cn": "n. 猫",
-    "tip": "/kæt/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w005_slow.wav",
-    "audio_normal": "grade3_w005_normal.wav"
-  },
-  {
-    "id": "grade3_w006",
-    "type": "word",
-    "en": "red",
-    "cn": "adj. 红色的",
-    "tip": "/red/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w006_slow.wav",
-    "audio_normal": "grade3_w006_normal.wav"
-  },
-  {
-    "id": "grade3_w007",
-    "type": "word",
-    "en": "two",
-    "cn": "num. 二",
-    "tip": "/tuː/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w007_slow.wav",
-    "audio_normal": "grade3_w007_normal.wav"
-  },
-  {
-    "id": "grade3_w008",
-    "type": "word",
-    "en": "happy",
-    "cn": "adj. 快乐的",
-    "tip": "/ˈhæpi/",
-    "grade": "grade3",
-    "audio_slow": "grade3_w008_slow.wav",
-    "audio_normal": "grade3_w008_normal.wav"
-  },
-  {
-    "id": "grade3_w009",
-    "grade": "grade3",
-    "type": "word",
-    "en": "dog",
-    "cn": "n. 狗",
-    "tip": "常见动物",
-    "audio_slow": "grade3_w009_slow.wav",
-    "audio_normal": "grade3_w009_normal.wav"
-  },
-  {
-    "id": "grade3_w010",
-    "grade": "grade3",
-    "type": "word",
-    "en": "book",
-    "cn": "n. 书",
-    "tip": "bag 里常见的物品",
-    "audio_slow": "grade3_w010_slow.wav",
-    "audio_normal": "grade3_w010_normal.wav"
-  },
-  {
-    "id": "grade3_w011",
-    "grade": "grade3",
-    "type": "word",
-    "en": "pen",
-    "cn": "n. 钢笔",
-    "tip": "文具",
-    "audio_slow": "grade3_w011_slow.wav",
-    "audio_normal": "grade3_w011_normal.wav"
-  },
-  {
-    "id": "grade3_w012",
-    "grade": "grade3",
-    "type": "word",
-    "en": "blue",
-    "cn": "adj. 蓝色的",
-    "tip": "颜色",
-    "audio_slow": "grade3_w012_slow.wav",
-    "audio_normal": "grade3_w012_normal.wav"
-  },
-  {
-    "id": "grade3_w013",
-    "grade": "grade3",
-    "type": "word",
-    "en": "green",
-    "cn": "adj. 绿色的",
-    "tip": "颜色",
-    "audio_slow": "grade3_w013_slow.wav",
-    "audio_normal": "grade3_w013_normal.wav"
-  },
-  {
-    "id": "grade3_w014",
-    "grade": "grade3",
-    "type": "word",
-    "en": "one",
-    "cn": "num. 一",
-    "tip": "数字",
-    "audio_slow": "grade3_w014_slow.wav",
-    "audio_normal": "grade3_w014_normal.wav"
-  },
-  {
-    "id": "grade3_w015",
-    "grade": "grade3",
-    "type": "word",
-    "en": "three",
-    "cn": "num. 三",
-    "tip": "数字",
-    "audio_slow": "grade3_w015_slow.wav",
-    "audio_normal": "grade3_w015_normal.wav"
-  },
-  {
-    "id": "grade3_w016",
-    "grade": "grade3",
-    "type": "word",
-    "en": "mother",
-    "cn": "n. 妈妈",
-    "tip": "家人",
-    "audio_slow": "grade3_w016_slow.wav",
-    "audio_normal": "grade3_w016_normal.wav"
-  },
-  {
-    "id": "grade3_w017",
-    "grade": "grade3",
-    "type": "word",
-    "en": "father",
-    "cn": "n. 爸爸",
-    "tip": "家人",
-    "audio_slow": "grade3_w017_slow.wav",
-    "audio_normal": "grade3_w017_normal.wav"
-  },
-  {
-    "id": "grade3_w018",
-    "grade": "grade3",
-    "type": "word",
-    "en": "water",
-    "cn": "n. 水",
-    "tip": "不可数名词",
-    "audio_slow": "grade3_w018_slow.wav",
-    "audio_normal": "grade3_w018_normal.wav"
-  },
-  {
-    "id": "grade3_w019",
-    "grade": "grade3",
-    "type": "word",
-    "en": "bread",
-    "cn": "n. 面包",
-    "tip": "不可数名词",
-    "audio_slow": "grade3_w019_slow.wav",
-    "audio_normal": "grade3_w019_normal.wav"
-  },
-  {
-    "id": "grade3_w020",
-    "grade": "grade3",
-    "type": "word",
-    "en": "milk",
-    "cn": "n. 牛奶",
-    "tip": "不可数名词",
-    "audio_slow": "grade3_w020_slow.wav",
-    "audio_normal": "grade3_w020_normal.wav"
-  },
-  {
-    "id": "grade3_w021",
-    "grade": "grade3",
-    "type": "word",
-    "en": "big",
-    "cn": "adj. 大的",
-    "tip": "形容大小",
-    "audio_slow": "grade3_w021_slow.wav",
-    "audio_normal": "grade3_w021_normal.wav"
-  },
-  {
-    "id": "grade3_w022",
-    "grade": "grade3",
-    "type": "word",
-    "en": "small",
-    "cn": "adj. 小的",
-    "tip": "形容大小",
-    "audio_slow": "grade3_w022_slow.wav",
-    "audio_normal": "grade3_w022_normal.wav"
-  },
-  {
-    "id": "grade3_w023",
-    "grade": "grade3",
-    "type": "word",
-    "en": "run",
-    "cn": "v. 跑",
-    "tip": "动作词",
-    "audio_slow": "grade3_w023_slow.wav",
-    "audio_normal": "grade3_w023_normal.wav"
-  },
-  {
-    "id": "grade3_w024",
-    "grade": "grade3",
-    "type": "word",
-    "en": "jump",
-    "cn": "v. 跳",
-    "tip": "动作词",
-    "audio_slow": "grade3_w024_slow.wav",
-    "audio_normal": "grade3_w024_normal.wav"
-  }
+ {
+  "id": "grade3_w001",
+  "type": "word",
+  "en": "hello",
+  "cn": "int. 你好",
+  "tip": "/həˈləʊ/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w001_slow.mp3",
+  "audio_normal": "grade3_w001_normal.mp3"
+ },
+ {
+  "id": "grade3_w002",
+  "type": "word",
+  "en": "morning",
+  "cn": "n. 早晨",
+  "tip": "/ˈmɔːnɪŋ/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w002_slow.mp3",
+  "audio_normal": "grade3_w002_normal.mp3"
+ },
+ {
+  "id": "grade3_w003",
+  "type": "word",
+  "en": "name",
+  "cn": "n. 名字",
+  "tip": "/neɪm/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w003_slow.mp3",
+  "audio_normal": "grade3_w003_normal.mp3"
+ },
+ {
+  "id": "grade3_w004",
+  "type": "word",
+  "en": "apple",
+  "cn": "n. 苹果",
+  "tip": "/ˈæpl/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w004_slow.mp3",
+  "audio_normal": "grade3_w004_normal.mp3"
+ },
+ {
+  "id": "grade3_w005",
+  "type": "word",
+  "en": "cat",
+  "cn": "n. 猫",
+  "tip": "/kæt/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w005_slow.mp3",
+  "audio_normal": "grade3_w005_normal.mp3"
+ },
+ {
+  "id": "grade3_w006",
+  "type": "word",
+  "en": "red",
+  "cn": "adj. 红色的",
+  "tip": "/red/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w006_slow.mp3",
+  "audio_normal": "grade3_w006_normal.mp3"
+ },
+ {
+  "id": "grade3_w007",
+  "type": "word",
+  "en": "two",
+  "cn": "num. 二",
+  "tip": "/tuː/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w007_slow.mp3",
+  "audio_normal": "grade3_w007_normal.mp3"
+ },
+ {
+  "id": "grade3_w008",
+  "type": "word",
+  "en": "happy",
+  "cn": "adj. 快乐的",
+  "tip": "/ˈhæpi/",
+  "grade": "grade3",
+  "audio_slow": "grade3_w008_slow.mp3",
+  "audio_normal": "grade3_w008_normal.mp3"
+ },
+ {
+  "id": "grade3_w009",
+  "grade": "grade3",
+  "type": "word",
+  "en": "dog",
+  "cn": "n. 狗",
+  "tip": "常见动物",
+  "audio_slow": "grade3_w009_slow.mp3",
+  "audio_normal": "grade3_w009_normal.mp3"
+ },
+ {
+  "id": "grade3_w010",
+  "grade": "grade3",
+  "type": "word",
+  "en": "book",
+  "cn": "n. 书",
+  "tip": "bag 里常见的物品",
+  "audio_slow": "grade3_w010_slow.mp3",
+  "audio_normal": "grade3_w010_normal.mp3"
+ },
+ {
+  "id": "grade3_w011",
+  "grade": "grade3",
+  "type": "word",
+  "en": "pen",
+  "cn": "n. 钢笔",
+  "tip": "文具",
+  "audio_slow": "grade3_w011_slow.mp3",
+  "audio_normal": "grade3_w011_normal.mp3"
+ },
+ {
+  "id": "grade3_w012",
+  "grade": "grade3",
+  "type": "word",
+  "en": "blue",
+  "cn": "adj. 蓝色的",
+  "tip": "颜色",
+  "audio_slow": "grade3_w012_slow.mp3",
+  "audio_normal": "grade3_w012_normal.mp3"
+ },
+ {
+  "id": "grade3_w013",
+  "grade": "grade3",
+  "type": "word",
+  "en": "green",
+  "cn": "adj. 绿色的",
+  "tip": "颜色",
+  "audio_slow": "grade3_w013_slow.mp3",
+  "audio_normal": "grade3_w013_normal.mp3"
+ },
+ {
+  "id": "grade3_w014",
+  "grade": "grade3",
+  "type": "word",
+  "en": "one",
+  "cn": "num. 一",
+  "tip": "数字",
+  "audio_slow": "grade3_w014_slow.mp3",
+  "audio_normal": "grade3_w014_normal.mp3"
+ },
+ {
+  "id": "grade3_w015",
+  "grade": "grade3",
+  "type": "word",
+  "en": "three",
+  "cn": "num. 三",
+  "tip": "数字",
+  "audio_slow": "grade3_w015_slow.mp3",
+  "audio_normal": "grade3_w015_normal.mp3"
+ },
+ {
+  "id": "grade3_w016",
+  "grade": "grade3",
+  "type": "word",
+  "en": "mother",
+  "cn": "n. 妈妈",
+  "tip": "家人",
+  "audio_slow": "grade3_w016_slow.mp3",
+  "audio_normal": "grade3_w016_normal.mp3"
+ },
+ {
+  "id": "grade3_w017",
+  "grade": "grade3",
+  "type": "word",
+  "en": "father",
+  "cn": "n. 爸爸",
+  "tip": "家人",
+  "audio_slow": "grade3_w017_slow.mp3",
+  "audio_normal": "grade3_w017_normal.mp3"
+ },
+ {
+  "id": "grade3_w018",
+  "grade": "grade3",
+  "type": "word",
+  "en": "water",
+  "cn": "n. 水",
+  "tip": "不可数名词",
+  "audio_slow": "grade3_w018_slow.mp3",
+  "audio_normal": "grade3_w018_normal.mp3"
+ },
+ {
+  "id": "grade3_w019",
+  "grade": "grade3",
+  "type": "word",
+  "en": "bread",
+  "cn": "n. 面包",
+  "tip": "不可数名词",
+  "audio_slow": "grade3_w019_slow.mp3",
+  "audio_normal": "grade3_w019_normal.mp3"
+ },
+ {
+  "id": "grade3_w020",
+  "grade": "grade3",
+  "type": "word",
+  "en": "milk",
+  "cn": "n. 牛奶",
+  "tip": "不可数名词",
+  "audio_slow": "grade3_w020_slow.mp3",
+  "audio_normal": "grade3_w020_normal.mp3"
+ },
+ {
+  "id": "grade3_w021",
+  "grade": "grade3",
+  "type": "word",
+  "en": "big",
+  "cn": "adj. 大的",
+  "tip": "形容大小",
+  "audio_slow": "grade3_w021_slow.mp3",
+  "audio_normal": "grade3_w021_normal.mp3"
+ },
+ {
+  "id": "grade3_w022",
+  "grade": "grade3",
+  "type": "word",
+  "en": "small",
+  "cn": "adj. 小的",
+  "tip": "形容大小",
+  "audio_slow": "grade3_w022_slow.mp3",
+  "audio_normal": "grade3_w022_normal.mp3"
+ },
+ {
+  "id": "grade3_w023",
+  "grade": "grade3",
+  "type": "word",
+  "en": "run",
+  "cn": "v. 跑",
+  "tip": "动作词",
+  "audio_slow": "grade3_w023_slow.mp3",
+  "audio_normal": "grade3_w023_normal.mp3"
+ },
+ {
+  "id": "grade3_w024",
+  "grade": "grade3",
+  "type": "word",
+  "en": "jump",
+  "cn": "v. 跳",
+  "tip": "动作词",
+  "audio_slow": "grade3_w024_slow.mp3",
+  "audio_normal": "grade3_w024_normal.mp3"
+ }
 ]

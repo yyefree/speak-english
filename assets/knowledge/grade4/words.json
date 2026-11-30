@@ -1,242 +1,242 @@
 [
-  {
-    "id": "grade4_w001",
-    "type": "word",
-    "en": "school",
-    "cn": "n. 学校",
-    "tip": "/skuːl/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w001_slow.wav",
-    "audio_normal": "grade4_w001_normal.wav"
-  },
-  {
-    "id": "grade4_w002",
-    "type": "word",
-    "en": "teacher",
-    "cn": "n. 老师",
-    "tip": "/ˈtiːtʃə/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w002_slow.wav",
-    "audio_normal": "grade4_w002_normal.wav"
-  },
-  {
-    "id": "grade4_w003",
-    "type": "word",
-    "en": "student",
-    "cn": "n. 学生",
-    "tip": "/ˈstjuːdnt/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w003_slow.wav",
-    "audio_normal": "grade4_w003_normal.wav"
-  },
-  {
-    "id": "grade4_w004",
-    "type": "word",
-    "en": "weather",
-    "cn": "n. 天气",
-    "tip": "/ˈweðə/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w004_slow.wav",
-    "audio_normal": "grade4_w004_normal.wav"
-  },
-  {
-    "id": "grade4_w005",
-    "type": "word",
-    "en": "sunny",
-    "cn": "adj. 晴朗的",
-    "tip": "/ˈsʌni/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w005_slow.wav",
-    "audio_normal": "grade4_w005_normal.wav"
-  },
-  {
-    "id": "grade4_w006",
-    "type": "word",
-    "en": "favourite",
-    "cn": "adj. 最喜欢的",
-    "tip": "/ˈfeɪvərɪt/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w006_slow.wav",
-    "audio_normal": "grade4_w006_normal.wav"
-  },
-  {
-    "id": "grade4_w007",
-    "type": "word",
-    "en": "draw",
-    "cn": "v. 画",
-    "tip": "/drɔː/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w007_slow.wav",
-    "audio_normal": "grade4_w007_normal.wav"
-  },
-  {
-    "id": "grade4_w008",
-    "type": "word",
-    "en": "music",
-    "cn": "n. 音乐",
-    "tip": "/ˈmjuːzɪk/",
-    "grade": "grade4",
-    "audio_slow": "grade4_w008_slow.wav",
-    "audio_normal": "grade4_w008_normal.wav"
-  },
-  {
-    "id": "grade4_w009",
-    "grade": "grade4",
-    "type": "word",
-    "en": "classroom",
-    "cn": "n. 教室",
-    "tip": "school 相关",
-    "audio_slow": "grade4_w009_slow.wav",
-    "audio_normal": "grade4_w009_normal.wav"
-  },
-  {
-    "id": "grade4_w010",
-    "grade": "grade4",
-    "type": "word",
-    "en": "playground",
-    "cn": "n. 操场",
-    "tip": "school 相关",
-    "audio_slow": "grade4_w010_slow.wav",
-    "audio_normal": "grade4_w010_normal.wav"
-  },
-  {
-    "id": "grade4_w011",
-    "grade": "grade4",
-    "type": "word",
-    "en": "homework",
-    "cn": "n. 家庭作业",
-    "tip": "不可数",
-    "audio_slow": "grade4_w011_slow.wav",
-    "audio_normal": "grade4_w011_normal.wav"
-  },
-  {
-    "id": "grade4_w012",
-    "grade": "grade4",
-    "type": "word",
-    "en": "English",
-    "cn": "n. 英语",
-    "tip": "学科名首字母大写",
-    "audio_slow": "grade4_w012_slow.wav",
-    "audio_normal": "grade4_w012_normal.wav"
-  },
-  {
-    "id": "grade4_w013",
-    "grade": "grade4",
-    "type": "word",
-    "en": "math",
-    "cn": "n. 数学",
-    "tip": "学科",
-    "audio_slow": "grade4_w013_slow.wav",
-    "audio_normal": "grade4_w013_normal.wav"
-  },
-  {
-    "id": "grade4_w014",
-    "grade": "grade4",
-    "type": "word",
-    "en": "hand",
-    "cn": "n. 手",
-    "tip": "身体部位",
-    "audio_slow": "grade4_w014_slow.wav",
-    "audio_normal": "grade4_w014_normal.wav"
-  },
-  {
-    "id": "grade4_w015",
-    "grade": "grade4",
-    "type": "word",
-    "en": "head",
-    "cn": "n. 头",
-    "tip": "身体部位",
-    "audio_slow": "grade4_w015_slow.wav",
-    "audio_normal": "grade4_w015_normal.wav"
-  },
-  {
-    "id": "grade4_w016",
-    "grade": "grade4",
-    "type": "word",
-    "en": "cold",
-    "cn": "adj. 寒冷的",
-    "tip": "天气",
-    "audio_slow": "grade4_w016_slow.wav",
-    "audio_normal": "grade4_w016_normal.wav"
-  },
-  {
-    "id": "grade4_w017",
-    "grade": "grade4",
-    "type": "word",
-    "en": "windy",
-    "cn": "adj. 有风的",
-    "tip": "天气",
-    "audio_slow": "grade4_w017_slow.wav",
-    "audio_normal": "grade4_w017_normal.wav"
-  },
-  {
-    "id": "grade4_w018",
-    "grade": "grade4",
-    "type": "word",
-    "en": "morning",
-    "cn": "n. 早晨",
-    "tip": "时间",
-    "audio_slow": "grade4_w018_slow.wav",
-    "audio_normal": "grade4_w018_normal.wav"
-  },
-  {
-    "id": "grade4_w019",
-    "grade": "grade4",
-    "type": "word",
-    "en": "evening",
-    "cn": "n. 傍晚",
-    "tip": "时间",
-    "audio_slow": "grade4_w019_slow.wav",
-    "audio_normal": "grade4_w019_normal.wav"
-  },
-  {
-    "id": "grade4_w020",
-    "grade": "grade4",
-    "type": "word",
-    "en": "usually",
-    "cn": "adv. 通常",
-    "tip": "频度副词",
-    "audio_slow": "grade4_w020_slow.wav",
-    "audio_normal": "grade4_w020_normal.wav"
-  },
-  {
-    "id": "grade4_w021",
-    "grade": "grade4",
-    "type": "word",
-    "en": "often",
-    "cn": "adv. 经常",
-    "tip": "频度副词",
-    "audio_slow": "grade4_w021_slow.wav",
-    "audio_normal": "grade4_w021_normal.wav"
-  },
-  {
-    "id": "grade4_w022",
-    "grade": "grade4",
-    "type": "word",
-    "en": "sing",
-    "cn": "v. 唱歌",
-    "tip": "爱好",
-    "audio_slow": "grade4_w022_slow.wav",
-    "audio_normal": "grade4_w022_normal.wav"
-  },
-  {
-    "id": "grade4_w023",
-    "grade": "grade4",
-    "type": "word",
-    "en": "dance",
-    "cn": "v. 跳舞",
-    "tip": "爱好",
-    "audio_slow": "grade4_w023_slow.wav",
-    "audio_normal": "grade4_w023_normal.wav"
-  },
-  {
-    "id": "grade4_w024",
-    "grade": "grade4",
-    "type": "word",
-    "en": "swim",
-    "cn": "v. 游泳",
-    "tip": "爱好",
-    "audio_slow": "grade4_w024_slow.wav",
-    "audio_normal": "grade4_w024_normal.wav"
-  }
+ {
+  "id": "grade4_w001",
+  "type": "word",
+  "en": "school",
+  "cn": "n. 学校",
+  "tip": "/skuːl/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w001_slow.mp3",
+  "audio_normal": "grade4_w001_normal.mp3"
+ },
+ {
+  "id": "grade4_w002",
+  "type": "word",
+  "en": "teacher",
+  "cn": "n. 老师",
+  "tip": "/ˈtiːtʃə/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w002_slow.mp3",
+  "audio_normal": "grade4_w002_normal.mp3"
+ },
+ {
+  "id": "grade4_w003",
+  "type": "word",
+  "en": "student",
+  "cn": "n. 学生",
+  "tip": "/ˈstjuːdnt/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w003_slow.mp3",
+  "audio_normal": "grade4_w003_normal.mp3"
+ },
+ {
+  "id": "grade4_w004",
+  "type": "word",
+  "en": "weather",
+  "cn": "n. 天气",
+  "tip": "/ˈweðə/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w004_slow.mp3",
+  "audio_normal": "grade4_w004_normal.mp3"
+ },
+ {
+  "id": "grade4_w005",
+  "type": "word",
+  "en": "sunny",
+  "cn": "adj. 晴朗的",
+  "tip": "/ˈsʌni/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w005_slow.mp3",
+  "audio_normal": "grade4_w005_normal.mp3"
+ },
+ {
+  "id": "grade4_w006",
+  "type": "word",
+  "en": "favourite",
+  "cn": "adj. 最喜欢的",
+  "tip": "/ˈfeɪvərɪt/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w006_slow.mp3",
+  "audio_normal": "grade4_w006_normal.mp3"
+ },
+ {
+  "id": "grade4_w007",
+  "type": "word",
+  "en": "draw",
+  "cn": "v. 画",
+  "tip": "/drɔː/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w007_slow.mp3",
+  "audio_normal": "grade4_w007_normal.mp3"
+ },
+ {
+  "id": "grade4_w008",
+  "type": "word",
+  "en": "music",
+  "cn": "n. 音乐",
+  "tip": "/ˈmjuːzɪk/",
+  "grade": "grade4",
+  "audio_slow": "grade4_w008_slow.mp3",
+  "audio_normal": "grade4_w008_normal.mp3"
+ },
+ {
+  "id": "grade4_w009",
+  "grade": "grade4",
+  "type": "word",
+  "en": "classroom",
+  "cn": "n. 教室",
+  "tip": "school 相关",
+  "audio_slow": "grade4_w009_slow.mp3",
+  "audio_normal": "grade4_w009_normal.mp3"
+ },
+ {
+  "id": "grade4_w010",
+  "grade": "grade4",
+  "type": "word",
+  "en": "playground",
+  "cn": "n. 操场",
+  "tip": "school 相关",
+  "audio_slow": "grade4_w010_slow.mp3",
+  "audio_normal": "grade4_w010_normal.mp3"
+ },
+ {
+  "id": "grade4_w011",
+  "grade": "grade4",
+  "type": "word",
+  "en": "homework",
+  "cn": "n. 家庭作业",
+  "tip": "不可数",
+  "audio_slow": "grade4_w011_slow.mp3",
+  "audio_normal": "grade4_w011_normal.mp3"
+ },
+ {
+  "id": "grade4_w012",
+  "grade": "grade4",
+  "type": "word",
+  "en": "English",
+  "cn": "n. 英语",
+  "tip": "学科名首字母大写",
+  "audio_slow": "grade4_w012_slow.mp3",
+  "audio_normal": "grade4_w012_normal.mp3"
+ },
+ {
+  "id": "grade4_w013",
+  "grade": "grade4",
+  "type": "word",
+  "en": "math",
+  "cn": "n. 数学",
+  "tip": "学科",
+  "audio_slow": "grade4_w013_slow.mp3",
+  "audio_normal": "grade4_w013_normal.mp3"
+ },
+ {
+  "id": "grade4_w014",
+  "grade": "grade4",
+  "type": "word",
+  "en": "hand",
+  "cn": "n. 手",
+  "tip": "身体部位",
+  "audio_slow": "grade4_w014_slow.mp3",
+  "audio_normal": "grade4_w014_normal.mp3"
+ },
+ {
+  "id": "grade4_w015",
+  "grade": "grade4",
+  "type": "word",
+  "en": "head",
+  "cn": "n. 头",
+  "tip": "身体部位",
+  "audio_slow": "grade4_w015_slow.mp3",
+  "audio_normal": "grade4_w015_normal.mp3"
+ },
+ {
+  "id": "grade4_w016",
+  "grade": "grade4",
+  "type": "word",
+  "en": "cold",
+  "cn": "adj. 寒冷的",
+  "tip": "天气",
+  "audio_slow": "grade4_w016_slow.mp3",
+  "audio_normal": "grade4_w016_normal.mp3"
+ },
+ {
+  "id": "grade4_w017",
+  "grade": "grade4",
+  "type": "word",
+  "en": "windy",
+  "cn": "adj. 有风的",
+  "tip": "天气",
+  "audio_slow": "grade4_w017_slow.mp3",
+  "audio_normal": "grade4_w017_normal.mp3"
+ },
+ {
+  "id": "grade4_w018",
+  "grade": "grade4",
+  "type": "word",
+  "en": "morning",
+  "cn": "n. 早晨",
+  "tip": "时间",
+  "audio_slow": "grade4_w018_slow.mp3",
+  "audio_normal": "grade4_w018_normal.mp3"
+ },
+ {
+  "id": "grade4_w019",
+  "grade": "grade4",
+  "type": "word",
+  "en": "evening",
+  "cn": "n. 傍晚",
+  "tip": "时间",
+  "audio_slow": "grade4_w019_slow.mp3",
+  "audio_normal": "grade4_w019_normal.mp3"
+ },
+ {
+  "id": "grade4_w020",
+  "grade": "grade4",
+  "type": "word",
+  "en": "usually",
+  "cn": "adv. 通常",
+  "tip": "频度副词",
+  "audio_slow": "grade4_w020_slow.mp3",
+  "audio_normal": "grade4_w020_normal.mp3"
+ },
+ {
+  "id": "grade4_w021",
+  "grade": "grade4",
+  "type": "word",
+  "en": "often",
+  "cn": "adv. 经常",
+  "tip": "频度副词",
+  "audio_slow": "grade4_w021_slow.mp3",
+  "audio_normal": "grade4_w021_normal.mp3"
+ },
+ {
+  "id": "grade4_w022",
+  "grade": "grade4",
+  "type": "word",
+  "en": "sing",
+  "cn": "v. 唱歌",
+  "tip": "爱好",
+  "audio_slow": "grade4_w022_slow.mp3",
+  "audio_normal": "grade4_w022_normal.mp3"
+ },
+ {
+  "id": "grade4_w023",
+  "grade": "grade4",
+  "type": "word",
+  "en": "dance",
+  "cn": "v. 跳舞",
+  "tip": "爱好",
+  "audio_slow": "grade4_w023_slow.mp3",
+  "audio_normal": "grade4_w023_normal.mp3"
+ },
+ {
+  "id": "grade4_w024",
+  "grade": "grade4",
+  "type": "word",
+  "en": "swim",
+  "cn": "v. 游泳",
+  "tip": "爱好",
+  "audio_slow": "grade4_w024_slow.mp3",
+  "audio_normal": "grade4_w024_normal.mp3"
+ }
 ]

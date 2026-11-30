@@ -1,62 +1,62 @@
 [
-  {
-    "id": "senior1_s001",
-    "type": "sentence",
-    "en": "We should explore the world with an open mind.",
-    "cn": "我们应以开放的心态探索世界。",
-    "tip": "with + 抽象名词作方式状语",
-    "grade": "senior1",
-    "audio_slow": "senior1_s001_slow.wav",
-    "audio_normal": "senior1_s001_normal.wav"
-  },
-  {
-    "id": "senior1_s002",
-    "type": "sentence",
-    "en": "Every coin has two sides.",
-    "cn": "凡事都有两面。",
-    "tip": "英语谚语，议论文常用",
-    "grade": "senior1",
-    "audio_slow": "senior1_s002_slow.wav",
-    "audio_normal": "senior1_s002_normal.wav"
-  },
-  {
-    "id": "senior1_s003",
-    "type": "sentence",
-    "en": "Traveling broadens our horizons.",
-    "cn": "旅行拓宽我们的视野。",
-    "tip": "broaden horizons 固定搭配",
-    "grade": "senior1",
-    "audio_slow": "senior1_s003_slow.wav",
-    "audio_normal": "senior1_s003_normal.wav"
-  },
-  {
-    "id": "senior1_s004",
-    "type": "sentence",
-    "en": "It is said that practice makes perfect.",
-    "cn": "据说熟能生巧。",
-    "tip": "It is said that 句型",
-    "grade": "senior1",
-    "audio_slow": "senior1_s004_slow.wav",
-    "audio_normal": "senior1_s004_normal.wav"
-  },
-  {
-    "id": "senior1_s005",
-    "type": "sentence",
-    "en": "What matters most is how we face difficulties.",
-    "cn": "最重要的是我们如何面对困难。",
-    "tip": "主语从句 + 表语从句",
-    "grade": "senior1",
-    "audio_slow": "senior1_s005_slow.wav",
-    "audio_normal": "senior1_s005_normal.wav"
-  },
-  {
-    "id": "senior1_s006",
-    "type": "sentence",
-    "en": "Compared with the past, life is much easier.",
-    "cn": "与过去相比，生活容易多了。",
-    "tip": "compared with 作状语",
-    "grade": "senior1",
-    "audio_slow": "senior1_s006_slow.wav",
-    "audio_normal": "senior1_s006_normal.wav"
-  }
+ {
+  "id": "senior1_s001",
+  "type": "sentence",
+  "en": "We should explore the world with an open mind.",
+  "cn": "我们应以开放的心态探索世界。",
+  "tip": "with + 抽象名词作方式状语",
+  "grade": "senior1",
+  "audio_slow": "senior1_s001_slow.mp3",
+  "audio_normal": "senior1_s001_normal.mp3"
+ },
+ {
+  "id": "senior1_s002",
+  "type": "sentence",
+  "en": "Every coin has two sides.",
+  "cn": "凡事都有两面。",
+  "tip": "英语谚语，议论文常用",
+  "grade": "senior1",
+  "audio_slow": "senior1_s002_slow.mp3",
+  "audio_normal": "senior1_s002_normal.mp3"
+ },
+ {
+  "id": "senior1_s003",
+  "type": "sentence",
+  "en": "Traveling broadens our horizons.",
+  "cn": "旅行拓宽我们的视野。",
+  "tip": "broaden horizons 固定搭配",
+  "grade": "senior1",
+  "audio_slow": "senior1_s003_slow.mp3",
+  "audio_normal": "senior1_s003_normal.mp3"
+ },
+ {
+  "id": "senior1_s004",
+  "type": "sentence",
+  "en": "It is said that practice makes perfect.",
+  "cn": "据说熟能生巧。",
+  "tip": "It is said that 句型",
+  "grade": "senior1",
+  "audio_slow": "senior1_s004_slow.mp3",
+  "audio_normal": "senior1_s004_normal.mp3"
+ },
+ {
+  "id": "senior1_s005",
+  "type": "sentence",
+  "en": "What matters most is how we face difficulties.",
+  "cn": "最重要的是我们如何面对困难。",
+  "tip": "主语从句 + 表语从句",
+  "grade": "senior1",
+  "audio_slow": "senior1_s005_slow.mp3",
+  "audio_normal": "senior1_s005_normal.mp3"
+ },
+ {
+  "id": "senior1_s006",
+  "type": "sentence",
+  "en": "Compared with the past, life is much easier.",
+  "cn": "与过去相比，生活容易多了。",
+  "tip": "compared with 作状语",
+  "grade": "senior1",
+  "audio_slow": "senior1_s006_slow.mp3",
+  "audio_normal": "senior1_s006_normal.mp3"
+ }
 ]

@@ -1,62 +1,62 @@
 [
-  {
-    "id": "cet6_s001",
-    "type": "sentence",
-    "en": "New technologies facilitate communication across the globe.",
-    "cn": "新技术促进全球交流。",
-    "tip": "facilitate 后直接接名词",
-    "grade": "cet6",
-    "audio_slow": "cet6_s001_slow.wav",
-    "audio_normal": "cet6_s001_normal.wav"
-  },
-  {
-    "id": "cet6_s002",
-    "type": "sentence",
-    "en": "Many young people face the dilemma between career and family.",
-    "cn": "许多年轻人面临事业与家庭的两难。",
-    "tip": "the dilemma between A and B",
-    "grade": "cet6",
-    "audio_slow": "cet6_s002_slow.wav",
-    "audio_normal": "cet6_s002_normal.wav"
-  },
-  {
-    "id": "cet6_s003",
-    "type": "sentence",
-    "en": "Cultural diversity enriches our world.",
-    "cn": "文化多样性丰富我们的世界。",
-    "tip": "抽象名词作主语，谓语用单数",
-    "grade": "cet6",
-    "audio_slow": "cet6_s003_slow.wav",
-    "audio_normal": "cet6_s003_normal.wav"
-  },
-  {
-    "id": "cet6_s004",
-    "type": "sentence",
-    "en": "It is essential to integrate theory with practice.",
-    "cn": "把理论与实践结合是必要的。",
-    "tip": "integrate A with B",
-    "grade": "cet6",
-    "audio_slow": "cet6_s004_slow.wav",
-    "audio_normal": "cet6_s004_normal.wav"
-  },
-  {
-    "id": "cet6_s005",
-    "type": "sentence",
-    "en": "The underlying cause deserves comprehensive analysis.",
-    "cn": "根本原因值得全面分析。",
-    "tip": "deserve + 名词",
-    "grade": "cet6",
-    "audio_slow": "cet6_s005_slow.wav",
-    "audio_normal": "cet6_s005_normal.wav"
-  },
-  {
-    "id": "cet6_s006",
-    "type": "sentence",
-    "en": "Only a viable plan can sustain long-term growth.",
-    "cn": "只有可行的方案才能维持长期增长。",
-    "tip": "viable 常修饰 plan/solution",
-    "grade": "cet6",
-    "audio_slow": "cet6_s006_slow.wav",
-    "audio_normal": "cet6_s006_normal.wav"
-  }
+ {
+  "id": "cet6_s001",
+  "type": "sentence",
+  "en": "New technologies facilitate communication across the globe.",
+  "cn": "新技术促进全球交流。",
+  "tip": "facilitate 后直接接名词",
+  "grade": "cet6",
+  "audio_slow": "cet6_s001_slow.mp3",
+  "audio_normal": "cet6_s001_normal.mp3"
+ },
+ {
+  "id": "cet6_s002",
+  "type": "sentence",
+  "en": "Many young people face the dilemma between career and family.",
+  "cn": "许多年轻人面临事业与家庭的两难。",
+  "tip": "the dilemma between A and B",
+  "grade": "cet6",
+  "audio_slow": "cet6_s002_slow.mp3",
+  "audio_normal": "cet6_s002_normal.mp3"
+ },
+ {
+  "id": "cet6_s003",
+  "type": "sentence",
+  "en": "Cultural diversity enriches our world.",
+  "cn": "文化多样性丰富我们的世界。",
+  "tip": "抽象名词作主语，谓语用单数",
+  "grade": "cet6",
+  "audio_slow": "cet6_s003_slow.mp3",
+  "audio_normal": "cet6_s003_normal.mp3"
+ },
+ {
+  "id": "cet6_s004",
+  "type": "sentence",
+  "en": "It is essential to integrate theory with practice.",
+  "cn": "把理论与实践结合是必要的。",
+  "tip": "integrate A with B",
+  "grade": "cet6",
+  "audio_slow": "cet6_s004_slow.mp3",
+  "audio_normal": "cet6_s004_normal.mp3"
+ },
+ {
+  "id": "cet6_s005",
+  "type": "sentence",
+  "en": "The underlying cause deserves comprehensive analysis.",
+  "cn": "根本原因值得全面分析。",
+  "tip": "deserve + 名词",
+  "grade": "cet6",
+  "audio_slow": "cet6_s005_slow.mp3",
+  "audio_normal": "cet6_s005_normal.mp3"
+ },
+ {
+  "id": "cet6_s006",
+  "type": "sentence",
+  "en": "Only a viable plan can sustain long-term growth.",
+  "cn": "只有可行的方案才能维持长期增长。",
+  "tip": "viable 常修饰 plan/solution",
+  "grade": "cet6",
+  "audio_slow": "cet6_s006_slow.mp3",
+  "audio_normal": "cet6_s006_normal.mp3"
+ }
 ]

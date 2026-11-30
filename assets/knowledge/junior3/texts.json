@@ -1,12 +1,12 @@
 [
-  {
-    "id": "junior3_t001",
-    "type": "text",
-    "en": "As teenagers, we face many challenges. Sometimes we feel stressed because of exams. However, pressure can also push us forward. What we need is a positive attitude and steady effort. Remember: success belongs to those who never give up.",
-    "cn": "作为青少年，我们面对许多挑战。有时会因考试感到压力。然而压力也能推动我们前进。我们需要的是积极的态度和持续的努力。记住：成功属于永不放弃的人。",
-    "tip": "议论文风格，中考作文常见话题",
-    "grade": "junior3",
-    "audio_slow": "junior3_t001_slow.wav",
-    "audio_normal": "junior3_t001_normal.wav"
-  }
+ {
+  "id": "junior3_t001",
+  "type": "text",
+  "en": "As teenagers, we face many challenges. Sometimes we feel stressed because of exams. However, pressure can also push us forward. What we need is a positive attitude and steady effort. Remember: success belongs to those who never give up.",
+  "cn": "作为青少年，我们面对许多挑战。有时会因考试感到压力。然而压力也能推动我们前进。我们需要的是积极的态度和持续的努力。记住：成功属于永不放弃的人。",
+  "tip": "议论文风格，中考作文常见话题",
+  "grade": "junior3",
+  "audio_slow": "junior3_t001_slow.mp3",
+  "audio_normal": "junior3_t001_normal.mp3"
+ }
 ]

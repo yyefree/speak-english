@@ -46,7 +46,6 @@ public class PracticeActivity extends Activity {
 
     private TextToSpeech tts;
     private MediaPlayer localPlayer;
-    private WavPlayer wavPlayer;
     private String audioDiag = "未播放";
     private String lastHeard = "";
     private WaveView wave;
@@ -71,7 +70,6 @@ public class PracticeActivity extends Activity {
         store.setLast(unit, index);
         sentence = Content.sentence(unit, index);
         buildUi();
-        wavPlayer = new WavPlayer(this);
         initTts();
         if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
             initAsr();
@@ -332,7 +330,6 @@ public class PracticeActivity extends Activity {
     private void speak(boolean slow) {
         boolean wantSlow = slow || slowMode;
         ensureMediaVolume();
-        if (playWav(wantSlow)) return;
         if (playLocal(wantSlow)) { audioDiag = "MediaPlayer ✓"; return; }
         if (!ttsReady) {
             audioDiag = "全部失败：无内置音频且无系统语音包";
@@ -345,36 +342,6 @@ public class PracticeActivity extends Activity {
         wave.setActive(true);
         wave.push(0.6f);
         wave.postDelayed(new Runnable() { @Override public void run() { if (!listening) wave.setActive(false); } }, 1800);
-    }
-
-    /** 方案零：AudioTrack 直出 PCM（不经过任何解码器，兼容性最高） */
-    private boolean playWav(boolean slow) {
-        stopLocal();
-        if (ttsReady) tts.stop();
-        if (wavPlayer == null) return false;
-        String name = "wav/u" + unit + "_" + index + (slow ? "_slow" : "") + ".wav";
-        wave.setColor(0xFF4C8DFF);
-        wave.setActive(true);
-        boolean ok = wavPlayer.play(name, new WavPlayer.Listener() {
-            @Override public void onLevel(float level) {
-                wave.push(level);
-            }
-            @Override public void onDone() {
-                markPlaying(false);
-                if (!listening) wave.setActive(false);
-            }
-            @Override public void onError(String msg) {
-                markPlaying(false);
-                if (!listening) wave.setActive(false);
-            }
-        });
-        if (!ok) {
-            wave.setActive(false);
-            return false;
-        }
-        markPlaying(true);
-        audioDiag = "AudioTrack(PCM) ✓";
-        return true;
     }
 
     /** 播放随包内置的语音：先走缓存文件（最稳），再走 assets fd，最后退回系统 TTS */
@@ -480,7 +447,6 @@ public class PracticeActivity extends Activity {
     }
 
     private void stopLocal() {
-        try { if (wavPlayer != null) wavPlayer.stop(); } catch (Exception ignored) { }
         try {
             if (localPlayer != null) {
                 try { localPlayer.stop(); } catch (Exception ignored) { }

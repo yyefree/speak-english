@@ -191,8 +191,8 @@ def build_items(grade, typ, rows, prefix):
             en, cn, tip = r
             item = {"id": f"{grade}_{prefix}{i:03d}", "type": typ, "en": en, "cn": cn, "tip": tip}
         item["grade"] = grade
-        item["audio_slow"] = f"{item['id']}_slow.wav"
-        item["audio_normal"] = f"{item['id']}_normal.wav"
+        item["audio_slow"] = f"{item['id']}_slow.mp3"
+        item["audio_normal"] = f"{item['id']}_normal.mp3"
         items.append(item)
     return items
 
@@ -211,8 +211,8 @@ def main():
                     "id": f"{gk}_s{i:03d}", "grade": gk, "type": "sentence",
                     "en": r["en"], "cn": r["cn"],
                     "tip": (r["topic"] + " · " + r["tip"]) if r["tip"] else r["topic"],
-                    "audio_slow": f"{gk}_s{i:03d}_slow.wav",
-                    "audio_normal": f"{gk}_s{i:03d}_normal.wav",
+                    "audio_slow": f"{gk}_s{i:03d}_slow.mp3",
+                    "audio_normal": f"{gk}_s{i:03d}_normal.mp3",
                 })
             # 小学阶段的 words 用课程高频词（每句抽一个关键词，避免与句子重复）
             words = build_items(gk, "word", KEYWORDS.get(gk, []), "w")
@@ -270,8 +270,8 @@ def merge_extra(gk, words):
         words.append({
             "id": f"{gk}_w{i:03d}", "grade": gk, "type": "word",
             "en": en, "cn": cn, "tip": tip,
-            "audio_slow": f"{gk}_w{i:03d}_slow.wav",
-            "audio_normal": f"{gk}_w{i:03d}_normal.wav",
+            "audio_slow": f"{gk}_w{i:03d}_slow.mp3",
+            "audio_normal": f"{gk}_w{i:03d}_normal.mp3",
         })
         have.add(en.lower())
     return words

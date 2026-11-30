@@ -1,12 +1,12 @@
 [
-  {
-    "id": "junior1_t001",
-    "type": "text",
-    "en": "Hello, I am Li Ming. I am a middle school student. I get up at six thirty every morning. I go to school by bike. My favorite subject is English, because it is interesting. After school, I often read books in the library.",
-    "cn": "你好，我是李明。我是一名中学生。我每天早上六点半起床。我骑自行车上学。我最喜欢的科目是英语，因为它很有趣。放学后，我经常在图书馆读书。",
-    "tip": "自我介绍 + 日常作息",
-    "grade": "junior1",
-    "audio_slow": "junior1_t001_slow.wav",
-    "audio_normal": "junior1_t001_normal.wav"
-  }
+ {
+  "id": "junior1_t001",
+  "type": "text",
+  "en": "Hello, I am Li Ming. I am a middle school student. I get up at six thirty every morning. I go to school by bike. My favorite subject is English, because it is interesting. After school, I often read books in the library.",
+  "cn": "你好，我是李明。我是一名中学生。我每天早上六点半起床。我骑自行车上学。我最喜欢的科目是英语，因为它很有趣。放学后，我经常在图书馆读书。",
+  "tip": "自我介绍 + 日常作息",
+  "grade": "junior1",
+  "audio_slow": "junior1_t001_slow.mp3",
+  "audio_normal": "junior1_t001_normal.mp3"
+ }
 ]

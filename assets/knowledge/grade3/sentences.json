@@ -1,482 +1,482 @@
 [
-  {
-    "id": "grade3_s001",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Hello!",
-    "cn": "你好！",
-    "tip": "打招呼 · 最简单的问候，咧嘴笑一下",
-    "audio_slow": "grade3_s001_slow.wav",
-    "audio_normal": "grade3_s001_normal.wav"
-  },
-  {
-    "id": "grade3_s002",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Good morning!",
-    "cn": "早上好！",
-    "tip": "打招呼 · morning 的 or 要卷舌",
-    "audio_slow": "grade3_s002_slow.wav",
-    "audio_normal": "grade3_s002_normal.wav"
-  },
-  {
-    "id": "grade3_s003",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "How are you?",
-    "cn": "你好吗？",
-    "tip": "打招呼 · 语调往上扬，像在关心朋友",
-    "audio_slow": "grade3_s003_slow.wav",
-    "audio_normal": "grade3_s003_normal.wav"
-  },
-  {
-    "id": "grade3_s004",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I'm fine, thank you.",
-    "cn": "我很好，谢谢。",
-    "tip": "打招呼 · fine 的 f 要轻轻吹气",
-    "audio_slow": "grade3_s004_slow.wav",
-    "audio_normal": "grade3_s004_normal.wav"
-  },
-  {
-    "id": "grade3_s005",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Nice to meet you.",
-    "cn": "很高兴认识你。",
-    "tip": "打招呼 · meet 的 t 轻一点",
-    "audio_slow": "grade3_s005_slow.wav",
-    "audio_normal": "grade3_s005_normal.wav"
-  },
-  {
-    "id": "grade3_s006",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "What's your name?",
-    "cn": "你叫什么名字？",
-    "tip": "打招呼 · name 的 m 闭嘴发音",
-    "audio_slow": "grade3_s006_slow.wav",
-    "audio_normal": "grade3_s006_normal.wav"
-  },
-  {
-    "id": "grade3_s007",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "My name is Lily.",
-    "cn": "我叫莉莉。",
-    "tip": "打招呼 · 把 Lily 换成你的英文名",
-    "audio_slow": "grade3_s007_slow.wav",
-    "audio_normal": "grade3_s007_normal.wav"
-  },
-  {
-    "id": "grade3_s008",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Goodbye! See you!",
-    "cn": "再见！回头见！",
-    "tip": "打招呼 · bye 音要拖长一点点",
-    "audio_slow": "grade3_s008_slow.wav",
-    "audio_normal": "grade3_s008_normal.wav"
-  },
-  {
-    "id": "grade3_s009",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "How old are you?",
-    "cn": "你几岁了？",
-    "tip": "数字 · old 的 o 要圆唇",
-    "audio_slow": "grade3_s009_slow.wav",
-    "audio_normal": "grade3_s009_normal.wav"
-  },
-  {
-    "id": "grade3_s010",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I'm eight years old.",
-    "cn": "我八岁了。",
-    "tip": "数字 · eight 的 t 几乎不发音",
-    "audio_slow": "grade3_s010_slow.wav",
-    "audio_normal": "grade3_s010_normal.wav"
-  },
-  {
-    "id": "grade3_s011",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Let's count together.",
-    "cn": "我们一起数数。",
-    "tip": "数字 · count 的 ou 发 /aʊ/",
-    "audio_slow": "grade3_s011_slow.wav",
-    "audio_normal": "grade3_s011_normal.wav"
-  },
-  {
-    "id": "grade3_s012",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "One, two, three!",
-    "cn": "一、二、三！",
-    "tip": "数字 · 三连读要有节奏",
-    "audio_slow": "grade3_s012_slow.wav",
-    "audio_normal": "grade3_s012_normal.wav"
-  },
-  {
-    "id": "grade3_s013",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I have two apples.",
-    "cn": "我有两个苹果。",
-    "tip": "数字 · apples 的 s 发 /z/",
-    "audio_slow": "grade3_s013_slow.wav",
-    "audio_normal": "grade3_s013_normal.wav"
-  },
-  {
-    "id": "grade3_s014",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "It's number five.",
-    "cn": "是数字五。",
-    "tip": "数字 · five 的 v 咬唇",
-    "audio_slow": "grade3_s014_slow.wav",
-    "audio_normal": "grade3_s014_normal.wav"
-  },
-  {
-    "id": "grade3_s015",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Ten little fingers.",
-    "cn": "十根小手指。",
-    "tip": "数字 · fingers 的 g 要发出来",
-    "audio_slow": "grade3_s015_slow.wav",
-    "audio_normal": "grade3_s015_normal.wav"
-  },
-  {
-    "id": "grade3_s016",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "What time is it?",
-    "cn": "现在几点了？",
-    "tip": "数字 · time 的 ai 要饱满",
-    "audio_slow": "grade3_s016_slow.wav",
-    "audio_normal": "grade3_s016_normal.wav"
-  },
-  {
-    "id": "grade3_s017",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "What color is it?",
-    "cn": "这是什么颜色？",
-    "tip": "颜色 · color 的 or 卷舌",
-    "audio_slow": "grade3_s017_slow.wav",
-    "audio_normal": "grade3_s017_normal.wav"
-  },
-  {
-    "id": "grade3_s018",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "It's red.",
-    "cn": "是红色的。",
-    "tip": "颜色 · red 的 r 舌尖后卷",
-    "audio_slow": "grade3_s018_slow.wav",
-    "audio_normal": "grade3_s018_normal.wav"
-  },
-  {
-    "id": "grade3_s019",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I like blue.",
-    "cn": "我喜欢蓝色。",
-    "tip": "颜色 · blue 的 b 要爆破",
-    "audio_slow": "grade3_s019_slow.wav",
-    "audio_normal": "grade3_s019_normal.wav"
-  },
-  {
-    "id": "grade3_s020",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "The sky is blue.",
-    "cn": "天空是蓝色的。",
-    "tip": "颜色 · sky 的 k 轻吐气",
-    "audio_slow": "grade3_s020_slow.wav",
-    "audio_normal": "grade3_s020_normal.wav"
-  },
-  {
-    "id": "grade3_s021",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "My bag is green.",
-    "cn": "我的书包是绿色的。",
-    "tip": "颜色 · green 的 gr 连读",
-    "audio_slow": "grade3_s021_slow.wav",
-    "audio_normal": "grade3_s021_normal.wav"
-  },
-  {
-    "id": "grade3_s022",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Do you like yellow?",
-    "cn": "你喜欢黄色吗？",
-    "tip": "颜色 · yellow 的 ll 发 /l/",
-    "audio_slow": "grade3_s022_slow.wav",
-    "audio_normal": "grade3_s022_normal.wav"
-  },
-  {
-    "id": "grade3_s023",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Yes, I do.",
-    "cn": "是的，我喜欢。",
-    "tip": "颜色 · do 要读得干脆",
-    "audio_slow": "grade3_s023_slow.wav",
-    "audio_normal": "grade3_s023_normal.wav"
-  },
-  {
-    "id": "grade3_s024",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "The apple is red.",
-    "cn": "苹果是红色的。",
-    "tip": "颜色 · apple 的 p 轻爆破",
-    "audio_slow": "grade3_s024_slow.wav",
-    "audio_normal": "grade3_s024_normal.wav"
-  },
-  {
-    "id": "grade3_s025",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "What's this?",
-    "cn": "这是什么？",
-    "tip": "动物 · this 的 th 咬舌尖",
-    "audio_slow": "grade3_s025_slow.wav",
-    "audio_normal": "grade3_s025_normal.wav"
-  },
-  {
-    "id": "grade3_s026",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "It's a cat.",
-    "cn": "是一只猫。",
-    "tip": "动物 · cat 的 a 张大嘴",
-    "audio_slow": "grade3_s026_slow.wav",
-    "audio_normal": "grade3_s026_normal.wav"
-  },
-  {
-    "id": "grade3_s027",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I like dogs.",
-    "cn": "我喜欢狗。",
-    "tip": "动物 · dogs 的 s 发 /z/",
-    "audio_slow": "grade3_s027_slow.wav",
-    "audio_normal": "grade3_s027_normal.wav"
-  },
-  {
-    "id": "grade3_s028",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "The bird can fly.",
-    "cn": "鸟会飞。",
-    "tip": "动物 · bird 的 ir 卷舌",
-    "audio_slow": "grade3_s028_slow.wav",
-    "audio_normal": "grade3_s028_normal.wav"
-  },
-  {
-    "id": "grade3_s029",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Look at the panda.",
-    "cn": "看那只熊猫。",
-    "tip": "动物 · panda 的两个 a 发音不同",
-    "audio_slow": "grade3_s029_slow.wav",
-    "audio_normal": "grade3_s029_normal.wav"
-  },
-  {
-    "id": "grade3_s030",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "It's very cute.",
-    "cn": "它非常可爱。",
-    "tip": "动物 · cute 的 u 发 /juː/",
-    "audio_slow": "grade3_s030_slow.wav",
-    "audio_normal": "grade3_s030_normal.wav"
-  },
-  {
-    "id": "grade3_s031",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Can you see the tiger?",
-    "cn": "你能看到老虎吗？",
-    "tip": "动物 · tiger 的 g 要发出来",
-    "audio_slow": "grade3_s031_slow.wav",
-    "audio_normal": "grade3_s031_normal.wav"
-  },
-  {
-    "id": "grade3_s032",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "The rabbit is white.",
-    "cn": "兔子是白色的。",
-    "tip": "动物 · white 的 wh 轻吹气",
-    "audio_slow": "grade3_s032_slow.wav",
-    "audio_normal": "grade3_s032_normal.wav"
-  },
-  {
-    "id": "grade3_s033",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I'm hungry.",
-    "cn": "我饿了。",
-    "tip": "食物 · hungry 的 h 要吐气",
-    "audio_slow": "grade3_s033_slow.wav",
-    "audio_normal": "grade3_s033_normal.wav"
-  },
-  {
-    "id": "grade3_s034",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I want some rice.",
-    "cn": "我想要一些米饭。",
-    "tip": "食物 · rice 的 c 发 /s/",
-    "audio_slow": "grade3_s034_slow.wav",
-    "audio_normal": "grade3_s034_normal.wav"
-  },
-  {
-    "id": "grade3_s035",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Do you like apples?",
-    "cn": "你喜欢苹果吗？",
-    "tip": "食物 · likes 的 s 发 /s/",
-    "audio_slow": "grade3_s035_slow.wav",
-    "audio_normal": "grade3_s035_normal.wav"
-  },
-  {
-    "id": "grade3_s036",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Yes, I like apples.",
-    "cn": "是的，我喜欢苹果。",
-    "tip": "食物 · 整句要连贯",
-    "audio_slow": "grade3_s036_slow.wav",
-    "audio_normal": "grade3_s036_normal.wav"
-  },
-  {
-    "id": "grade3_s037",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "This is my lunch.",
-    "cn": "这是我的午餐。",
-    "tip": "食物 · lunch 的 ch 发 /tʃ/",
-    "audio_slow": "grade3_s037_slow.wav",
-    "audio_normal": "grade3_s037_normal.wav"
-  },
-  {
-    "id": "grade3_s038",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "The milk is cold.",
-    "cn": "牛奶是凉的。",
-    "tip": "食物 · milk 的 l 要发出来",
-    "audio_slow": "grade3_s038_slow.wav",
-    "audio_normal": "grade3_s038_normal.wav"
-  },
-  {
-    "id": "grade3_s039",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "Have some bread.",
-    "cn": "吃些面包吧。",
-    "tip": "食物 · bread 的 ea 发 /e/",
-    "audio_slow": "grade3_s039_slow.wav",
-    "audio_normal": "grade3_s039_normal.wav"
-  },
-  {
-    "id": "grade3_s040",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "It's delicious!",
-    "cn": "真好吃！",
-    "tip": "食物 · delicious 重音在中间",
-    "audio_slow": "grade3_s040_slow.wav",
-    "audio_normal": "grade3_s040_normal.wav"
-  },
-  {
-    "id": "grade3_s041",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "This is my family.",
-    "cn": "这是我的家人。",
-    "tip": "家庭 · family 重音在最前",
-    "audio_slow": "grade3_s041_slow.wav",
-    "audio_normal": "grade3_s041_normal.wav"
-  },
-  {
-    "id": "grade3_s042",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "This is my mother.",
-    "cn": "这是我妈妈。",
-    "tip": "家庭 · mother 的 th 咬舌尖",
-    "audio_slow": "grade3_s042_slow.wav",
-    "audio_normal": "grade3_s042_normal.wav"
-  },
-  {
-    "id": "grade3_s043",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "She is a teacher.",
-    "cn": "她是一位老师。",
-    "tip": "家庭 · teacher 的 ch 发 /tʃ/",
-    "audio_slow": "grade3_s043_slow.wav",
-    "audio_normal": "grade3_s043_normal.wav"
-  },
-  {
-    "id": "grade3_s044",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "My father is tall.",
-    "cn": "我爸爸很高。",
-    "tip": "家庭 · tall 的 ll 发 /l/",
-    "audio_slow": "grade3_s044_slow.wav",
-    "audio_normal": "grade3_s044_normal.wav"
-  },
-  {
-    "id": "grade3_s045",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "I love my family.",
-    "cn": "我爱我的家人。",
-    "tip": "家庭 · love 的 v 咬唇",
-    "audio_slow": "grade3_s045_slow.wav",
-    "audio_normal": "grade3_s045_normal.wav"
-  },
-  {
-    "id": "grade3_s046",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "How many people are there?",
-    "cn": "那里有几个人？",
-    "tip": "家庭 · people 的 p 爆破",
-    "audio_slow": "grade3_s046_slow.wav",
-    "audio_normal": "grade3_s046_normal.wav"
-  },
-  {
-    "id": "grade3_s047",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "There are four people.",
-    "cn": "有四个人。",
-    "tip": "家庭 · four 的 f 吹气",
-    "audio_slow": "grade3_s047_slow.wav",
-    "audio_normal": "grade3_s047_normal.wav"
-  },
-  {
-    "id": "grade3_s048",
-    "grade": "grade3",
-    "type": "sentence",
-    "en": "We are happy.",
-    "cn": "我们很开心。",
-    "tip": "家庭 · happy 的 h 要吐气",
-    "audio_slow": "grade3_s048_slow.wav",
-    "audio_normal": "grade3_s048_normal.wav"
-  }
+ {
+  "id": "grade3_s001",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Hello!",
+  "cn": "你好！",
+  "tip": "打招呼 · 最简单的问候，咧嘴笑一下",
+  "audio_slow": "grade3_s001_slow.mp3",
+  "audio_normal": "grade3_s001_normal.mp3"
+ },
+ {
+  "id": "grade3_s002",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Good morning!",
+  "cn": "早上好！",
+  "tip": "打招呼 · morning 的 or 要卷舌",
+  "audio_slow": "grade3_s002_slow.mp3",
+  "audio_normal": "grade3_s002_normal.mp3"
+ },
+ {
+  "id": "grade3_s003",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "How are you?",
+  "cn": "你好吗？",
+  "tip": "打招呼 · 语调往上扬，像在关心朋友",
+  "audio_slow": "grade3_s003_slow.mp3",
+  "audio_normal": "grade3_s003_normal.mp3"
+ },
+ {
+  "id": "grade3_s004",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I'm fine, thank you.",
+  "cn": "我很好，谢谢。",
+  "tip": "打招呼 · fine 的 f 要轻轻吹气",
+  "audio_slow": "grade3_s004_slow.mp3",
+  "audio_normal": "grade3_s004_normal.mp3"
+ },
+ {
+  "id": "grade3_s005",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Nice to meet you.",
+  "cn": "很高兴认识你。",
+  "tip": "打招呼 · meet 的 t 轻一点",
+  "audio_slow": "grade3_s005_slow.mp3",
+  "audio_normal": "grade3_s005_normal.mp3"
+ },
+ {
+  "id": "grade3_s006",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "What's your name?",
+  "cn": "你叫什么名字？",
+  "tip": "打招呼 · name 的 m 闭嘴发音",
+  "audio_slow": "grade3_s006_slow.mp3",
+  "audio_normal": "grade3_s006_normal.mp3"
+ },
+ {
+  "id": "grade3_s007",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "My name is Lily.",
+  "cn": "我叫莉莉。",
+  "tip": "打招呼 · 把 Lily 换成你的英文名",
+  "audio_slow": "grade3_s007_slow.mp3",
+  "audio_normal": "grade3_s007_normal.mp3"
+ },
+ {
+  "id": "grade3_s008",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Goodbye! See you!",
+  "cn": "再见！回头见！",
+  "tip": "打招呼 · bye 音要拖长一点点",
+  "audio_slow": "grade3_s008_slow.mp3",
+  "audio_normal": "grade3_s008_normal.mp3"
+ },
+ {
+  "id": "grade3_s009",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "How old are you?",
+  "cn": "你几岁了？",
+  "tip": "数字 · old 的 o 要圆唇",
+  "audio_slow": "grade3_s009_slow.mp3",
+  "audio_normal": "grade3_s009_normal.mp3"
+ },
+ {
+  "id": "grade3_s010",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I'm eight years old.",
+  "cn": "我八岁了。",
+  "tip": "数字 · eight 的 t 几乎不发音",
+  "audio_slow": "grade3_s010_slow.mp3",
+  "audio_normal": "grade3_s010_normal.mp3"
+ },
+ {
+  "id": "grade3_s011",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Let's count together.",
+  "cn": "我们一起数数。",
+  "tip": "数字 · count 的 ou 发 /aʊ/",
+  "audio_slow": "grade3_s011_slow.mp3",
+  "audio_normal": "grade3_s011_normal.mp3"
+ },
+ {
+  "id": "grade3_s012",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "One, two, three!",
+  "cn": "一、二、三！",
+  "tip": "数字 · 三连读要有节奏",
+  "audio_slow": "grade3_s012_slow.mp3",
+  "audio_normal": "grade3_s012_normal.mp3"
+ },
+ {
+  "id": "grade3_s013",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I have two apples.",
+  "cn": "我有两个苹果。",
+  "tip": "数字 · apples 的 s 发 /z/",
+  "audio_slow": "grade3_s013_slow.mp3",
+  "audio_normal": "grade3_s013_normal.mp3"
+ },
+ {
+  "id": "grade3_s014",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "It's number five.",
+  "cn": "是数字五。",
+  "tip": "数字 · five 的 v 咬唇",
+  "audio_slow": "grade3_s014_slow.mp3",
+  "audio_normal": "grade3_s014_normal.mp3"
+ },
+ {
+  "id": "grade3_s015",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Ten little fingers.",
+  "cn": "十根小手指。",
+  "tip": "数字 · fingers 的 g 要发出来",
+  "audio_slow": "grade3_s015_slow.mp3",
+  "audio_normal": "grade3_s015_normal.mp3"
+ },
+ {
+  "id": "grade3_s016",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "What time is it?",
+  "cn": "现在几点了？",
+  "tip": "数字 · time 的 ai 要饱满",
+  "audio_slow": "grade3_s016_slow.mp3",
+  "audio_normal": "grade3_s016_normal.mp3"
+ },
+ {
+  "id": "grade3_s017",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "What color is it?",
+  "cn": "这是什么颜色？",
+  "tip": "颜色 · color 的 or 卷舌",
+  "audio_slow": "grade3_s017_slow.mp3",
+  "audio_normal": "grade3_s017_normal.mp3"
+ },
+ {
+  "id": "grade3_s018",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "It's red.",
+  "cn": "是红色的。",
+  "tip": "颜色 · red 的 r 舌尖后卷",
+  "audio_slow": "grade3_s018_slow.mp3",
+  "audio_normal": "grade3_s018_normal.mp3"
+ },
+ {
+  "id": "grade3_s019",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I like blue.",
+  "cn": "我喜欢蓝色。",
+  "tip": "颜色 · blue 的 b 要爆破",
+  "audio_slow": "grade3_s019_slow.mp3",
+  "audio_normal": "grade3_s019_normal.mp3"
+ },
+ {
+  "id": "grade3_s020",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "The sky is blue.",
+  "cn": "天空是蓝色的。",
+  "tip": "颜色 · sky 的 k 轻吐气",
+  "audio_slow": "grade3_s020_slow.mp3",
+  "audio_normal": "grade3_s020_normal.mp3"
+ },
+ {
+  "id": "grade3_s021",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "My bag is green.",
+  "cn": "我的书包是绿色的。",
+  "tip": "颜色 · green 的 gr 连读",
+  "audio_slow": "grade3_s021_slow.mp3",
+  "audio_normal": "grade3_s021_normal.mp3"
+ },
+ {
+  "id": "grade3_s022",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Do you like yellow?",
+  "cn": "你喜欢黄色吗？",
+  "tip": "颜色 · yellow 的 ll 发 /l/",
+  "audio_slow": "grade3_s022_slow.mp3",
+  "audio_normal": "grade3_s022_normal.mp3"
+ },
+ {
+  "id": "grade3_s023",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Yes, I do.",
+  "cn": "是的，我喜欢。",
+  "tip": "颜色 · do 要读得干脆",
+  "audio_slow": "grade3_s023_slow.mp3",
+  "audio_normal": "grade3_s023_normal.mp3"
+ },
+ {
+  "id": "grade3_s024",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "The apple is red.",
+  "cn": "苹果是红色的。",
+  "tip": "颜色 · apple 的 p 轻爆破",
+  "audio_slow": "grade3_s024_slow.mp3",
+  "audio_normal": "grade3_s024_normal.mp3"
+ },
+ {
+  "id": "grade3_s025",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "What's this?",
+  "cn": "这是什么？",
+  "tip": "动物 · this 的 th 咬舌尖",
+  "audio_slow": "grade3_s025_slow.mp3",
+  "audio_normal": "grade3_s025_normal.mp3"
+ },
+ {
+  "id": "grade3_s026",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "It's a cat.",
+  "cn": "是一只猫。",
+  "tip": "动物 · cat 的 a 张大嘴",
+  "audio_slow": "grade3_s026_slow.mp3",
+  "audio_normal": "grade3_s026_normal.mp3"
+ },
+ {
+  "id": "grade3_s027",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I like dogs.",
+  "cn": "我喜欢狗。",
+  "tip": "动物 · dogs 的 s 发 /z/",
+  "audio_slow": "grade3_s027_slow.mp3",
+  "audio_normal": "grade3_s027_normal.mp3"
+ },
+ {
+  "id": "grade3_s028",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "The bird can fly.",
+  "cn": "鸟会飞。",
+  "tip": "动物 · bird 的 ir 卷舌",
+  "audio_slow": "grade3_s028_slow.mp3",
+  "audio_normal": "grade3_s028_normal.mp3"
+ },
+ {
+  "id": "grade3_s029",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Look at the panda.",
+  "cn": "看那只熊猫。",
+  "tip": "动物 · panda 的两个 a 发音不同",
+  "audio_slow": "grade3_s029_slow.mp3",
+  "audio_normal": "grade3_s029_normal.mp3"
+ },
+ {
+  "id": "grade3_s030",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "It's very cute.",
+  "cn": "它非常可爱。",
+  "tip": "动物 · cute 的 u 发 /juː/",
+  "audio_slow": "grade3_s030_slow.mp3",
+  "audio_normal": "grade3_s030_normal.mp3"
+ },
+ {
+  "id": "grade3_s031",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Can you see the tiger?",
+  "cn": "你能看到老虎吗？",
+  "tip": "动物 · tiger 的 g 要发出来",
+  "audio_slow": "grade3_s031_slow.mp3",
+  "audio_normal": "grade3_s031_normal.mp3"
+ },
+ {
+  "id": "grade3_s032",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "The rabbit is white.",
+  "cn": "兔子是白色的。",
+  "tip": "动物 · white 的 wh 轻吹气",
+  "audio_slow": "grade3_s032_slow.mp3",
+  "audio_normal": "grade3_s032_normal.mp3"
+ },
+ {
+  "id": "grade3_s033",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I'm hungry.",
+  "cn": "我饿了。",
+  "tip": "食物 · hungry 的 h 要吐气",
+  "audio_slow": "grade3_s033_slow.mp3",
+  "audio_normal": "grade3_s033_normal.mp3"
+ },
+ {
+  "id": "grade3_s034",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I want some rice.",
+  "cn": "我想要一些米饭。",
+  "tip": "食物 · rice 的 c 发 /s/",
+  "audio_slow": "grade3_s034_slow.mp3",
+  "audio_normal": "grade3_s034_normal.mp3"
+ },
+ {
+  "id": "grade3_s035",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Do you like apples?",
+  "cn": "你喜欢苹果吗？",
+  "tip": "食物 · likes 的 s 发 /s/",
+  "audio_slow": "grade3_s035_slow.mp3",
+  "audio_normal": "grade3_s035_normal.mp3"
+ },
+ {
+  "id": "grade3_s036",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Yes, I like apples.",
+  "cn": "是的，我喜欢苹果。",
+  "tip": "食物 · 整句要连贯",
+  "audio_slow": "grade3_s036_slow.mp3",
+  "audio_normal": "grade3_s036_normal.mp3"
+ },
+ {
+  "id": "grade3_s037",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "This is my lunch.",
+  "cn": "这是我的午餐。",
+  "tip": "食物 · lunch 的 ch 发 /tʃ/",
+  "audio_slow": "grade3_s037_slow.mp3",
+  "audio_normal": "grade3_s037_normal.mp3"
+ },
+ {
+  "id": "grade3_s038",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "The milk is cold.",
+  "cn": "牛奶是凉的。",
+  "tip": "食物 · milk 的 l 要发出来",
+  "audio_slow": "grade3_s038_slow.mp3",
+  "audio_normal": "grade3_s038_normal.mp3"
+ },
+ {
+  "id": "grade3_s039",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "Have some bread.",
+  "cn": "吃些面包吧。",
+  "tip": "食物 · bread 的 ea 发 /e/",
+  "audio_slow": "grade3_s039_slow.mp3",
+  "audio_normal": "grade3_s039_normal.mp3"
+ },
+ {
+  "id": "grade3_s040",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "It's delicious!",
+  "cn": "真好吃！",
+  "tip": "食物 · delicious 重音在中间",
+  "audio_slow": "grade3_s040_slow.mp3",
+  "audio_normal": "grade3_s040_normal.mp3"
+ },
+ {
+  "id": "grade3_s041",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "This is my family.",
+  "cn": "这是我的家人。",
+  "tip": "家庭 · family 重音在最前",
+  "audio_slow": "grade3_s041_slow.mp3",
+  "audio_normal": "grade3_s041_normal.mp3"
+ },
+ {
+  "id": "grade3_s042",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "This is my mother.",
+  "cn": "这是我妈妈。",
+  "tip": "家庭 · mother 的 th 咬舌尖",
+  "audio_slow": "grade3_s042_slow.mp3",
+  "audio_normal": "grade3_s042_normal.mp3"
+ },
+ {
+  "id": "grade3_s043",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "She is a teacher.",
+  "cn": "她是一位老师。",
+  "tip": "家庭 · teacher 的 ch 发 /tʃ/",
+  "audio_slow": "grade3_s043_slow.mp3",
+  "audio_normal": "grade3_s043_normal.mp3"
+ },
+ {
+  "id": "grade3_s044",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "My father is tall.",
+  "cn": "我爸爸很高。",
+  "tip": "家庭 · tall 的 ll 发 /l/",
+  "audio_slow": "grade3_s044_slow.mp3",
+  "audio_normal": "grade3_s044_normal.mp3"
+ },
+ {
+  "id": "grade3_s045",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "I love my family.",
+  "cn": "我爱我的家人。",
+  "tip": "家庭 · love 的 v 咬唇",
+  "audio_slow": "grade3_s045_slow.mp3",
+  "audio_normal": "grade3_s045_normal.mp3"
+ },
+ {
+  "id": "grade3_s046",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "How many people are there?",
+  "cn": "那里有几个人？",
+  "tip": "家庭 · people 的 p 爆破",
+  "audio_slow": "grade3_s046_slow.mp3",
+  "audio_normal": "grade3_s046_normal.mp3"
+ },
+ {
+  "id": "grade3_s047",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "There are four people.",
+  "cn": "有四个人。",
+  "tip": "家庭 · four 的 f 吹气",
+  "audio_slow": "grade3_s047_slow.mp3",
+  "audio_normal": "grade3_s047_normal.mp3"
+ },
+ {
+  "id": "grade3_s048",
+  "grade": "grade3",
+  "type": "sentence",
+  "en": "We are happy.",
+  "cn": "我们很开心。",
+  "tip": "家庭 · happy 的 h 要吐气",
+  "audio_slow": "grade3_s048_slow.mp3",
+  "audio_normal": "grade3_s048_normal.mp3"
+ }
 ]

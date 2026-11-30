@@ -1,62 +1,62 @@
 [
-  {
-    "id": "cet4_s001",
-    "type": "sentence",
-    "en": "We need adequate time to analyze this problem.",
-    "cn": "我们需要充足的时间分析这个问题。",
-    "tip": "adequate 修饰不可数名词",
-    "grade": "cet4",
-    "audio_slow": "cet4_s001_slow.wav",
-    "audio_normal": "cet4_s001_normal.wav"
-  },
-  {
-    "id": "cet4_s002",
-    "type": "sentence",
-    "en": "Online learning provides flexible ways to gain knowledge.",
-    "cn": "在线学习提供灵活的知识获取方式。",
-    "tip": "way to do sth. 不定式作定语",
-    "grade": "cet4",
-    "audio_slow": "cet4_s002_slow.wav",
-    "audio_normal": "cet4_s002_normal.wav"
-  },
-  {
-    "id": "cet4_s003",
-    "type": "sentence",
-    "en": "It is widely acknowledged that education matters.",
-    "cn": "人们普遍认为教育很重要。",
-    "tip": "It is acknowledged that 句型",
-    "grade": "cet4",
-    "audio_slow": "cet4_s003_slow.wav",
-    "audio_normal": "cet4_s003_normal.wav"
-  },
-  {
-    "id": "cet4_s004",
-    "type": "sentence",
-    "en": "The policy has a significant impact on young people.",
-    "cn": "这项政策对年轻人有显著影响。",
-    "tip": "have an impact on",
-    "grade": "cet4",
-    "audio_slow": "cet4_s004_slow.wav",
-    "audio_normal": "cet4_s004_normal.wav"
-  },
-  {
-    "id": "cet4_s005",
-    "type": "sentence",
-    "en": "Students are encouraged to participate in social activities.",
-    "cn": "鼓励学生参与社会活动。",
-    "tip": "be encouraged to do",
-    "grade": "cet4",
-    "audio_slow": "cet4_s005_slow.wav",
-    "audio_normal": "cet4_s005_normal.wav"
-  },
-  {
-    "id": "cet4_s006",
-    "type": "sentence",
-    "en": "Never abandon your dreams even when facing difficulties.",
-    "cn": "即使面对困难也不要放弃梦想。",
-    "tip": "even when 引导让步状语",
-    "grade": "cet4",
-    "audio_slow": "cet4_s006_slow.wav",
-    "audio_normal": "cet4_s006_normal.wav"
-  }
+ {
+  "id": "cet4_s001",
+  "type": "sentence",
+  "en": "We need adequate time to analyze this problem.",
+  "cn": "我们需要充足的时间分析这个问题。",
+  "tip": "adequate 修饰不可数名词",
+  "grade": "cet4",
+  "audio_slow": "cet4_s001_slow.mp3",
+  "audio_normal": "cet4_s001_normal.mp3"
+ },
+ {
+  "id": "cet4_s002",
+  "type": "sentence",
+  "en": "Online learning provides flexible ways to gain knowledge.",
+  "cn": "在线学习提供灵活的知识获取方式。",
+  "tip": "way to do sth. 不定式作定语",
+  "grade": "cet4",
+  "audio_slow": "cet4_s002_slow.mp3",
+  "audio_normal": "cet4_s002_normal.mp3"
+ },
+ {
+  "id": "cet4_s003",
+  "type": "sentence",
+  "en": "It is widely acknowledged that education matters.",
+  "cn": "人们普遍认为教育很重要。",
+  "tip": "It is acknowledged that 句型",
+  "grade": "cet4",
+  "audio_slow": "cet4_s003_slow.mp3",
+  "audio_normal": "cet4_s003_normal.mp3"
+ },
+ {
+  "id": "cet4_s004",
+  "type": "sentence",
+  "en": "The policy has a significant impact on young people.",
+  "cn": "这项政策对年轻人有显著影响。",
+  "tip": "have an impact on",
+  "grade": "cet4",
+  "audio_slow": "cet4_s004_slow.mp3",
+  "audio_normal": "cet4_s004_normal.mp3"
+ },
+ {
+  "id": "cet4_s005",
+  "type": "sentence",
+  "en": "Students are encouraged to participate in social activities.",
+  "cn": "鼓励学生参与社会活动。",
+  "tip": "be encouraged to do",
+  "grade": "cet4",
+  "audio_slow": "cet4_s005_slow.mp3",
+  "audio_normal": "cet4_s005_normal.mp3"
+ },
+ {
+  "id": "cet4_s006",
+  "type": "sentence",
+  "en": "Never abandon your dreams even when facing difficulties.",
+  "cn": "即使面对困难也不要放弃梦想。",
+  "tip": "even when 引导让步状语",
+  "grade": "cet4",
+  "audio_slow": "cet4_s006_slow.mp3",
+  "audio_normal": "cet4_s006_normal.mp3"
+ }
 ]

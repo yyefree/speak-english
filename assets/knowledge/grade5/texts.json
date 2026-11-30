@@ -1,12 +1,12 @@
 [
-  {
-    "id": "grade5_t001",
-    "type": "text",
-    "en": "Last weekend, I visited a museum with my family. There were many old things. We had a wonderful time.",
-    "cn": "上周末，我和家人参观了博物馆。那里有很多古老的东西。我们度过了愉快的时光。",
-    "tip": "一般过去时，过去式动词注意",
-    "grade": "grade5",
-    "audio_slow": "grade5_t001_slow.wav",
-    "audio_normal": "grade5_t001_normal.wav"
-  }
+ {
+  "id": "grade5_t001",
+  "type": "text",
+  "en": "Last weekend, I visited a museum with my family. There were many old things. We had a wonderful time.",
+  "cn": "上周末，我和家人参观了博物馆。那里有很多古老的东西。我们度过了愉快的时光。",
+  "tip": "一般过去时，过去式动词注意",
+  "grade": "grade5",
+  "audio_slow": "grade5_t001_slow.mp3",
+  "audio_normal": "grade5_t001_normal.mp3"
+ }
 ]

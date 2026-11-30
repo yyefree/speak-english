@@ -1,392 +1,392 @@
 [
-  {
-    "id": "senior1_w001",
-    "type": "word",
-    "en": "explore",
-    "cn": "v. 探索",
-    "tip": "/ɪkˈsplɔː/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w001_slow.wav",
-    "audio_normal": "senior1_w001_normal.wav"
-  },
-  {
-    "id": "senior1_w002",
-    "type": "word",
-    "en": "persuade",
-    "cn": "v. 说服",
-    "tip": "/pəˈsweɪd/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w002_slow.wav",
-    "audio_normal": "senior1_w002_normal.wav"
-  },
-  {
-    "id": "senior1_w003",
-    "type": "word",
-    "en": "disadvantage",
-    "cn": "n. 缺点",
-    "tip": "/ˌdɪsədˈvɑːntɪdʒ/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w003_slow.wav",
-    "audio_normal": "senior1_w003_normal.wav"
-  },
-  {
-    "id": "senior1_w004",
-    "type": "word",
-    "en": "curious",
-    "cn": "adj. 好奇的",
-    "tip": "/ˈkjʊəriəs/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w004_slow.wav",
-    "audio_normal": "senior1_w004_normal.wav"
-  },
-  {
-    "id": "senior1_w005",
-    "type": "word",
-    "en": "solution",
-    "cn": "n. 解决方案",
-    "tip": "/səˈluːʃn/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w005_slow.wav",
-    "audio_normal": "senior1_w005_normal.wav"
-  },
-  {
-    "id": "senior1_w006",
-    "type": "word",
-    "en": "consequence",
-    "cn": "n. 结果，后果",
-    "tip": "/ˈkɒnsɪkwəns/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w006_slow.wav",
-    "audio_normal": "senior1_w006_normal.wav"
-  },
-  {
-    "id": "senior1_w007",
-    "type": "word",
-    "en": "approach",
-    "cn": "n./v. 方法；接近",
-    "tip": "/əˈprəʊtʃ/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w007_slow.wav",
-    "audio_normal": "senior1_w007_normal.wav"
-  },
-  {
-    "id": "senior1_w008",
-    "type": "word",
-    "en": "typical",
-    "cn": "adj. 典型的",
-    "tip": "/ˈtɪpɪkl/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w008_slow.wav",
-    "audio_normal": "senior1_w008_normal.wav"
-  },
-  {
-    "id": "senior1_w009",
-    "type": "word",
-    "en": "arrange",
-    "cn": "v. 安排",
-    "tip": "/əˈreɪndʒ/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w009_slow.wav",
-    "audio_normal": "senior1_w009_normal.wav"
-  },
-  {
-    "id": "senior1_w010",
-    "type": "word",
-    "en": "inspire",
-    "cn": "v. 激励，启发",
-    "tip": "/ɪnˈspaɪə/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w010_slow.wav",
-    "audio_normal": "senior1_w010_normal.wav"
-  },
-  {
-    "id": "senior1_w011",
-    "type": "word",
-    "en": "independent",
-    "cn": "adj. 独立的",
-    "tip": "/ˌɪndɪˈpendənt/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w011_slow.wav",
-    "audio_normal": "senior1_w011_normal.wav"
-  },
-  {
-    "id": "senior1_w012",
-    "type": "word",
-    "en": "obviously",
-    "cn": "adv. 显然",
-    "tip": "/ˈɒbviəsli/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w012_slow.wav",
-    "audio_normal": "senior1_w012_normal.wav"
-  },
-  {
-    "id": "senior1_w013",
-    "type": "word",
-    "en": "variety",
-    "cn": "n. 多样，种类",
-    "tip": "/vəˈraɪəti/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w013_slow.wav",
-    "audio_normal": "senior1_w013_normal.wav"
-  },
-  {
-    "id": "senior1_w014",
-    "type": "word",
-    "en": "benefit",
-    "cn": "n./v. 好处；受益",
-    "tip": "/ˈbenɪfɪt/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w014_slow.wav",
-    "audio_normal": "senior1_w014_normal.wav"
-  },
-  {
-    "id": "senior1_w015",
-    "type": "word",
-    "en": "require",
-    "cn": "v. 需要，要求",
-    "tip": "/rɪˈkwaɪə/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w015_slow.wav",
-    "audio_normal": "senior1_w015_normal.wav"
-  },
-  {
-    "id": "senior1_w016",
-    "type": "word",
-    "en": "achieve",
-    "cn": "v. 达成",
-    "tip": "/əˈtʃiːv/",
-    "grade": "senior1",
-    "audio_slow": "senior1_w016_slow.wav",
-    "audio_normal": "senior1_w016_normal.wav"
-  },
-  {
-    "id": "senior1_w017",
-    "grade": "senior1",
-    "type": "word",
-    "en": "adapt",
-    "cn": "v. 适应",
-    "tip": "adapt to",
-    "audio_slow": "senior1_w017_slow.wav",
-    "audio_normal": "senior1_w017_normal.wav"
-  },
-  {
-    "id": "senior1_w018",
-    "grade": "senior1",
-    "type": "word",
-    "en": "adjust",
-    "cn": "v. 调整",
-    "tip": "动词",
-    "audio_slow": "senior1_w018_slow.wav",
-    "audio_normal": "senior1_w018_normal.wav"
-  },
-  {
-    "id": "senior1_w019",
-    "grade": "senior1",
-    "type": "word",
-    "en": "attitude",
-    "cn": "n. 态度",
-    "tip": "名词",
-    "audio_slow": "senior1_w019_slow.wav",
-    "audio_normal": "senior1_w019_normal.wav"
-  },
-  {
-    "id": "senior1_w020",
-    "grade": "senior1",
-    "type": "word",
-    "en": "behaviour",
-    "cn": "n. 行为",
-    "tip": "英式拼写",
-    "audio_slow": "senior1_w020_slow.wav",
-    "audio_normal": "senior1_w020_normal.wav"
-  },
-  {
-    "id": "senior1_w021",
-    "grade": "senior1",
-    "type": "word",
-    "en": "character",
-    "cn": "n. 性格；人物",
-    "tip": "一词两义",
-    "audio_slow": "senior1_w021_slow.wav",
-    "audio_normal": "senior1_w021_normal.wav"
-  },
-  {
-    "id": "senior1_w022",
-    "grade": "senior1",
-    "type": "word",
-    "en": "confidence",
-    "cn": "n. 自信",
-    "tip": "名词",
-    "audio_slow": "senior1_w022_slow.wav",
-    "audio_normal": "senior1_w022_normal.wav"
-  },
-  {
-    "id": "senior1_w023",
-    "grade": "senior1",
-    "type": "word",
-    "en": "cooperate",
-    "cn": "v. 合作",
-    "tip": "动词",
-    "audio_slow": "senior1_w023_slow.wav",
-    "audio_normal": "senior1_w023_normal.wav"
-  },
-  {
-    "id": "senior1_w024",
-    "grade": "senior1",
-    "type": "word",
-    "en": "create",
-    "cn": "v. 创造",
-    "tip": "动词",
-    "audio_slow": "senior1_w024_slow.wav",
-    "audio_normal": "senior1_w024_normal.wav"
-  },
-  {
-    "id": "senior1_w025",
-    "grade": "senior1",
-    "type": "word",
-    "en": "creative",
-    "cn": "adj. 有创造力的",
-    "tip": "形容词",
-    "audio_slow": "senior1_w025_slow.wav",
-    "audio_normal": "senior1_w025_normal.wav"
-  },
-  {
-    "id": "senior1_w026",
-    "grade": "senior1",
-    "type": "word",
-    "en": "develop",
-    "cn": "v. 发展",
-    "tip": "动词",
-    "audio_slow": "senior1_w026_slow.wav",
-    "audio_normal": "senior1_w026_normal.wav"
-  },
-  {
-    "id": "senior1_w027",
-    "grade": "senior1",
-    "type": "word",
-    "en": "discover",
-    "cn": "v. 发现",
-    "tip": "动词",
-    "audio_slow": "senior1_w027_slow.wav",
-    "audio_normal": "senior1_w027_normal.wav"
-  },
-  {
-    "id": "senior1_w028",
-    "grade": "senior1",
-    "type": "word",
-    "en": "effort",
-    "cn": "n. 努力",
-    "tip": "make efforts",
-    "audio_slow": "senior1_w028_slow.wav",
-    "audio_normal": "senior1_w028_normal.wav"
-  },
-  {
-    "id": "senior1_w029",
-    "grade": "senior1",
-    "type": "word",
-    "en": "encourage",
-    "cn": "v. 鼓励",
-    "tip": "encourage sb. to do",
-    "audio_slow": "senior1_w029_slow.wav",
-    "audio_normal": "senior1_w029_normal.wav"
-  },
-  {
-    "id": "senior1_w030",
-    "grade": "senior1",
-    "type": "word",
-    "en": "energy",
-    "cn": "n. 精力；能源",
-    "tip": "名词",
-    "audio_slow": "senior1_w030_slow.wav",
-    "audio_normal": "senior1_w030_normal.wav"
-  },
-  {
-    "id": "senior1_w031",
-    "grade": "senior1",
-    "type": "word",
-    "en": "environment",
-    "cn": "n. 环境",
-    "tip": "名词",
-    "audio_slow": "senior1_w031_slow.wav",
-    "audio_normal": "senior1_w031_normal.wav"
-  },
-  {
-    "id": "senior1_w032",
-    "grade": "senior1",
-    "type": "word",
-    "en": "familiar",
-    "cn": "adj. 熟悉的",
-    "tip": "be familiar with",
-    "audio_slow": "senior1_w032_slow.wav",
-    "audio_normal": "senior1_w032_normal.wav"
-  },
-  {
-    "id": "senior1_w033",
-    "grade": "senior1",
-    "type": "word",
-    "en": "generous",
-    "cn": "adj. 慷慨的",
-    "tip": "形容词",
-    "audio_slow": "senior1_w033_slow.wav",
-    "audio_normal": "senior1_w033_normal.wav"
-  },
-  {
-    "id": "senior1_w034",
-    "grade": "senior1",
-    "type": "word",
-    "en": "honest",
-    "cn": "adj. 诚实的",
-    "tip": "形容词",
-    "audio_slow": "senior1_w034_slow.wav",
-    "audio_normal": "senior1_w034_normal.wav"
-  },
-  {
-    "id": "senior1_w035",
-    "grade": "senior1",
-    "type": "word",
-    "en": "imagine",
-    "cn": "v. 想象",
-    "tip": "动词",
-    "audio_slow": "senior1_w035_slow.wav",
-    "audio_normal": "senior1_w035_normal.wav"
-  },
-  {
-    "id": "senior1_w037",
-    "grade": "senior1",
-    "type": "word",
-    "en": "intelligent",
-    "cn": "adj. 聪明的",
-    "tip": "形容词",
-    "audio_slow": "senior1_w037_slow.wav",
-    "audio_normal": "senior1_w037_normal.wav"
-  },
-  {
-    "id": "senior1_w038",
-    "grade": "senior1",
-    "type": "word",
-    "en": "introduce",
-    "cn": "v. 介绍",
-    "tip": "introduce A to B",
-    "audio_slow": "senior1_w038_slow.wav",
-    "audio_normal": "senior1_w038_normal.wav"
-  },
-  {
-    "id": "senior1_w039",
-    "grade": "senior1",
-    "type": "word",
-    "en": "judge",
-    "cn": "v./n. 判断；裁判",
-    "tip": "动词/名词",
-    "audio_slow": "senior1_w039_slow.wav",
-    "audio_normal": "senior1_w039_normal.wav"
-  },
-  {
-    "id": "senior1_w040",
-    "grade": "senior1",
-    "type": "word",
-    "en": "manage",
-    "cn": "v. 管理；设法",
-    "tip": "manage to do",
-    "audio_slow": "senior1_w040_slow.wav",
-    "audio_normal": "senior1_w040_normal.wav"
-  }
+ {
+  "id": "senior1_w001",
+  "type": "word",
+  "en": "explore",
+  "cn": "v. 探索",
+  "tip": "/ɪkˈsplɔː/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w001_slow.mp3",
+  "audio_normal": "senior1_w001_normal.mp3"
+ },
+ {
+  "id": "senior1_w002",
+  "type": "word",
+  "en": "persuade",
+  "cn": "v. 说服",
+  "tip": "/pəˈsweɪd/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w002_slow.mp3",
+  "audio_normal": "senior1_w002_normal.mp3"
+ },
+ {
+  "id": "senior1_w003",
+  "type": "word",
+  "en": "disadvantage",
+  "cn": "n. 缺点",
+  "tip": "/ˌdɪsədˈvɑːntɪdʒ/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w003_slow.mp3",
+  "audio_normal": "senior1_w003_normal.mp3"
+ },
+ {
+  "id": "senior1_w004",
+  "type": "word",
+  "en": "curious",
+  "cn": "adj. 好奇的",
+  "tip": "/ˈkjʊəriəs/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w004_slow.mp3",
+  "audio_normal": "senior1_w004_normal.mp3"
+ },
+ {
+  "id": "senior1_w005",
+  "type": "word",
+  "en": "solution",
+  "cn": "n. 解决方案",
+  "tip": "/səˈluːʃn/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w005_slow.mp3",
+  "audio_normal": "senior1_w005_normal.mp3"
+ },
+ {
+  "id": "senior1_w006",
+  "type": "word",
+  "en": "consequence",
+  "cn": "n. 结果，后果",
+  "tip": "/ˈkɒnsɪkwəns/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w006_slow.mp3",
+  "audio_normal": "senior1_w006_normal.mp3"
+ },
+ {
+  "id": "senior1_w007",
+  "type": "word",
+  "en": "approach",
+  "cn": "n./v. 方法；接近",
+  "tip": "/əˈprəʊtʃ/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w007_slow.mp3",
+  "audio_normal": "senior1_w007_normal.mp3"
+ },
+ {
+  "id": "senior1_w008",
+  "type": "word",
+  "en": "typical",
+  "cn": "adj. 典型的",
+  "tip": "/ˈtɪpɪkl/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w008_slow.mp3",
+  "audio_normal": "senior1_w008_normal.mp3"
+ },
+ {
+  "id": "senior1_w009",
+  "type": "word",
+  "en": "arrange",
+  "cn": "v. 安排",
+  "tip": "/əˈreɪndʒ/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w009_slow.mp3",
+  "audio_normal": "senior1_w009_normal.mp3"
+ },
+ {
+  "id": "senior1_w010",
+  "type": "word",
+  "en": "inspire",
+  "cn": "v. 激励，启发",
+  "tip": "/ɪnˈspaɪə/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w010_slow.mp3",
+  "audio_normal": "senior1_w010_normal.mp3"
+ },
+ {
+  "id": "senior1_w011",
+  "type": "word",
+  "en": "independent",
+  "cn": "adj. 独立的",
+  "tip": "/ˌɪndɪˈpendənt/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w011_slow.mp3",
+  "audio_normal": "senior1_w011_normal.mp3"
+ },
+ {
+  "id": "senior1_w012",
+  "type": "word",
+  "en": "obviously",
+  "cn": "adv. 显然",
+  "tip": "/ˈɒbviəsli/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w012_slow.mp3",
+  "audio_normal": "senior1_w012_normal.mp3"
+ },
+ {
+  "id": "senior1_w013",
+  "type": "word",
+  "en": "variety",
+  "cn": "n. 多样，种类",
+  "tip": "/vəˈraɪəti/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w013_slow.mp3",
+  "audio_normal": "senior1_w013_normal.mp3"
+ },
+ {
+  "id": "senior1_w014",
+  "type": "word",
+  "en": "benefit",
+  "cn": "n./v. 好处；受益",
+  "tip": "/ˈbenɪfɪt/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w014_slow.mp3",
+  "audio_normal": "senior1_w014_normal.mp3"
+ },
+ {
+  "id": "senior1_w015",
+  "type": "word",
+  "en": "require",
+  "cn": "v. 需要，要求",
+  "tip": "/rɪˈkwaɪə/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w015_slow.mp3",
+  "audio_normal": "senior1_w015_normal.mp3"
+ },
+ {
+  "id": "senior1_w016",
+  "type": "word",
+  "en": "achieve",
+  "cn": "v. 达成",
+  "tip": "/əˈtʃiːv/",
+  "grade": "senior1",
+  "audio_slow": "senior1_w016_slow.mp3",
+  "audio_normal": "senior1_w016_normal.mp3"
+ },
+ {
+  "id": "senior1_w017",
+  "grade": "senior1",
+  "type": "word",
+  "en": "adapt",
+  "cn": "v. 适应",
+  "tip": "adapt to",
+  "audio_slow": "senior1_w017_slow.mp3",
+  "audio_normal": "senior1_w017_normal.mp3"
+ },
+ {
+  "id": "senior1_w018",
+  "grade": "senior1",
+  "type": "word",
+  "en": "adjust",
+  "cn": "v. 调整",
+  "tip": "动词",
+  "audio_slow": "senior1_w018_slow.mp3",
+  "audio_normal": "senior1_w018_normal.mp3"
+ },
+ {
+  "id": "senior1_w019",
+  "grade": "senior1",
+  "type": "word",
+  "en": "attitude",
+  "cn": "n. 态度",
+  "tip": "名词",
+  "audio_slow": "senior1_w019_slow.mp3",
+  "audio_normal": "senior1_w019_normal.mp3"
+ },
+ {
+  "id": "senior1_w020",
+  "grade": "senior1",
+  "type": "word",
+  "en": "behaviour",
+  "cn": "n. 行为",
+  "tip": "英式拼写",
+  "audio_slow": "senior1_w020_slow.mp3",
+  "audio_normal": "senior1_w020_normal.mp3"
+ },
+ {
+  "id": "senior1_w021",
+  "grade": "senior1",
+  "type": "word",
+  "en": "character",
+  "cn": "n. 性格；人物",
+  "tip": "一词两义",
+  "audio_slow": "senior1_w021_slow.mp3",
+  "audio_normal": "senior1_w021_normal.mp3"
+ },
+ {
+  "id": "senior1_w022",
+  "grade": "senior1",
+  "type": "word",
+  "en": "confidence",
+  "cn": "n. 自信",
+  "tip": "名词",
+  "audio_slow": "senior1_w022_slow.mp3",
+  "audio_normal": "senior1_w022_normal.mp3"
+ },
+ {
+  "id": "senior1_w023",
+  "grade": "senior1",
+  "type": "word",
+  "en": "cooperate",
+  "cn": "v. 合作",
+  "tip": "动词",
+  "audio_slow": "senior1_w023_slow.mp3",
+  "audio_normal": "senior1_w023_normal.mp3"
+ },
+ {
+  "id": "senior1_w024",
+  "grade": "senior1",
+  "type": "word",
+  "en": "create",
+  "cn": "v. 创造",
+  "tip": "动词",
+  "audio_slow": "senior1_w024_slow.mp3",
+  "audio_normal": "senior1_w024_normal.mp3"
+ },
+ {
+  "id": "senior1_w025",
+  "grade": "senior1",
+  "type": "word",
+  "en": "creative",
+  "cn": "adj. 有创造力的",
+  "tip": "形容词",
+  "audio_slow": "senior1_w025_slow.mp3",
+  "audio_normal": "senior1_w025_normal.mp3"
+ },
+ {
+  "id": "senior1_w026",
+  "grade": "senior1",
+  "type": "word",
+  "en": "develop",
+  "cn": "v. 发展",
+  "tip": "动词",
+  "audio_slow": "senior1_w026_slow.mp3",
+  "audio_normal": "senior1_w026_normal.mp3"
+ },
+ {
+  "id": "senior1_w027",
+  "grade": "senior1",
+  "type": "word",
+  "en": "discover",
+  "cn": "v. 发现",
+  "tip": "动词",
+  "audio_slow": "senior1_w027_slow.mp3",
+  "audio_normal": "senior1_w027_normal.mp3"
+ },
+ {
+  "id": "senior1_w028",
+  "grade": "senior1",
+  "type": "word",
+  "en": "effort",
+  "cn": "n. 努力",
+  "tip": "make efforts",
+  "audio_slow": "senior1_w028_slow.mp3",
+  "audio_normal": "senior1_w028_normal.mp3"
+ },
+ {
+  "id": "senior1_w029",
+  "grade": "senior1",
+  "type": "word",
+  "en": "encourage",
+  "cn": "v. 鼓励",
+  "tip": "encourage sb. to do",
+  "audio_slow": "senior1_w029_slow.mp3",
+  "audio_normal": "senior1_w029_normal.mp3"
+ },
+ {
+  "id": "senior1_w030",
+  "grade": "senior1",
+  "type": "word",
+  "en": "energy",
+  "cn": "n. 精力；能源",
+  "tip": "名词",
+  "audio_slow": "senior1_w030_slow.mp3",
+  "audio_normal": "senior1_w030_normal.mp3"
+ },
+ {
+  "id": "senior1_w031",
+  "grade": "senior1",
+  "type": "word",
+  "en": "environment",
+  "cn": "n. 环境",
+  "tip": "名词",
+  "audio_slow": "senior1_w031_slow.mp3",
+  "audio_normal": "senior1_w031_normal.mp3"
+ },
+ {
+  "id": "senior1_w032",
+  "grade": "senior1",
+  "type": "word",
+  "en": "familiar",
+  "cn": "adj. 熟悉的",
+  "tip": "be familiar with",
+  "audio_slow": "senior1_w032_slow.mp3",
+  "audio_normal": "senior1_w032_normal.mp3"
+ },
+ {
+  "id": "senior1_w033",
+  "grade": "senior1",
+  "type": "word",
+  "en": "generous",
+  "cn": "adj. 慷慨的",
+  "tip": "形容词",
+  "audio_slow": "senior1_w033_slow.mp3",
+  "audio_normal": "senior1_w033_normal.mp3"
+ },
+ {
+  "id": "senior1_w034",
+  "grade": "senior1",
+  "type": "word",
+  "en": "honest",
+  "cn": "adj. 诚实的",
+  "tip": "形容词",
+  "audio_slow": "senior1_w034_slow.mp3",
+  "audio_normal": "senior1_w034_normal.mp3"
+ },
+ {
+  "id": "senior1_w035",
+  "grade": "senior1",
+  "type": "word",
+  "en": "imagine",
+  "cn": "v. 想象",
+  "tip": "动词",
+  "audio_slow": "senior1_w035_slow.mp3",
+  "audio_normal": "senior1_w035_normal.mp3"
+ },
+ {
+  "id": "senior1_w037",
+  "grade": "senior1",
+  "type": "word",
+  "en": "intelligent",
+  "cn": "adj. 聪明的",
+  "tip": "形容词",
+  "audio_slow": "senior1_w037_slow.mp3",
+  "audio_normal": "senior1_w037_normal.mp3"
+ },
+ {
+  "id": "senior1_w038",
+  "grade": "senior1",
+  "type": "word",
+  "en": "introduce",
+  "cn": "v. 介绍",
+  "tip": "introduce A to B",
+  "audio_slow": "senior1_w038_slow.mp3",
+  "audio_normal": "senior1_w038_normal.mp3"
+ },
+ {
+  "id": "senior1_w039",
+  "grade": "senior1",
+  "type": "word",
+  "en": "judge",
+  "cn": "v./n. 判断；裁判",
+  "tip": "动词/名词",
+  "audio_slow": "senior1_w039_slow.mp3",
+  "audio_normal": "senior1_w039_normal.mp3"
+ },
+ {
+  "id": "senior1_w040",
+  "grade": "senior1",
+  "type": "word",
+  "en": "manage",
+  "cn": "v. 管理；设法",
+  "tip": "manage to do",
+  "audio_slow": "senior1_w040_slow.mp3",
+  "audio_normal": "senior1_w040_normal.mp3"
+ }
 ]

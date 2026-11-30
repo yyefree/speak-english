@@ -1,402 +1,402 @@
 [
-  {
-    "id": "cet4_w001",
-    "type": "word",
-    "en": "abandon",
-    "cn": "v. 抛弃，放弃",
-    "tip": "/əˈbændən/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w001_slow.wav",
-    "audio_normal": "cet4_w001_normal.wav"
-  },
-  {
-    "id": "cet4_w002",
-    "type": "word",
-    "en": "adequate",
-    "cn": "adj. 充足的",
-    "tip": "/ˈædɪkwət/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w002_slow.wav",
-    "audio_normal": "cet4_w002_normal.wav"
-  },
-  {
-    "id": "cet4_w003",
-    "type": "word",
-    "en": "analyze",
-    "cn": "v. 分析",
-    "tip": "/ˈænəlaɪz/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w003_slow.wav",
-    "audio_normal": "cet4_w003_normal.wav"
-  },
-  {
-    "id": "cet4_w004",
-    "type": "word",
-    "en": "capacity",
-    "cn": "n. 容量；能力",
-    "tip": "/kəˈpæsəti/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w004_slow.wav",
-    "audio_normal": "cet4_w004_normal.wav"
-  },
-  {
-    "id": "cet4_w005",
-    "type": "word",
-    "en": "consequence",
-    "cn": "n. 后果",
-    "tip": "/ˈkɒnsɪkwəns/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w005_slow.wav",
-    "audio_normal": "cet4_w005_normal.wav"
-  },
-  {
-    "id": "cet4_w006",
-    "type": "word",
-    "en": "efficient",
-    "cn": "adj. 高效的",
-    "tip": "/ɪˈfɪʃnt/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w006_slow.wav",
-    "audio_normal": "cet4_w006_normal.wav"
-  },
-  {
-    "id": "cet4_w007",
-    "type": "word",
-    "en": "emphasize",
-    "cn": "v. 强调",
-    "tip": "/ˈemfəsaɪz/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w007_slow.wav",
-    "audio_normal": "cet4_w007_normal.wav"
-  },
-  {
-    "id": "cet4_w008",
-    "type": "word",
-    "en": "establish",
-    "cn": "v. 建立",
-    "tip": "/ɪˈstæblɪʃ/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w008_slow.wav",
-    "audio_normal": "cet4_w008_normal.wav"
-  },
-  {
-    "id": "cet4_w009",
-    "type": "word",
-    "en": "evidence",
-    "cn": "n. 证据",
-    "tip": "/ˈevɪdəns/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w009_slow.wav",
-    "audio_normal": "cet4_w009_normal.wav"
-  },
-  {
-    "id": "cet4_w010",
-    "type": "word",
-    "en": "fundamental",
-    "cn": "adj. 基本的",
-    "tip": "/ˌfʌndəˈmentl/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w010_slow.wav",
-    "audio_normal": "cet4_w010_normal.wav"
-  },
-  {
-    "id": "cet4_w011",
-    "type": "word",
-    "en": "generate",
-    "cn": "v. 产生",
-    "tip": "/ˈdʒenəreɪt/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w011_slow.wav",
-    "audio_normal": "cet4_w011_normal.wav"
-  },
-  {
-    "id": "cet4_w012",
-    "type": "word",
-    "en": "impact",
-    "cn": "n./v. 影响",
-    "tip": "/ˈɪmpækt/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w012_slow.wav",
-    "audio_normal": "cet4_w012_normal.wav"
-  },
-  {
-    "id": "cet4_w013",
-    "type": "word",
-    "en": "maintain",
-    "cn": "v. 维持；主张",
-    "tip": "/meɪnˈteɪn/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w013_slow.wav",
-    "audio_normal": "cet4_w013_normal.wav"
-  },
-  {
-    "id": "cet4_w014",
-    "type": "word",
-    "en": "obtain",
-    "cn": "v. 获得",
-    "tip": "/əbˈteɪn/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w014_slow.wav",
-    "audio_normal": "cet4_w014_normal.wav"
-  },
-  {
-    "id": "cet4_w015",
-    "type": "word",
-    "en": "participate",
-    "cn": "v. 参与",
-    "tip": "/pɑːˈtɪsɪpeɪt/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w015_slow.wav",
-    "audio_normal": "cet4_w015_normal.wav"
-  },
-  {
-    "id": "cet4_w016",
-    "type": "word",
-    "en": "significant",
-    "cn": "adj. 显著的",
-    "tip": "/sɪɡˈnɪfɪkənt/",
-    "grade": "cet4",
-    "audio_slow": "cet4_w016_slow.wav",
-    "audio_normal": "cet4_w016_normal.wav"
-  },
-  {
-    "id": "cet4_w017",
-    "grade": "cet4",
-    "type": "word",
-    "en": "accelerate",
-    "cn": "v. 加速",
-    "tip": "动词",
-    "audio_slow": "cet4_w017_slow.wav",
-    "audio_normal": "cet4_w017_normal.wav"
-  },
-  {
-    "id": "cet4_w018",
-    "grade": "cet4",
-    "type": "word",
-    "en": "accompany",
-    "cn": "v. 陪伴",
-    "tip": "动词",
-    "audio_slow": "cet4_w018_slow.wav",
-    "audio_normal": "cet4_w018_normal.wav"
-  },
-  {
-    "id": "cet4_w019",
-    "grade": "cet4",
-    "type": "word",
-    "en": "accomplish",
-    "cn": "v. 完成",
-    "tip": "动词",
-    "audio_slow": "cet4_w019_slow.wav",
-    "audio_normal": "cet4_w019_normal.wav"
-  },
-  {
-    "id": "cet4_w020",
-    "grade": "cet4",
-    "type": "word",
-    "en": "accurate",
-    "cn": "adj. 精确的",
-    "tip": "形容词",
-    "audio_slow": "cet4_w020_slow.wav",
-    "audio_normal": "cet4_w020_normal.wav"
-  },
-  {
-    "id": "cet4_w021",
-    "grade": "cet4",
-    "type": "word",
-    "en": "accuse",
-    "cn": "v. 指责",
-    "tip": "accuse sb. of",
-    "audio_slow": "cet4_w021_slow.wav",
-    "audio_normal": "cet4_w021_normal.wav"
-  },
-  {
-    "id": "cet4_w022",
-    "grade": "cet4",
-    "type": "word",
-    "en": "acquire",
-    "cn": "v. 获得",
-    "tip": "动词",
-    "audio_slow": "cet4_w022_slow.wav",
-    "audio_normal": "cet4_w022_normal.wav"
-  },
-  {
-    "id": "cet4_w023",
-    "grade": "cet4",
-    "type": "word",
-    "en": "adapt",
-    "cn": "v. 适应",
-    "tip": "adapt to",
-    "audio_slow": "cet4_w023_slow.wav",
-    "audio_normal": "cet4_w023_normal.wav"
-  },
-  {
-    "id": "cet4_w024",
-    "grade": "cet4",
-    "type": "word",
-    "en": "adjust",
-    "cn": "v. 调整",
-    "tip": "动词",
-    "audio_slow": "cet4_w024_slow.wav",
-    "audio_normal": "cet4_w024_normal.wav"
-  },
-  {
-    "id": "cet4_w025",
-    "grade": "cet4",
-    "type": "word",
-    "en": "admire",
-    "cn": "v. 钦佩",
-    "tip": "动词",
-    "audio_slow": "cet4_w025_slow.wav",
-    "audio_normal": "cet4_w025_normal.wav"
-  },
-  {
-    "id": "cet4_w026",
-    "grade": "cet4",
-    "type": "word",
-    "en": "adopt",
-    "cn": "v. 采纳；收养",
-    "tip": "一词两义",
-    "audio_slow": "cet4_w026_slow.wav",
-    "audio_normal": "cet4_w026_normal.wav"
-  },
-  {
-    "id": "cet4_w027",
-    "grade": "cet4",
-    "type": "word",
-    "en": "advertise",
-    "cn": "v. 做广告",
-    "tip": "动词",
-    "audio_slow": "cet4_w027_slow.wav",
-    "audio_normal": "cet4_w027_normal.wav"
-  },
-  {
-    "id": "cet4_w028",
-    "grade": "cet4",
-    "type": "word",
-    "en": "affect",
-    "cn": "v. 影响",
-    "tip": "动词",
-    "audio_slow": "cet4_w028_slow.wav",
-    "audio_normal": "cet4_w028_normal.wav"
-  },
-  {
-    "id": "cet4_w029",
-    "grade": "cet4",
-    "type": "word",
-    "en": "afford",
-    "cn": "v. 负担得起",
-    "tip": "afford to do",
-    "audio_slow": "cet4_w029_slow.wav",
-    "audio_normal": "cet4_w029_normal.wav"
-  },
-  {
-    "id": "cet4_w030",
-    "grade": "cet4",
-    "type": "word",
-    "en": "aggressive",
-    "cn": "adj. 有攻击性的；积极的",
-    "tip": "形容词",
-    "audio_slow": "cet4_w030_slow.wav",
-    "audio_normal": "cet4_w030_normal.wav"
-  },
-  {
-    "id": "cet4_w031",
-    "grade": "cet4",
-    "type": "word",
-    "en": "agriculture",
-    "cn": "n. 农业",
-    "tip": "名词",
-    "audio_slow": "cet4_w031_slow.wav",
-    "audio_normal": "cet4_w031_normal.wav"
-  },
-  {
-    "id": "cet4_w032",
-    "grade": "cet4",
-    "type": "word",
-    "en": "alternative",
-    "cn": "n. 替代方案",
-    "tip": "名词",
-    "audio_slow": "cet4_w032_slow.wav",
-    "audio_normal": "cet4_w032_normal.wav"
-  },
-  {
-    "id": "cet4_w033",
-    "grade": "cet4",
-    "type": "word",
-    "en": "amount",
-    "cn": "n. 数量",
-    "tip": "a large amount of",
-    "audio_slow": "cet4_w033_slow.wav",
-    "audio_normal": "cet4_w033_normal.wav"
-  },
-  {
-    "id": "cet4_w034",
-    "grade": "cet4",
-    "type": "word",
-    "en": "annual",
-    "cn": "adj. 每年的",
-    "tip": "形容词",
-    "audio_slow": "cet4_w034_slow.wav",
-    "audio_normal": "cet4_w034_normal.wav"
-  },
-  {
-    "id": "cet4_w035",
-    "grade": "cet4",
-    "type": "word",
-    "en": "anxious",
-    "cn": "adj. 焦虑的",
-    "tip": "be anxious about",
-    "audio_slow": "cet4_w035_slow.wav",
-    "audio_normal": "cet4_w035_normal.wav"
-  },
-  {
-    "id": "cet4_w036",
-    "grade": "cet4",
-    "type": "word",
-    "en": "apologize",
-    "cn": "v. 道歉",
-    "tip": "apologize to sb.",
-    "audio_slow": "cet4_w036_slow.wav",
-    "audio_normal": "cet4_w036_normal.wav"
-  },
-  {
-    "id": "cet4_w037",
-    "grade": "cet4",
-    "type": "word",
-    "en": "appreciate",
-    "cn": "v. 欣赏；感激",
-    "tip": "动词",
-    "audio_slow": "cet4_w037_slow.wav",
-    "audio_normal": "cet4_w037_normal.wav"
-  },
-  {
-    "id": "cet4_w038",
-    "grade": "cet4",
-    "type": "word",
-    "en": "approach",
-    "cn": "n./v. 方法；接近",
-    "tip": "名词/动词",
-    "audio_slow": "cet4_w038_slow.wav",
-    "audio_normal": "cet4_w038_normal.wav"
-  },
-  {
-    "id": "cet4_w039",
-    "grade": "cet4",
-    "type": "word",
-    "en": "approve",
-    "cn": "v. 批准",
-    "tip": "动词",
-    "audio_slow": "cet4_w039_slow.wav",
-    "audio_normal": "cet4_w039_normal.wav"
-  },
-  {
-    "id": "cet4_w040",
-    "grade": "cet4",
-    "type": "word",
-    "en": "argue",
-    "cn": "v. 争论",
-    "tip": "argue with",
-    "audio_slow": "cet4_w040_slow.wav",
-    "audio_normal": "cet4_w040_normal.wav"
-  }
+ {
+  "id": "cet4_w001",
+  "type": "word",
+  "en": "abandon",
+  "cn": "v. 抛弃，放弃",
+  "tip": "/əˈbændən/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w001_slow.mp3",
+  "audio_normal": "cet4_w001_normal.mp3"
+ },
+ {
+  "id": "cet4_w002",
+  "type": "word",
+  "en": "adequate",
+  "cn": "adj. 充足的",
+  "tip": "/ˈædɪkwət/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w002_slow.mp3",
+  "audio_normal": "cet4_w002_normal.mp3"
+ },
+ {
+  "id": "cet4_w003",
+  "type": "word",
+  "en": "analyze",
+  "cn": "v. 分析",
+  "tip": "/ˈænəlaɪz/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w003_slow.mp3",
+  "audio_normal": "cet4_w003_normal.mp3"
+ },
+ {
+  "id": "cet4_w004",
+  "type": "word",
+  "en": "capacity",
+  "cn": "n. 容量；能力",
+  "tip": "/kəˈpæsəti/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w004_slow.mp3",
+  "audio_normal": "cet4_w004_normal.mp3"
+ },
+ {
+  "id": "cet4_w005",
+  "type": "word",
+  "en": "consequence",
+  "cn": "n. 后果",
+  "tip": "/ˈkɒnsɪkwəns/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w005_slow.mp3",
+  "audio_normal": "cet4_w005_normal.mp3"
+ },
+ {
+  "id": "cet4_w006",
+  "type": "word",
+  "en": "efficient",
+  "cn": "adj. 高效的",
+  "tip": "/ɪˈfɪʃnt/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w006_slow.mp3",
+  "audio_normal": "cet4_w006_normal.mp3"
+ },
+ {
+  "id": "cet4_w007",
+  "type": "word",
+  "en": "emphasize",
+  "cn": "v. 强调",
+  "tip": "/ˈemfəsaɪz/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w007_slow.mp3",
+  "audio_normal": "cet4_w007_normal.mp3"
+ },
+ {
+  "id": "cet4_w008",
+  "type": "word",
+  "en": "establish",
+  "cn": "v. 建立",
+  "tip": "/ɪˈstæblɪʃ/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w008_slow.mp3",
+  "audio_normal": "cet4_w008_normal.mp3"
+ },
+ {
+  "id": "cet4_w009",
+  "type": "word",
+  "en": "evidence",
+  "cn": "n. 证据",
+  "tip": "/ˈevɪdəns/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w009_slow.mp3",
+  "audio_normal": "cet4_w009_normal.mp3"
+ },
+ {
+  "id": "cet4_w010",
+  "type": "word",
+  "en": "fundamental",
+  "cn": "adj. 基本的",
+  "tip": "/ˌfʌndəˈmentl/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w010_slow.mp3",
+  "audio_normal": "cet4_w010_normal.mp3"
+ },
+ {
+  "id": "cet4_w011",
+  "type": "word",
+  "en": "generate",
+  "cn": "v. 产生",
+  "tip": "/ˈdʒenəreɪt/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w011_slow.mp3",
+  "audio_normal": "cet4_w011_normal.mp3"
+ },
+ {
+  "id": "cet4_w012",
+  "type": "word",
+  "en": "impact",
+  "cn": "n./v. 影响",
+  "tip": "/ˈɪmpækt/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w012_slow.mp3",
+  "audio_normal": "cet4_w012_normal.mp3"
+ },
+ {
+  "id": "cet4_w013",
+  "type": "word",
+  "en": "maintain",
+  "cn": "v. 维持；主张",
+  "tip": "/meɪnˈteɪn/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w013_slow.mp3",
+  "audio_normal": "cet4_w013_normal.mp3"
+ },
+ {
+  "id": "cet4_w014",
+  "type": "word",
+  "en": "obtain",
+  "cn": "v. 获得",
+  "tip": "/əbˈteɪn/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w014_slow.mp3",
+  "audio_normal": "cet4_w014_normal.mp3"
+ },
+ {
+  "id": "cet4_w015",
+  "type": "word",
+  "en": "participate",
+  "cn": "v. 参与",
+  "tip": "/pɑːˈtɪsɪpeɪt/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w015_slow.mp3",
+  "audio_normal": "cet4_w015_normal.mp3"
+ },
+ {
+  "id": "cet4_w016",
+  "type": "word",
+  "en": "significant",
+  "cn": "adj. 显著的",
+  "tip": "/sɪɡˈnɪfɪkənt/",
+  "grade": "cet4",
+  "audio_slow": "cet4_w016_slow.mp3",
+  "audio_normal": "cet4_w016_normal.mp3"
+ },
+ {
+  "id": "cet4_w017",
+  "grade": "cet4",
+  "type": "word",
+  "en": "accelerate",
+  "cn": "v. 加速",
+  "tip": "动词",
+  "audio_slow": "cet4_w017_slow.mp3",
+  "audio_normal": "cet4_w017_normal.mp3"
+ },
+ {
+  "id": "cet4_w018",
+  "grade": "cet4",
+  "type": "word",
+  "en": "accompany",
+  "cn": "v. 陪伴",
+  "tip": "动词",
+  "audio_slow": "cet4_w018_slow.mp3",
+  "audio_normal": "cet4_w018_normal.mp3"
+ },
+ {
+  "id": "cet4_w019",
+  "grade": "cet4",
+  "type": "word",
+  "en": "accomplish",
+  "cn": "v. 完成",
+  "tip": "动词",
+  "audio_slow": "cet4_w019_slow.mp3",
+  "audio_normal": "cet4_w019_normal.mp3"
+ },
+ {
+  "id": "cet4_w020",
+  "grade": "cet4",
+  "type": "word",
+  "en": "accurate",
+  "cn": "adj. 精确的",
+  "tip": "形容词",
+  "audio_slow": "cet4_w020_slow.mp3",
+  "audio_normal": "cet4_w020_normal.mp3"
+ },
+ {
+  "id": "cet4_w021",
+  "grade": "cet4",
+  "type": "word",
+  "en": "accuse",
+  "cn": "v. 指责",
+  "tip": "accuse sb. of",
+  "audio_slow": "cet4_w021_slow.mp3",
+  "audio_normal": "cet4_w021_normal.mp3"
+ },
+ {
+  "id": "cet4_w022",
+  "grade": "cet4",
+  "type": "word",
+  "en": "acquire",
+  "cn": "v. 获得",
+  "tip": "动词",
+  "audio_slow": "cet4_w022_slow.mp3",
+  "audio_normal": "cet4_w022_normal.mp3"
+ },
+ {
+  "id": "cet4_w023",
+  "grade": "cet4",
+  "type": "word",
+  "en": "adapt",
+  "cn": "v. 适应",
+  "tip": "adapt to",
+  "audio_slow": "cet4_w023_slow.mp3",
+  "audio_normal": "cet4_w023_normal.mp3"
+ },
+ {
+  "id": "cet4_w024",
+  "grade": "cet4",
+  "type": "word",
+  "en": "adjust",
+  "cn": "v. 调整",
+  "tip": "动词",
+  "audio_slow": "cet4_w024_slow.mp3",
+  "audio_normal": "cet4_w024_normal.mp3"
+ },
+ {
+  "id": "cet4_w025",
+  "grade": "cet4",
+  "type": "word",
+  "en": "admire",
+  "cn": "v. 钦佩",
+  "tip": "动词",
+  "audio_slow": "cet4_w025_slow.mp3",
+  "audio_normal": "cet4_w025_normal.mp3"
+ },
+ {
+  "id": "cet4_w026",
+  "grade": "cet4",
+  "type": "word",
+  "en": "adopt",
+  "cn": "v. 采纳；收养",
+  "tip": "一词两义",
+  "audio_slow": "cet4_w026_slow.mp3",
+  "audio_normal": "cet4_w026_normal.mp3"
+ },
+ {
+  "id": "cet4_w027",
+  "grade": "cet4",
+  "type": "word",
+  "en": "advertise",
+  "cn": "v. 做广告",
+  "tip": "动词",
+  "audio_slow": "cet4_w027_slow.mp3",
+  "audio_normal": "cet4_w027_normal.mp3"
+ },
+ {
+  "id": "cet4_w028",
+  "grade": "cet4",
+  "type": "word",
+  "en": "affect",
+  "cn": "v. 影响",
+  "tip": "动词",
+  "audio_slow": "cet4_w028_slow.mp3",
+  "audio_normal": "cet4_w028_normal.mp3"
+ },
+ {
+  "id": "cet4_w029",
+  "grade": "cet4",
+  "type": "word",
+  "en": "afford",
+  "cn": "v. 负担得起",
+  "tip": "afford to do",
+  "audio_slow": "cet4_w029_slow.mp3",
+  "audio_normal": "cet4_w029_normal.mp3"
+ },
+ {
+  "id": "cet4_w030",
+  "grade": "cet4",
+  "type": "word",
+  "en": "aggressive",
+  "cn": "adj. 有攻击性的；积极的",
+  "tip": "形容词",
+  "audio_slow": "cet4_w030_slow.mp3",
+  "audio_normal": "cet4_w030_normal.mp3"
+ },
+ {
+  "id": "cet4_w031",
+  "grade": "cet4",
+  "type": "word",
+  "en": "agriculture",
+  "cn": "n. 农业",
+  "tip": "名词",
+  "audio_slow": "cet4_w031_slow.mp3",
+  "audio_normal": "cet4_w031_normal.mp3"
+ },
+ {
+  "id": "cet4_w032",
+  "grade": "cet4",
+  "type": "word",
+  "en": "alternative",
+  "cn": "n. 替代方案",
+  "tip": "名词",
+  "audio_slow": "cet4_w032_slow.mp3",
+  "audio_normal": "cet4_w032_normal.mp3"
+ },
+ {
+  "id": "cet4_w033",
+  "grade": "cet4",
+  "type": "word",
+  "en": "amount",
+  "cn": "n. 数量",
+  "tip": "a large amount of",
+  "audio_slow": "cet4_w033_slow.mp3",
+  "audio_normal": "cet4_w033_normal.mp3"
+ },
+ {
+  "id": "cet4_w034",
+  "grade": "cet4",
+  "type": "word",
+  "en": "annual",
+  "cn": "adj. 每年的",
+  "tip": "形容词",
+  "audio_slow": "cet4_w034_slow.mp3",
+  "audio_normal": "cet4_w034_normal.mp3"
+ },
+ {
+  "id": "cet4_w035",
+  "grade": "cet4",
+  "type": "word",
+  "en": "anxious",
+  "cn": "adj. 焦虑的",
+  "tip": "be anxious about",
+  "audio_slow": "cet4_w035_slow.mp3",
+  "audio_normal": "cet4_w035_normal.mp3"
+ },
+ {
+  "id": "cet4_w036",
+  "grade": "cet4",
+  "type": "word",
+  "en": "apologize",
+  "cn": "v. 道歉",
+  "tip": "apologize to sb.",
+  "audio_slow": "cet4_w036_slow.mp3",
+  "audio_normal": "cet4_w036_normal.mp3"
+ },
+ {
+  "id": "cet4_w037",
+  "grade": "cet4",
+  "type": "word",
+  "en": "appreciate",
+  "cn": "v. 欣赏；感激",
+  "tip": "动词",
+  "audio_slow": "cet4_w037_slow.mp3",
+  "audio_normal": "cet4_w037_normal.mp3"
+ },
+ {
+  "id": "cet4_w038",
+  "grade": "cet4",
+  "type": "word",
+  "en": "approach",
+  "cn": "n./v. 方法；接近",
+  "tip": "名词/动词",
+  "audio_slow": "cet4_w038_slow.mp3",
+  "audio_normal": "cet4_w038_normal.mp3"
+ },
+ {
+  "id": "cet4_w039",
+  "grade": "cet4",
+  "type": "word",
+  "en": "approve",
+  "cn": "v. 批准",
+  "tip": "动词",
+  "audio_slow": "cet4_w039_slow.mp3",
+  "audio_normal": "cet4_w039_normal.mp3"
+ },
+ {
+  "id": "cet4_w040",
+  "grade": "cet4",
+  "type": "word",
+  "en": "argue",
+  "cn": "v. 争论",
+  "tip": "argue with",
+  "audio_slow": "cet4_w040_slow.mp3",
+  "audio_normal": "cet4_w040_normal.mp3"
+ }
 ]

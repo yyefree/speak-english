@@ -259,12 +259,12 @@ public class KnowledgeDetailActivity extends Activity {
         } catch (Exception ignored) { }
 
         if (ok) {
-            diagView.setText("AudioTrack · assets/" + name + (slow ? "（慢速）" : ""));
+            diagView.setText("播放中（内置音频）· " + (slow ? "慢速" : "正常") + " 语速");
             return;
         }
-        // 没有预生成 wav：用系统英文 TTS 兜底（离线，取决于手机语音包）
+        // 内置音频缺失（理论上不会发生）：用系统英文 TTS 兜底
         speak(item.en, slow ? 0.75f : 1.0f);
-        diagView.setText("这条还没预生成 wav，用系统 TTS 朗读（可在设置里装英文语音包）");
+        diagView.setText("这条内置音频缺失，改用系统语音朗读（需已装英文语音包）");
     }
 
     private void speak(String text, float rate) {

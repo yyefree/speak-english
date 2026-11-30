@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""为知识库生成预置示范音（正常 / 慢速各一条，16kHz 16bit 单声道 WAV）。
+"""为知识库生成预置示范音（正常 / 慢速各一条，16kHz 单声道 32kbps MP3）。
 
 - 读 assets/knowledge/<学段>/{words,sentences,texts}.json
-- 输出 assets/knowledge/<学段>/audio/<id>_normal.wav / <id>_slow.wav
+- 输出 assets/knowledge/<学段>/audio/<id>_normal.mp3 / <id>_slow.mp3
 - 断点续跑：已存在且非空就跳过
 - 结束时打印成功/跳过/失败统计，失败清单写 tools/audio_failed.txt
 """
@@ -28,8 +28,8 @@ def list_items():
                 items.append((grade, it))
     return items
 
-async def synth(text, out_wav, rate, sem, stat, item_id):
-    tmp = out_wav + ".mp3"
+async def synth(text, out_mp3, rate, sem, stat, item_id):
+    tmp = out_mp3 + ".raw.mp3"
     async with sem:
         for attempt in range(3):
             try:
@@ -37,10 +37,10 @@ async def synth(text, out_wav, rate, sem, stat, item_id):
                 await asyncio.wait_for(
                     edge_tts.Communicate(text, VOICE, rate=rate).save(tmp), TIMEOUT)
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp,
-                                "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", out_wav],
+                                "-ar", "16000", "-ac", "1", "-b:a", "32k", "-c:a", "libmp3lame", out_mp3],
                                check=True, timeout=60)
-                if os.path.getsize(out_wav) < 1000:
-                    raise ValueError("wav too small")
+                if os.path.getsize(out_mp3) < 800:
+                    raise ValueError("mp3 too small")
                 os.remove(tmp)
                 stat["ok"] += 1
                 return True
@@ -55,7 +55,7 @@ async def main():
         print("缺少 ffmpeg，安装后再跑")
         return
     items = list_items()
-    print(f"待处理条目：{len(items)}，计划生成 {len(items)*2} 个 wav")
+    print(f"待处理条目：{len(items)}，计划生成 {len(items)*2} 个 mp3")
     sem = asyncio.Semaphore(CONCURRENCY)
     stat = {"ok": 0, "skip": 0, "fail": []}
     tasks = []
@@ -63,7 +63,7 @@ async def main():
         adir = os.path.join(KN, grade, "audio")
         os.makedirs(adir, exist_ok=True)
         for suffix, rate in (("_normal", "+0%"), ("_slow", "-20%")):
-            out = os.path.join(adir, it["id"] + suffix + ".wav")
+            out = os.path.join(adir, it["id"] + suffix + ".mp3")
             if os.path.exists(out) and os.path.getsize(out) > 1000:
                 stat["skip"] += 1
                 continue

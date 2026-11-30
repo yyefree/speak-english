@@ -1,62 +1,62 @@
 [
-  {
-    "id": "senior2_s001",
-    "type": "sentence",
-    "en": "We can accomplish our goals if we keep trying.",
-    "cn": "只要坚持努力就能实现目标。",
-    "tip": "条件状语从句",
-    "grade": "senior2",
-    "audio_slow": "senior2_s001_slow.wav",
-    "audio_normal": "senior2_s001_normal.wav"
-  },
-  {
-    "id": "senior2_s002",
-    "type": "sentence",
-    "en": "Self-discipline contributes to success.",
-    "cn": "自律有助于成功。",
-    "tip": "contribute to 后接名词",
-    "grade": "senior2",
-    "audio_slow": "senior2_s002_slow.wav",
-    "audio_normal": "senior2_s002_normal.wav"
-  },
-  {
-    "id": "senior2_s003",
-    "type": "sentence",
-    "en": "It is significant to maintain a healthy lifestyle.",
-    "cn": "保持健康的生活方式很重要。",
-    "tip": "It is + adj. + to do",
-    "grade": "senior2",
-    "audio_slow": "senior2_s003_slow.wav",
-    "audio_normal": "senior2_s003_normal.wav"
-  },
-  {
-    "id": "senior2_s004",
-    "type": "sentence",
-    "en": "People tend to ignore small problems.",
-    "cn": "人们往往忽视小问题。",
-    "tip": "tend to do 表示倾向",
-    "grade": "senior2",
-    "audio_slow": "senior2_s004_slow.wav",
-    "audio_normal": "senior2_s004_normal.wav"
-  },
-  {
-    "id": "senior2_s005",
-    "type": "sentence",
-    "en": "Not only does reading help us think, but it also widens our view.",
-    "cn": "阅读不仅帮助我们思考，也拓宽视野。",
-    "tip": "Not only 置于句首需部分倒装",
-    "grade": "senior2",
-    "audio_slow": "senior2_s005_slow.wav",
-    "audio_normal": "senior2_s005_normal.wav"
-  },
-  {
-    "id": "senior2_s006",
-    "type": "sentence",
-    "en": "We should place education above other priorities.",
-    "cn": "我们应把教育放在其他优先事项之上。",
-    "tip": "place A above B",
-    "grade": "senior2",
-    "audio_slow": "senior2_s006_slow.wav",
-    "audio_normal": "senior2_s006_normal.wav"
-  }
+ {
+  "id": "senior2_s001",
+  "type": "sentence",
+  "en": "We can accomplish our goals if we keep trying.",
+  "cn": "只要坚持努力就能实现目标。",
+  "tip": "条件状语从句",
+  "grade": "senior2",
+  "audio_slow": "senior2_s001_slow.mp3",
+  "audio_normal": "senior2_s001_normal.mp3"
+ },
+ {
+  "id": "senior2_s002",
+  "type": "sentence",
+  "en": "Self-discipline contributes to success.",
+  "cn": "自律有助于成功。",
+  "tip": "contribute to 后接名词",
+  "grade": "senior2",
+  "audio_slow": "senior2_s002_slow.mp3",
+  "audio_normal": "senior2_s002_normal.mp3"
+ },
+ {
+  "id": "senior2_s003",
+  "type": "sentence",
+  "en": "It is significant to maintain a healthy lifestyle.",
+  "cn": "保持健康的生活方式很重要。",
+  "tip": "It is + adj. + to do",
+  "grade": "senior2",
+  "audio_slow": "senior2_s003_slow.mp3",
+  "audio_normal": "senior2_s003_normal.mp3"
+ },
+ {
+  "id": "senior2_s004",
+  "type": "sentence",
+  "en": "People tend to ignore small problems.",
+  "cn": "人们往往忽视小问题。",
+  "tip": "tend to do 表示倾向",
+  "grade": "senior2",
+  "audio_slow": "senior2_s004_slow.mp3",
+  "audio_normal": "senior2_s004_normal.mp3"
+ },
+ {
+  "id": "senior2_s005",
+  "type": "sentence",
+  "en": "Not only does reading help us think, but it also widens our view.",
+  "cn": "阅读不仅帮助我们思考，也拓宽视野。",
+  "tip": "Not only 置于句首需部分倒装",
+  "grade": "senior2",
+  "audio_slow": "senior2_s005_slow.mp3",
+  "audio_normal": "senior2_s005_normal.mp3"
+ },
+ {
+  "id": "senior2_s006",
+  "type": "sentence",
+  "en": "We should place education above other priorities.",
+  "cn": "我们应把教育放在其他优先事项之上。",
+  "tip": "place A above B",
+  "grade": "senior2",
+  "audio_slow": "senior2_s006_slow.mp3",
+  "audio_normal": "senior2_s006_normal.mp3"
+ }
 ]

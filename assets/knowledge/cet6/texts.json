@@ -1,12 +1,12 @@
 [
-  {
-    "id": "cet6_t001",
-    "type": "text",
-    "en": "Cultural diversity enriches our world. It reminds us that no single way of life is superior. Mutual respect helps different groups coexist harmoniously. In an increasingly connected world, the ability to understand other cultures constitutes a significant advantage for both individuals and societies.",
-    "cn": "文化多样性丰富我们的世界，提醒我们不存在哪种生活方式高人一等。相互尊重有助于不同群体和谐共存。在日益互联的世界里，理解他者文化的能力，对个人与社会都构成显著优势。",
-    "tip": "六级阅读/作文话题，学术书面语",
-    "grade": "cet6",
-    "audio_slow": "cet6_t001_slow.wav",
-    "audio_normal": "cet6_t001_normal.wav"
-  }
+ {
+  "id": "cet6_t001",
+  "type": "text",
+  "en": "Cultural diversity enriches our world. It reminds us that no single way of life is superior. Mutual respect helps different groups coexist harmoniously. In an increasingly connected world, the ability to understand other cultures constitutes a significant advantage for both individuals and societies.",
+  "cn": "文化多样性丰富我们的世界，提醒我们不存在哪种生活方式高人一等。相互尊重有助于不同群体和谐共存。在日益互联的世界里，理解他者文化的能力，对个人与社会都构成显著优势。",
+  "tip": "六级阅读/作文话题，学术书面语",
+  "grade": "cet6",
+  "audio_slow": "cet6_t001_slow.mp3",
+  "audio_normal": "cet6_t001_normal.mp3"
+ }
 ]

@@ -45,11 +45,11 @@ AndroidManifest.xml        清单（唯一权限 RECORD_AUDIO，无网络权限�
 build.sh                   一键构建脚本（aapt2 + javac + d8 + zipalign + apksigner）
 java/com/talkid/app/       全部 Java 源码（15 个类，含知识库 5 个）
 res/                       图标与字符串
-assets/wav/                预生成的示范音 352 段（176 句 × 正常/慢速），运行时播的就是它
-assets/knowledge/          分层知识库：<学段>/{words,sentences,texts}.json + audio/（649 条、1298 段 wav）
+assets/audio/              预生成的示范音 352 段（176 句 × 正常/慢速，mp3）
+assets/knowledge/          分层知识库：<学段>/{words,sentences,texts}.json + audio/（649 条、1298 段 mp3）
 assets/vosk-model.zip      离线识别模型（首次进入练习页解压到私有目录）
 tools/gen_knowledge.py     题库生成脚本（复用课程 176 句 + 自编素材）
-tools/gen_audio.py         音频批量生成（edge-tts → 16k mono wav，断点续跑）
+tools/gen_audio.py         音频批量生成（edge-tts → 16k mono 32kbps mp3，断点续跑）
 vosk.aar / jna.aar         Vosk 与 JNA 依赖
 ```
 
@@ -85,7 +85,7 @@ bash build.sh          # 产物：build/… 与根目录 开口说英语-v<版�
 | [vosk-model-small-en-us-0.15](https://alphacephei.com/vosk/models) | 英文识别模型 | Apache-2.0 |
 | [java-native-access/jna](https://github.com/java-native-access/jna)（`jna.aar`） | Vosk 的原生调用绑定 | LGPL-2.1 / Apache-2.0 双许可（本项目按 Apache-2.0 用） |
 
-> 二次分发请保留 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)；`assets/wav` 下的示范音为本项目自制素材，随本许可证一并授权。
+> 二次分发请保留 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)；`assets/audio` 与 `assets/knowledge/*/audio` 下的示范音为本项目自制素材，随本许可证一并授权。
 
 ## 参与贡献
 

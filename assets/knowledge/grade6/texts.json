@@ -1,12 +1,12 @@
 [
-  {
-    "id": "grade6_t001",
-    "type": "text",
-    "en": "Everyone has hobbies. Some like reading, and some like sports. Hobbies make our life colourful and help us relax after school.",
-    "cn": "每个人都有爱好。有人喜欢阅读，有人喜欢运动。爱好让生活多彩，也帮我们放学后放松。",
-    "tip": "议论文小段落",
-    "grade": "grade6",
-    "audio_slow": "grade6_t001_slow.wav",
-    "audio_normal": "grade6_t001_normal.wav"
-  }
+ {
+  "id": "grade6_t001",
+  "type": "text",
+  "en": "Everyone has hobbies. Some like reading, and some like sports. Hobbies make our life colourful and help us relax after school.",
+  "cn": "每个人都有爱好。有人喜欢阅读，有人喜欢运动。爱好让生活多彩，也帮我们放学后放松。",
+  "tip": "议论文小段落",
+  "grade": "grade6",
+  "audio_slow": "grade6_t001_slow.mp3",
+  "audio_normal": "grade6_t001_normal.mp3"
+ }
 ]

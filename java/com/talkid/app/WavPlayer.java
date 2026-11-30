@@ -2,20 +2,17 @@ package com.talkid.app;
 
 import android.content.Context;
 import android.media.AudioAttributes;
-import android.media.AudioFormat;
-import android.media.AudioManager;
-import android.media.AudioTrack;
+import android.media.MediaPlayer;
 import android.os.Handler;
 import android.os.Looper;
 
 import java.io.File;
-import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
 
 /**
- * 用 AudioTrack 直接播 PCM（WAV），不依赖 MediaPlayer 解码器，兼容性最好。
- * WAV 打包在 assets/wav，首次播放拷到 cacheDir。
+ * 播示范音（assets 里的 mp3，32kbps 单声道 16k）：拷到 cacheDir 后用 MediaPlayer 播。
+ * 换 mp3 之前是 AudioTrack 直出 16k PCM，体积大 16 倍；mp3 里没有 PCM 可算 RMS，波形用节拍电平示意。
  */
 public class WavPlayer {
 
@@ -25,12 +22,10 @@ public class WavPlayer {
         void onError(String msg);
     }
 
-    private static final int RATE = 16000;
-
     private final Context ctx;
     private final Handler ui = new Handler(Looper.getMainLooper());
-    private AudioTrack track;
-    private Thread thread;
+    private MediaPlayer mp;
+    private Runnable ticker;
     private volatile boolean running = false;
 
     public WavPlayer(Context c) { this.ctx = c.getApplicationContext(); }
@@ -38,60 +33,32 @@ public class WavPlayer {
     public boolean play(String assetName, final Listener l) {
         stop();
         try {
-            File f = ensureFile(assetName);
-            final byte[] pcm = readWavData(f);
-            if (pcm == null || pcm.length < 100) return false;
-            int bufSize = Math.max(AudioTrack.getMinBufferSize(RATE,
-                    AudioFormat.CHANNEL_OUT_MONO, AudioFormat.ENCODING_PCM_16BIT), RATE / 2);
-            AudioAttributes attrs = new AudioAttributes.Builder()
+            final File f = ensureFile(assetName);
+            if (f == null || f.length() < 200) return false;
+            final MediaPlayer p = new MediaPlayer();
+            p.setAudioAttributes(new AudioAttributes.Builder()
                     .setUsage(AudioAttributes.USAGE_MEDIA)
                     .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
-                    .build();
-            track = new AudioTrack.Builder()
-                    .setAudioAttributes(attrs)
-                    .setAudioFormat(new AudioFormat.Builder()
-                            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
-                            .setSampleRate(RATE)
-                            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
-                            .build())
-                    .setBufferSizeInBytes(bufSize)
-                    .setTransferMode(AudioTrack.MODE_STREAM)
-                    .build();
-            track.play();
+                    .build());
+            p.setDataSource(f.getAbsolutePath());
+            p.setOnCompletionListener(x -> {
+                if (!running) return;
+                stop();
+                l.onDone();
+            });
+            p.setOnErrorListener((x, what, extra) -> {
+                stop();
+                l.onError("播放失败（" + what + "/" + extra + "）");
+                return true;
+            });
+            p.setOnPreparedListener(x -> {
+                if (!running) { try { x.release(); } catch (Exception ignored) { } return; }
+                x.start();
+                startTicker(l);
+            });
+            mp = p;
             running = true;
-            thread = new Thread(new Runnable() {
-                @Override public void run() {
-                    int pos = 0;
-                    int chunk = 640; // 40ms
-                    while (running && pos < pcm.length) {
-                        int n = Math.min(chunk, pcm.length - pos);
-                        byte[] piece = new byte[n];
-                        System.arraycopy(pcm, pos, piece, 0, n);
-                        try {
-                            track.write(piece, 0, n);
-                        } catch (Exception e) {
-                            break;
-                        }
-                        // 计算 RMS 做波形
-                        double sum = 0;
-                        int samples = 0;
-                        for (int i = 0; i + 1 < n; i += 2) {
-                            short s = (short) ((piece[i] & 0xFF) | (piece[i + 1] << 8));
-                            sum += s * s;
-                            samples++;
-                        }
-                        if (samples > 0) {
-                            final float lvl = (float) Math.min(1.0, Math.sqrt(sum / samples) / 6000.0);
-                            ui.post(new Runnable() { @Override public void run() { if (running) l.onLevel(lvl); } });
-                        }
-                        pos += n;
-                    }
-                    if (running) {
-                        ui.post(new Runnable() { @Override public void run() { if (running) { stop(); l.onDone(); } } });
-                    }
-                }
-            }, "wav-play");
-            thread.start();
+            p.prepareAsync();
             return true;
         } catch (Throwable e) {
             stop();
@@ -100,23 +67,35 @@ public class WavPlayer {
         }
     }
 
+    private void startTicker(final Listener l) {
+        ticker = new Runnable() {
+            final long t0 = System.currentTimeMillis();
+
+            @Override public void run() {
+                if (!running) return;
+                double t = (System.currentTimeMillis() - t0) / 1000.0;
+                float lvl = (float) (0.35 + 0.35 * Math.abs(Math.sin(t * 2.2)) + 0.15 * Math.abs(Math.sin(t * 9.0)));
+                l.onLevel(Math.min(1.0f, lvl));
+                ui.postDelayed(this, 60);
+            }
+        };
+        ui.post(ticker);
+    }
+
     public boolean isPlaying() { return running; }
 
     public void stop() {
         running = false;
-        try { if (thread != null) thread.join(200); } catch (Exception ignored) { }
-        thread = null;
-        try {
-            if (track != null) {
-                track.pause();
-                track.flush();
-                track.release();
-            }
-        } catch (Exception ignored) { }
-        track = null;
+        if (ticker != null) { ui.removeCallbacks(ticker); ticker = null; }
+        MediaPlayer p = mp;
+        mp = null;
+        if (p != null) {
+            try { if (p.isPlaying()) p.stop(); } catch (Exception ignored) { }
+            try { p.release(); } catch (Exception ignored) { }
+        }
     }
 
-    /** assets/wav/xxx.wav → cacheDir/xxx.wav */
+    /** assets/knowledge/xxx.mp3 → cacheDir/xxx.mp3 */
     private File ensureFile(String assetName) throws Exception {
         File f = new File(ctx.getCacheDir(), assetName.replace('/', '_'));
         if (f.exists() && f.length() > 200) return f;
@@ -128,31 +107,5 @@ public class WavPlayer {
         out.close();
         in.close();
         return f;
-    }
-
-    /** 读 WAV 里的 PCM 数据段（跳过 44 字节或按 chunk 解析） */
-    private byte[] readWavData(File f) throws Exception {
-        FileInputStream in = new FileInputStream(f);
-        byte[] head = new byte[64];
-        in.read(head);
-        int dataStart = -1, dataLen = -1;
-        for (int i = 0; i + 8 < head.length; i++) {
-            if (head[i] == 'd' && head[i + 1] == 'a' && head[i + 2] == 't' && head[i + 3] == 'a') {
-                dataStart = i + 8;
-                dataLen = (int) (head[i + 4] + (head[i + 5] << 8) + (head[i + 6] << 16) + ((long) head[i + 7] << 24));
-                break;
-            }
-        }
-        if (dataStart < 0) { dataStart = 44; dataLen = (int) f.length() - 44; }
-        if (dataLen <= 0 || dataLen > f.length()) dataLen = (int) f.length() - dataStart;
-        byte[] pcm = new byte[dataLen];
-        int off = 0, got;
-        byte[] buf = new byte[8192];
-        while (off < dataLen && (got = in.read(buf, 0, Math.min(buf.length, dataLen - off))) > 0) {
-            System.arraycopy(buf, 0, pcm, off, got);
-            off += got;
-        }
-        in.close();
-        return pcm;
     }
 }
