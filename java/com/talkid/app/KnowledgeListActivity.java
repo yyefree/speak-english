@@ -96,6 +96,11 @@ public class KnowledgeListActivity extends Activity {
         render();
     }
 
+    @Override protected void onResume() {
+        super.onResume();
+        render();   // 从详情页收藏/取消收藏返回后，列表与顶部计数要跟着变
+    }
+
     private void render() {
         for (int i = 0; i < chips.length; i++) {
             boolean on = TYPES[i].equals(type);

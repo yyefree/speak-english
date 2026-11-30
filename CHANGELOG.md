@@ -5,6 +5,13 @@
 
 ---
 
+## v1.3.2 · 2026-11-30（versionCode 13）
+
+Android 13 模拟器实测后修一个交互 bug。
+
+- 修复：在条目详情页收藏/取消收藏后返回列表，列表行星标与顶部「收藏 N」不刷新（数据其实已写入 SharedPreferences，只是列表页缺 `onResume` 重绘）
+- `KnowledgeListActivity` 增加 `onResume()` → `render()`
+
 ## v1.3.1 · 2026-11-30（versionCode 12）
 
 给知识库补上**预生成示范音**，并把词量扩到每段 23~40 个。
