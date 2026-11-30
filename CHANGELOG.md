@@ -5,6 +5,20 @@
 
 ---
 
+## v1.5.2 · 2026-11-30（versionCode 20）
+
+按国内网络实测，把升级的备用线路定下来。
+
+- 清单 `docs/version.json`（约 1KB）依次从 GitHub API → gh-proxy.com → ghfast.top → 官方 raw 取，任一条通即可
+- 安装包依次从 GitHub 原链 → gh-proxy.com → ghfast.top → ghproxy.net 下载；单条 8 秒内不到 250KB 判定不通，自动切下一条，已下部分续传
+- 国内实测：gh-proxy.com 清单 0.99s、资产 Range 206；ghfast.top 清单 2.4s、Range 206；ghproxy.net 对 GitHub 返回 502 排最后；jsDelivr 因仓库超 50MB 限制不可用，已弃用
+- 新增 `tools/make_version_json.py`，发版后跑一次自动写清单
+
+## v1.5.1 · 2026-11-30（versionCode 19）
+
+- 检查更新与下载首次加入多线路回退（该版清单顺序未按实测排序，1.5.2 修正）
+- 全部线路都不通时提示「所有线路都不通：…」，不再只说「连不上 GitHub」
+
 ## v1.5.0 · 2026-11-30（versionCode 18）
 
 把安装包从 185MB 压到 71MB，功能不变。
@@ -13,6 +27,7 @@
 - 主页那套 176 句练习音频（原来的 wav 32MB）改为只留已有 mp3 版本并删掉重复的 wav 目录
 - `WavPlayer` 从 AudioTrack 直出 PCM 改为 MediaPlayer 播 mp3（先拷到缓存再播，兼容性最好）；mp3 里没有 PCM 可算 RMS，波形改为按节拍的电平示意
 - 剩余大头是 Vosk 离线识别模型 40MB，识别仍完全离线
+
 ## v1.4.2 · 2026-11-30（versionCode 17）
 
 修一个会让「检查更新」永远报有新版本的比较 bug。
