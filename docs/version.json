@@ -1,12 +1,12 @@
 {
-  "versionName": "1.6.0",
-  "versionCode": 27,
-  "size": 98134731,
-  "notes": "## v1.6.0 · 2026-12-01（versionCode 27）\n**题库扩容（只加内容，不动界面）**：649 → 1427 条（批次 ②③④ 共新增 778 条，全部按原有字段与 id 规则追加）\n| 板块 | 明细 | 扩容前 | 扩容后 |\n| --- | --- | --- | --- |\n| 小学 | 三/四/五/六年级 | 275（73/73/73/56） | 421（106/107/112/96） |\n| 初中 | 初一/初二/初三 | 140（46/47/47） | 337（103/119/115） |",
+  "versionName": "1.6.1",
+  "versionCode": 28,
+  "size": 117443275,
+  "notes": "## v1.6.1 · 2026-12-01（versionCode 28）\n**示范音质升级（2854 段全部重生成）**\n- 音色：`en-US-JennyNeural` → **`en-US-AvaMultilingualNeural`**（微软新一代多语种神经音色，语调与连读更自然；失败时按 Aria → AndrewMultilingual → Jenny 自动回退）\n- 采样率 16kHz → **24kHz**，码率 32kbps → **48kbps**（去掉高频缺失造成的“闷、糊”）\n- 音量统一：每段过 `loudnorm=I=-16:TP=-1.5:LRA=11` 响度归一，避免个别条目忽大忽小\n- 慢速档改为 `-25%` 语速（原来 -20%），跟读跟得更从容",
   "urls": [
-    "https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
-    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
-    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
-    "https://ghfast.top/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk"
+    "https://github.com/yyefree/speak-english/releases/download/v1.6.1/speak-english-v1.6.1.apk",
+    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.6.1/speak-english-v1.6.1.apk",
+    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.6.1/speak-english-v1.6.1.apk",
+    "https://ghfast.top/https://github.com/yyefree/speak-english/releases/download/v1.6.1/speak-english-v1.6.1.apk"
   ]
 }
