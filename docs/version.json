@@ -1,12 +1,12 @@
 {
-  "versionName": "1.5.8",
-  "versionCode": 26,
-  "size": 73719363,
-  "notes": "## v1.5.8 · 2026-11-30（versionCode 26）\n- 版本号递增包，用来跑 1.5.7 → 1.5.8 的完整应用内升级实测（下载 → 验签 → 系统「更新」→ 版本变化、进度与收藏保留）",
+  "versionName": "1.6.0",
+  "versionCode": 27,
+  "size": 98134731,
+  "notes": "## v1.6.0 · 2026-12-01（versionCode 27）\n**题库扩容（只加内容，不动界面）**：649 → 1427 条（批次 ②③④ 共新增 778 条，全部按原有字段与 id 规则追加）\n| 板块 | 明细 | 扩容前 | 扩容后 |\n| --- | --- | --- | --- |\n| 小学 | 三/四/五/六年级 | 275（73/73/73/56） | 421（106/107/112/96） |\n| 初中 | 初一/初二/初三 | 140（46/47/47） | 337（103/119/115） |",
   "urls": [
-    "https://github.com/yyefree/speak-english/releases/download/v1.5.8/speak-english-v1.5.8.apk",
-    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.5.8/speak-english-v1.5.8.apk",
-    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.5.8/speak-english-v1.5.8.apk",
-    "https://ghfast.top/https://github.com/yyefree/speak-english/releases/download/v1.5.8/speak-english-v1.5.8.apk"
+    "https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
+    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
+    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk",
+    "https://ghfast.top/https://github.com/yyefree/speak-english/releases/download/v1.6.0/speak-english-v1.6.0.apk"
   ]
 }
