@@ -134,7 +134,7 @@ public class Updater {
             }
             ui.post(() -> {
                 if (r == null) { cb.onError("Release 里没找到 apk 资产"); return; }
-                if (r.code > currentCode(ctx)) cb.onNewer(r);
+                if (r.code > currentKey(ctx)) cb.onNewer(r);
                 else cb.onLatest();
             });
         }, "update-check").start();
@@ -176,6 +176,7 @@ public class Updater {
     static int parseCode(String tag) {
         String t = tag == null ? "" : tag.trim();
         if (t.startsWith("v") || t.startsWith("V")) t = t.substring(1);
+        t = t.replaceAll("^(\\d+\\.\\d+\\.\\d+).*$", "$1");   // 去掉 -dev、-beta 之类后缀
         String[] p = t.split("\\.");
         try {
             int major = Integer.parseInt(p[0]);
@@ -185,6 +186,11 @@ public class Updater {
         } catch (Exception e) {
             return 0;
         }
+    }
+
+    /** 当前安装版本按版本名算出的可比键，与 parseCode(tag_name) 同一个量纲 */
+    static int currentKey(Context c) {
+        return parseCode(currentName(c));
     }
 
     private static String friendly(Throwable e) {
@@ -267,7 +273,8 @@ public class Updater {
             PackageInfo pi = pm.getPackageArchiveInfo(f.getAbsolutePath(), PackageManager.GET_SIGNATURES);
             if (pi == null) return "下载的包损坏，识别不了";
             if (!PKG.equals(pi.packageName)) return "包名不对，拒绝安装";
-            if (pi.versionCode <= currentCode(ctx)) return "版本比当前还旧，拒绝安装";
+            if (parseCode(pi.versionName) <= currentKey(ctx) || pi.versionCode <= currentCode(ctx))
+                return "版本比当前还旧，拒绝安装";
             Signature[] mine = pm.getPackageInfo(ctx.getPackageName(), PackageManager.GET_SIGNATURES).signatures;
             Signature[] theirs = pi.signatures;
             if (mine == null || theirs == null || mine.length == 0 || theirs.length == 0)
