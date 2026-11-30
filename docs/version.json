@@ -1,11 +1,12 @@
 {
-  "versionName": "1.5.0",
-  "versionCode": 18,
+  "versionName": "1.5.1",
+  "versionCode": 19,
   "size": 73715267,
-  "notes": "安装包 185MB → 71MB：示范音改 32kbps mp3，播放走 MediaPlayer，功能与识别全离线不变。",
+  "notes": "## 国内网络也能顺利升级\n国内直连 `api.github.com` 经常超时/限速，原来的检查更新只走这一条路。\n## 本版改动（v1.5.1，versionCode 19）\n- 检查更新改成多线路：GitHub API → jsDelivr 上的 `docs/version.json` → ghproxy 加速的 raw 副本 → 官方 raw\n- 清单文件很小（不到 1KB），拿到后按里面的 `urls` 依次尝试下载：GitHub 原链 → ghproxy.net → gh-proxy.com → ghfast.top\n- 下载带“换源”策略：单条线路 8 秒内跑不到 250KB 就判定为不通，自动切下一条；已下载部分保留，切换后仍是断点续传",
   "urls": [
-    "https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk",
-    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk",
-    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.5.0/speak-english-v1.5.0.apk"
+    "https://github.com/yyefree/speak-english/releases/download/v1.5.1/speak-english-v1.5.1.apk",
+    "https://ghproxy.net/https://github.com/yyefree/speak-english/releases/download/v1.5.1/speak-english-v1.5.1.apk",
+    "https://gh-proxy.com/https://github.com/yyefree/speak-english/releases/download/v1.5.1/speak-english-v1.5.1.apk",
+    "https://ghfast.top/https://github.com/yyefree/speak-english/releases/download/v1.5.1/speak-english-v1.5.1.apk"
   ]
 }
