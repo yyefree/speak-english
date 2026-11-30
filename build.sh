@@ -9,9 +9,9 @@ BT="$SDK/build-tools/33.0.2"
 PLATFORM="$SDK/platforms/android-33/android.jar"
 PATH="$JAVA_HOME/bin:$BT:$PATH"
 
-VERSION_CODE=14
-VERSION_NAME=1.3.3
-APK_NAME="开口说英语-v1.3.3.apk"
+VERSION_CODE=15
+VERSION_NAME=1.4.0
+APK_NAME="开口说英语-v1.4.0.apk"
 
 OUT=build
 rm -rf "$OUT"

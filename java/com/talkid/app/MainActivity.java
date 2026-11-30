@@ -20,7 +20,9 @@ public class MainActivity extends Activity {
 
     private Store store;
     private LinearLayout list;
-    private TextView starChip, streakChip, todayText, resumeBtn;
+    private TextView starChip, streakChip, todayText, resumeBtn, updateBtn;
+    private Updater updater;
+    private Updater.Release pending;
     private static final int REQ_EXPORT = 1001;
     private static final int REQ_IMPORT = 1002;
 
@@ -151,6 +153,22 @@ public class MainActivity extends Activity {
         imp.leftMargin = Ui.dp(this, 12);
         backup.addView(importBtn, imp);
 
+        LinearLayout updateRow = new LinearLayout(this);
+        updateRow.setOrientation(LinearLayout.HORIZONTAL);
+        updateRow.setGravity(Gravity.CENTER);
+        updateRow.setPadding(0, Ui.dp(this, 16), 0, 0);
+        body.addView(updateRow);
+
+        updateBtn = smallBtn("🔄 检查更新 · v" + Updater.currentName(this));
+        updateBtn.setOnClickListener(v -> {
+            if (pending != null && pending.code > Updater.currentCode(this)) {
+                updater.promptNewVersion(this, pending);
+            } else {
+                manualCheckUpdate();
+            }
+        });
+        updateRow.addView(updateBtn);
+
         TextView foot = new TextView(this);
         foot.setText("建议每天 5 句，读完会亮星星 ✨\n先听示范，再点麦克风跟读，读不准也没关系，多试两次就好。");
         foot.setTextSize(12);
@@ -162,6 +180,47 @@ public class MainActivity extends Activity {
         root.addView(sv, new LinearLayout.LayoutParams(-1, -1));
         setContentView(root);
         render();
+
+        updater = new Updater(this);
+        if (updater.shouldAutoCheck()) autoCheckUpdate();
+    }
+
+    // ---------------- 在线升级 ----------------
+
+    private void autoCheckUpdate() {
+        updater.check(new Updater.CheckCb() {
+            @Override public void onNewer(Updater.Release r) {
+                pending = r;
+                if (r.name.equals(updater.skippedTag())) return;   // 用户说过以后再说
+                if (updateBtn != null) updateBtn.setText("🔔 有新版本 " + r.name + " · 点这里");
+            }
+            @Override public void onLatest() { }
+            @Override public void onError(String msg) { }          // 自动检查失败不打扰
+        });
+    }
+
+    private void manualCheckUpdate() {
+        updateBtn.setText("检查中…");
+        updateBtn.setEnabled(false);
+        updater.check(new Updater.CheckCb() {
+            @Override public void onNewer(Updater.Release r) {
+                updater.markChecked();
+                updateBtn.setText("🔄 检查更新 · v" + Updater.currentName(MainActivity.this));
+                updateBtn.setEnabled(true);
+                updater.promptNewVersion(MainActivity.this, r);
+            }
+            @Override public void onLatest() {
+                updater.markChecked();
+                updateBtn.setText("🔄 检查更新 · v" + Updater.currentName(MainActivity.this));
+                updateBtn.setEnabled(true);
+                Toast.makeText(MainActivity.this, "已经是最新版本 v" + Updater.currentName(MainActivity.this), Toast.LENGTH_SHORT).show();
+            }
+            @Override public void onError(String msg) {
+                updateBtn.setText("🔄 检查更新 · v" + Updater.currentName(MainActivity.this));
+                updateBtn.setEnabled(true);
+                Toast.makeText(MainActivity.this, msg, Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
     @Override protected void onResume() {

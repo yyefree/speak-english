@@ -1,0 +1,412 @@
+package com.talkid.app;
+
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.content.pm.Signature;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.provider.Settings;
+import android.view.Gravity;
+import android.view.View;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+import android.widget.Toast;
+
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+import java.io.File;
+import java.io.IOException;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.io.RandomAccessFile;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.security.MessageDigest;
+import java.util.Locale;
+
+/**
+ * 在线升级：查 GitHub Release 最新版 → 带进度下载（可断点续传）→ 校验包名/签名/版本 → 拉起系统安装。
+ * 服务端没有自建接口，Release 资产就是唯一来源；校验签名保证下载到的不是别人替换的包。
+ */
+public class Updater {
+
+    private static final String API =
+            "https://api.github.com/repos/yyefree/speak-english/releases/latest";
+    private static final String PKG = "com.talkid.app";
+    private static final long CHECK_INTERVAL_MS = 24L * 3600 * 1000;   // 自动检查一天最多一次
+
+    public interface CheckCb {
+        void onNewer(Release r);
+        void onLatest();
+        void onError(String msg);
+    }
+
+    public interface ProgressCb {
+        void onProgress(long done, long total);
+        void onDone(File apk);
+        void onFail(String msg);
+    }
+
+    public static class Release {
+        public int code;
+        public String name;       // v1.4.0
+        public String notes;
+        public long size;
+        public String url;
+    }
+
+    private final Context ctx;
+    private final Handler ui = new Handler(Looper.getMainLooper());
+    private final SharedPreferences sp;
+
+    public Updater(Context c) {
+        ctx = c.getApplicationContext();
+        sp = ctx.getSharedPreferences("update", Context.MODE_PRIVATE);
+    }
+
+    // ---------------- 版本信息 ----------------
+
+    public static int currentCode(Context c) {
+        try {
+            return c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionCode;
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    public static String currentName(Context c) {
+        try {
+            return c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionName;
+        } catch (Exception e) {
+            return "?";
+        }
+    }
+
+    /** 自动检查节流：一天一次，用户手动点不受限制 */
+    public boolean shouldAutoCheck() {
+        long last = sp.getLong("last_check", 0);
+        return System.currentTimeMillis() - last > CHECK_INTERVAL_MS;
+    }
+
+    public void markChecked() {
+        sp.edit().putLong("last_check", System.currentTimeMillis()).apply();
+    }
+
+    /** 用户点「以后再说」后，这个版本静默提示一次就够了 */
+    public String skippedTag() { return sp.getString("skip_tag", ""); }
+    public void skipTag(String tag) { sp.edit().putString("skip_tag", tag == null ? "" : tag).apply(); }
+
+    // ---------------- 检查 ----------------
+
+    public void check(CheckCb cb) {
+        new Thread(() -> {
+            final Release r;
+            final String err;
+            try {
+                r = fetchLatest();
+                err = null;
+            } catch (Throwable e) {
+                ui.post(() -> cb.onError(friendly(e)));
+                return;
+            }
+            ui.post(() -> {
+                if (r == null) { cb.onError("Release 里没找到 apk 资产"); return; }
+                if (r.code > currentCode(ctx)) cb.onNewer(r);
+                else cb.onLatest();
+            });
+        }, "update-check").start();
+    }
+
+    private Release fetchLatest() throws Exception {
+        HttpURLConnection c = open(API);
+        try {
+            int code = c.getResponseCode();
+            if (code != 200) throw new IOException("GitHub 返回 " + code);
+            String body = readAll(c.getInputStream());
+            JSONObject o = new JSONObject(body);
+            Release r = new Release();
+            String tag = o.optString("tag_name", "");
+            r.name = tag;
+            r.notes = o.optString("body", "");
+            r.code = parseCode(tag);
+            JSONArray assets = o.optJSONArray("assets");
+            if (assets != null) {
+                for (int i = 0; i < assets.length(); i++) {
+                    JSONObject a = assets.getJSONObject(i);
+                    String n = a.optString("name", "");
+                    if (n.endsWith(".apk")) {
+                        r.url = a.optString("browser_download_url", "");
+                        r.size = a.optLong("size", 0);
+                        break;
+                    }
+                }
+            }
+            if (r.url == null || r.url.isEmpty()) return null;
+            if (r.code <= 0) throw new IOException("解析版本号失败：" + tag);
+            return r;
+        } finally {
+            c.disconnect();
+        }
+    }
+
+    /** v1.4.0 → 10400；v1.3.10 → 10310 */
+    static int parseCode(String tag) {
+        String t = tag == null ? "" : tag.trim();
+        if (t.startsWith("v") || t.startsWith("V")) t = t.substring(1);
+        String[] p = t.split("\\.");
+        try {
+            int major = Integer.parseInt(p[0]);
+            int minor = p.length > 1 ? Integer.parseInt(p[1]) : 0;
+            int patch = p.length > 2 ? Integer.parseInt(p[2]) : 0;
+            return major * 10000 + minor * 100 + patch;
+        } catch (Exception e) {
+            return 0;
+        }
+    }
+
+    private static String friendly(Throwable e) {
+        String m = e == null ? "" : String.valueOf(e.getMessage());
+        if (e instanceof java.net.UnknownHostException) return "连不上 GitHub，检查一下网络再试";
+        if (m.contains("403")) return "GitHub 限流了，过几分钟再试";
+        if (m.contains("timeout") || m.contains("Timeout")) return "请求超时，换个网络再试";
+        return "检查更新失败：" + m;
+    }
+
+    // ---------------- 下载 ----------------
+
+    /** 更新包落在私有缓存目录，安装时通过 FileProvider 授权给系统安装器 */
+    public File apkFile() {
+        File dir = new File(ctx.getCacheDir(), "update");
+        if (!dir.exists()) dir.mkdirs();
+        return new File(dir, "speak-english.apk");
+    }
+
+    public void download(Release r, ProgressCb cb) {
+        final File f = apkFile();
+        new Thread(() -> {
+            try {
+                fetchTo(r, f, cb);
+                ui.post(() -> {
+                    String why = verify(f);
+                    if (why == null) cb.onDone(f);
+                    else { f.delete(); cb.onFail(why); }
+                });
+            } catch (Throwable e) {
+                ui.post(() -> cb.onFail(friendly(e)));
+            }
+        }, "update-download").start();
+    }
+
+    private void fetchTo(Release r, File f, ProgressCb cb) throws Exception {
+        long have = f.exists() ? f.length() : 0;
+        if (r.size > 0 && have == r.size) { cb.onProgress(have, r.size); return; }   // 上次下完了
+        if (r.size > 0 && have > r.size) { f.delete(); have = 0; }
+        HttpURLConnection c = open(r.url);
+        try {
+            if (have > 0) c.setRequestProperty("Range", "bytes=" + have + "-");
+            int code = c.getResponseCode();
+            if (code == 416) { f.delete(); have = 0; c.disconnect(); fetchTo(r, f, cb); return; }
+            if (code != 200 && code != 206) throw new IOException("下载失败 HTTP " + code);
+            long total = r.size;
+            long cl = c.getContentLength();
+            if (total <= 0 && cl > 0) total = have + cl;
+            boolean append = code == 206 && have > 0;
+            InputStream in = c.getInputStream();
+            FileOutputStream out = new FileOutputStream(f, append);
+            byte[] buf = new byte[64 * 1024];
+            long done = append ? have : 0;
+            long lastUi = 0;
+            int n;
+            while ((n = in.read(buf)) > 0) {
+                out.write(buf, 0, n);
+                done += n;
+                long now = System.currentTimeMillis();
+                if (now - lastUi > 300 || done == total) {
+                    lastUi = now;
+                    final long d = done, t = total;
+                    ui.post(() -> cb.onProgress(d, t));
+                }
+                if (total > 0 && done > total + 1024) throw new IOException("下载体积异常，重试一次");
+            }
+            out.flush();
+            out.close();
+            in.close();
+            if (total > 0 && f.length() != total) throw new IOException("文件不完整，已下载 " + f.length() + "/" + total);
+        } finally {
+            c.disconnect();
+        }
+    }
+
+    /** 校验包名、版本、签名（必须是自己这把 key 签的，否则不装） */
+    public String verify(File f) {
+        try {
+            PackageManager pm = ctx.getPackageManager();
+            PackageInfo pi = pm.getPackageArchiveInfo(f.getAbsolutePath(), PackageManager.GET_SIGNATURES);
+            if (pi == null) return "下载的包损坏，识别不了";
+            if (!PKG.equals(pi.packageName)) return "包名不对，拒绝安装";
+            if (pi.versionCode <= currentCode(ctx)) return "版本比当前还旧，拒绝安装";
+            Signature[] mine = pm.getPackageInfo(ctx.getPackageName(), PackageManager.GET_SIGNATURES).signatures;
+            Signature[] theirs = pi.signatures;
+            if (mine == null || theirs == null || mine.length == 0 || theirs.length == 0)
+                return "读不到签名，拒绝安装";
+            String a = sha256(mine[0].toByteArray()), b = sha256(theirs[0].toByteArray());
+            if (!a.equals(b)) return "签名和当前版本不一致，已丢弃下载";
+            return null;
+        } catch (Throwable e) {
+            return "校验失败：" + e.getMessage();
+        }
+    }
+
+    private static String sha256(byte[] d) throws Exception {
+        MessageDigest md = MessageDigest.getInstance("SHA-256");
+        byte[] r = md.digest(d);
+        StringBuilder sb = new StringBuilder();
+        for (byte x : r) sb.append(String.format(Locale.US, "%02x", x));
+        return sb.toString();
+    }
+
+    // ---------------- 安装 ----------------
+
+    public void install(Activity act, File apk) {
+        if (Build.VERSION.SDK_INT >= 26) {
+            if (!ctx.getPackageManager().canRequestPackageInstalls()) {
+                Toast.makeText(act, "先允许本应用安装未知来源应用，再回来点一次", Toast.LENGTH_LONG).show();
+                try {
+                    Intent s = new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                            Uri.parse("package:" + ctx.getPackageName()));
+                    act.startActivity(s);
+                } catch (Exception e) {
+                    Toast.makeText(act, "这台设备请在系统设置里开启「安装未知应用」", Toast.LENGTH_LONG).show();
+                }
+                return;
+            }
+        }
+        Uri uri = Uri.parse("content://" + PKG + ".fileprovider/" + apk.getName());
+        Intent i = new Intent(Intent.ACTION_VIEW);
+        i.setDataAndType(uri, "application/vnd.android.package-archive");
+        i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+        try {
+            ctx.startActivity(i);
+        } catch (Exception e) {
+            Toast.makeText(act, "打不开系统安装器：" + e.getMessage(), Toast.LENGTH_LONG).show();
+        }
+    }
+
+    /** 带进度条的下载对话框；失败可重试（断点续传会接着下） */
+    public void downloadWithDialog(Activity act, Release r) {
+        LinearLayout box = new LinearLayout(act);
+        box.setOrientation(LinearLayout.VERTICAL);
+        box.setPadding(dp(act, 24), dp(act, 18), dp(act, 24), dp(act, 6));
+
+        TextView status = new TextView(act);
+        status.setTextSize(14);
+        status.setTextColor(0xFF3D4B60);
+        status.setText("准备下载 " + mb(r.size) + " …");
+        status.setLineSpacing(dp(act, 3), 1f);
+        box.addView(status);
+
+        ProgressBar bar = new ProgressBar(act, null, android.R.attr.progressBarStyleHorizontal);
+        bar.setMax(1000);
+        bar.setProgress(0);
+        LinearLayout.LayoutParams bp = new LinearLayout.LayoutParams(-1, dp(act, 8));
+        bp.topMargin = dp(act, 14);
+        box.addView(bar, bp);
+
+        AlertDialog dlg = new AlertDialog.Builder(act)
+                .setTitle("正在下载 " + r.name)
+                .setView(box)
+                .setNegativeButton("取消", (d, w) -> d.dismiss())
+                .setCancelable(false)
+                .create();
+
+        final boolean[] cancelled = {false};
+        dlg.setOnDismissListener(d -> cancelled[0] = true);
+        dlg.show();
+
+        download(r, new ProgressCb() {
+            @Override public void onProgress(long done, long total) {
+                if (cancelled[0]) return;
+                int p = total > 0 ? (int) (done * 1000 / total) : 0;
+                bar.setProgress(p);
+                status.setText(String.format(Locale.US, "已下载 %s / %s（%d%%）",
+                        mb(done), mb(total), p / 10));
+            }
+
+            @Override public void onDone(File apk) {
+                if (cancelled[0]) return;
+                dlg.dismiss();
+                new AlertDialog.Builder(act)
+                        .setTitle("下载完成，包已验签")
+                        .setMessage("版本 " + r.name + " · " + mb(apk.length()) + "\n安装时选「更新」，进度和收藏都会保留。")
+                        .setPositiveButton("立即安装", (d, w) -> install(act, apk))
+                        .setNegativeButton("稍后", null)
+                        .show();
+            }
+
+            @Override public void onFail(String msg) {
+                if (cancelled[0]) return;
+                dlg.dismiss();
+                new AlertDialog.Builder(act)
+                        .setTitle("下载没成功")
+                        .setMessage(msg + "\n\n再点一次会从断点继续下。")
+                        .setPositiveButton("重试", (d, w) -> downloadWithDialog(act, r))
+                        .setNegativeButton("算了", null)
+                        .show();
+            }
+        });
+    }
+
+    /** 发现新版本的确认框：说明体积和更新内容，别一上来就偷偷下载 185MB */
+    public void promptNewVersion(Activity act, Release r) {
+        String notes = r.notes == null ? "" : r.notes.trim();
+        if (notes.length() > 420) notes = notes.substring(0, 420) + "…";
+        String msg = "当前 v" + currentName(act) + " → " + r.name
+                + "\n安装包 " + mb(r.size) + "，下载走 Wi-Fi 更省流量。\n\n" + notes;
+        new AlertDialog.Builder(act)
+                .setTitle("发现新版本")
+                .setMessage(msg)
+                .setPositiveButton("下载并安装", (d, w) -> downloadWithDialog(act, r))
+                .setNegativeButton("以后再说", (d, w) -> skipTag(r.name))
+                .show();
+    }
+
+    // ---------------- 小工具 ----------------
+
+    static String mb(long bytes) {
+        if (bytes <= 0) return "未知大小";
+        return String.format(Locale.US, "%.0f MB", bytes / 1048576.0);
+    }
+
+    private static int dp(Context c, float v) {
+        return (int) (v * c.getResources().getDisplayMetrics().density + 0.5f);
+    }
+
+    private static HttpURLConnection open(String url) throws Exception {
+        HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+        c.setConnectTimeout(12000);
+        c.setReadTimeout(20000);
+        c.setInstanceFollowRedirects(true);
+        c.setRequestProperty("User-Agent", "TalkId-Updater/1.0 (Android)");
+        c.setRequestProperty("Accept", "application/vnd.github+json");
+        return c;
+    }
+
+    private static String readAll(InputStream in) throws Exception {
+        java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+        byte[] b = new byte[8192];
+        int n;
+        while ((n = in.read(b)) > 0) bo.write(b, 0, n);
+        in.close();
+        return bo.toString("UTF-8");
+    }
+}

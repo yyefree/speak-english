@@ -5,6 +5,19 @@
 
 ---
 
+## v1.4.0 · 2026-11-30（versionCode 15）
+
+新增**在线升级**：不用再手动找 APK。
+
+- 主页新增「🔄 检查更新 · vX」按钮，显示当前版本；启动时静默检查（一天最多一次，失败不打扰）
+- 数据源是 GitHub Release 的 latest 接口，只认 `*.apk` 资产；版本号 `v1.4.0` → 10400 比较，比 versionCode 大的才提示
+- 发现新版弹窗写清楚：当前版本 → 新版本、安装包体积、更新说明，避免一上来偷偷下 185MB
+- 下载带进度、支持 **Range 断点续传**（取消/失败后再点会接着下），存 `cacheDir/update/`
+- 装之前三段校验：包名 `com.talkid.app`、versionCode 必须比当前新、**签名 SHA-256 必须与当前版本一致**，任一条不满足直接丢弃并提示
+- 安装走自己实现的只读 `ApkProvider`（`content://com.talkid.app.fileprovider/...`），不额外引入 AndroidX
+- Android 8+ 未开「安装未知应用」时，引导跳到本应用的授权页再回来点一次
+- 权限新增 `INTERNET` 与 `REQUEST_INSTALL_PACKAGES`；除升级外不做任何联网（识别、音频仍然全离线）
+
 ## v1.3.3 · 2026-11-30（versionCode 14）
 
 修「明明读全了却提示漏读」的两类原因。
