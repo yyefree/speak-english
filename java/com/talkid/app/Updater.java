@@ -201,6 +201,14 @@ public class Updater {
             String primary = o.optString("url", "");
             if (r.urls.isEmpty() && !primary.isEmpty()) r.urls.add(primary);
             if (r.urls.isEmpty()) return null;
+            String base = null;
+            for (String u : r.urls) if (u.contains("github.com/")) { base = u; break; }
+            if (base != null) {
+                java.util.List<String> ordered = new java.util.ArrayList<>();
+                for (String p : PROXIES) ordered.add(p + base);
+                ordered.add(base);
+                r.urls = ordered;
+            }
             r.url = r.urls.get(0);
             return r;
         } finally {
@@ -234,8 +242,9 @@ public class Updater {
             }
             if (r.url == null || r.url.isEmpty()) return null;
             if (r.code <= 0) throw new IOException("解析版本号失败：" + tag);
+            // 国内直连 GitHub 多数不可用，加速前缀排前面，直连兜底
+            for (String p : PROXIES) r.urls.add(p + r.url);
             r.urls.add(r.url);
-            for (String p : PROXIES) r.urls.add(p + r.url);   // 直连不通时套加速前缀
             return r;
         } finally {
             c.disconnect();
@@ -303,7 +312,7 @@ public class Updater {
         for (int i = 0; i < total; i++) {
             String u = r.urls.isEmpty() ? r.url : r.urls.get(i);
             try {
-                fetchFrom(u, r, f, cb, i, total);
+                fetchFrom(u, r, f, cb, i + 1, total);
                 return;
             } catch (Throwable e) {
                 last = e;
@@ -336,6 +345,8 @@ public class Updater {
             long startAt = System.currentTimeMillis();
             long baseDone = done;
             long lastByteAt = startAt;
+            long winAt = startAt;
+            long winDone = done;
             long lastUi = 0;
             int n;
             while ((n = in.read(buf)) > 0) {
@@ -344,7 +355,14 @@ public class Updater {
                 long now = System.currentTimeMillis();
                 lastByteAt = now;
                 // 8 秒还没跑到 250KB，说明这条线路基本不通，换下一条
-                if (now - lastByteAt > 8000 || (now - startAt > 8000 && done - baseDone < 250 * 1024)) {
+                boolean winSlow = false;
+                if (now - winAt >= 8000) {
+                    winSlow = done - winDone < 200 * 1024;   // 8 秒窗口内不到 200KB = 这条线路没速度
+                    winAt = now;
+                    winDone = done;
+                }
+                if (winSlow || now - lastByteAt > 8000
+                        || (now - startAt > 8000 && done - baseDone < 250 * 1024)) {
                     out.flush(); out.close(); in.close();
                     throw new IOException("这条线路卡住了（8 秒没进展），换源");
                 }
