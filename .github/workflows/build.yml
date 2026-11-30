@@ -83,10 +83,10 @@ jobs:
           echo "APK = $APK"
           "$ANDROID_SDK_ROOT/build-tools/33.0.2/aapt2" dump badging "$APK" | head -4
           "$ANDROID_SDK_ROOT/build-tools/33.0.2/apksigner" verify --print-certs "$APK" | head -3
-          # 体积下限：正常包应在 80MB 以上（含 40MB 模型 + 32MB 示范音）
+          # 体积下限：正常包约 67MB（40MB Vosk 模型 + 16MB mp3 示范音 + 6MB 练习音频）
           SIZE=$(stat -c%s "$APK")
           echo "size = $SIZE bytes"
-          if [ "$SIZE" -lt 80000000 ]; then
+          if [ "$SIZE" -lt 55000000 ]; then
             echo "::error::APK 只有 $SIZE 字节，资源可能没打全（assets 缺失？）"
             exit 1
           fi
