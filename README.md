@@ -62,6 +62,10 @@ bash build.sh          # 产物：build/… 与根目录 开口说英语-v<版�
 
 > 二次分发请保留 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)；`assets/wav` 下的示范音为本项目自制素材，随本许可证一并授权。
 
+## 参与贡献
+
+改代码前请先读 [CONTRIBUTING.md](CONTRIBUTING.md)：构建方式、提交前自测清单、许可与禁止事项都写在那里。
+
 ## 反馈
 
 遇到闪退可看 App 内「运行自检」面板的日志；提 issue 时附上机型、Android 版本、复现步骤。
