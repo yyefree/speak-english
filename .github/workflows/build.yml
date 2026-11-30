@@ -31,21 +31,36 @@ jobs:
       - name: 准备 Android SDK（platform-33 + build-tools 33.0.2）
         shell: bash
         run: |
-          SDK="${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}"
-          BT="$SDK/build-tools/33.0.2"
-          SDKM="$SDK/cmdline-tools/latest/bin/sdkmanager"
-          if [ ! -x "$BT/aapt2" ] || [ ! -f "$SDK/platforms/android-33/android.jar" ]; then
-            echo "runner 缺组件，尝试安装"
-            if [ -x "$SDKM" ]; then
-              yes | "$SDKM" --licenses > /dev/null 2>&1 || true
-              "$SDKM" "platforms;android-33" "build-tools;33.0.2" || true
-            fi
+          SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          echo "SDK = $SDK"; ls "$SDK" 2>/dev/null | head -5 || true
+
+          SDKM=""
+          for p in "$SDK/cmdline-tools/latest/bin/sdkmanager" \
+                   "$SDK/cmdline-tools/bin/sdkmanager" \
+                   "$SDK/tools/bin/sdkmanager"; do
+            if [ -x "$p" ]; then SDKM="$p"; break; fi
+          done
+
+          if [ -z "$SDKM" ]; then
+            echo "runner 没有 sdkmanager，下载 command line tools"
+            curl -sSL -o /tmp/clt.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            mkdir -p "$SDK/cmdline-tools"
+            unzip -q /tmp/clt.zip -d "$SDK/cmdline-tools"
+            rm -rf "$SDK/cmdline-tools/latest"
+            mv "$SDK/cmdline-tools/cmdline-tools" "$SDK/cmdline-tools/latest"
+            SDKM="$SDK/cmdline-tools/latest/bin/sdkmanager"
           fi
+          echo "sdkmanager = $SDKM"
+
+          yes | "$SDKM" --licenses > /dev/null 2>&1 || true
+          "$SDKM" "platforms;android-33" "build-tools;33.0.2"
+
+          BT="$SDK/build-tools/33.0.2"
           if [ ! -x "$BT/aapt2" ]; then
-            echo "::error::aapt2 缺失：$BT/aapt2（runner 镜像变了？）"
+            echo "::error::aapt2 仍然缺失：$BT/aapt2"
+            ls "$SDK/build-tools" || true
             exit 1
           fi
-          echo "SDK = $SDK"
           echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
           "$BT/aapt2" version
 
