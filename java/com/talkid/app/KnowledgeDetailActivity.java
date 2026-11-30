@@ -346,7 +346,9 @@ public class KnowledgeDetailActivity extends Activity {
     private void score(String heard) {
         SpeechScore.Result r = SpeechScore.score(item.en, heard);
         heardView.setText("听到：" + (heard == null || heard.isEmpty() ? "（没听到声音，靠近点麦克风再试）" : heard));
-        feedbackView.setText(r.feedback + (r.missed.isEmpty() ? "" : "\n漏了：" + String.join(" / ", r.missed)));
+        feedbackView.setText(r.feedback + (r.missed.isEmpty() ? ""
+                : "\n没听出来的：" + String.join(" / ", r.missed)
+                  + "\n（如果确实读了，读慢一点，词与词之间留半拍再试）"));
         feedbackView.setTextColor(r.stars >= 3 ? 0xFF28B487 : (r.stars >= 2 ? 0xFFB27B00 : 0xFFE0567A));
         ks.putStars(item.id, r.stars);
         refreshStars();

@@ -611,7 +611,7 @@ public class PracticeActivity extends Activity {
             store.addTodaySentence();
         }
         feedbackText.setText(r.feedback + (r.stars < 3 && !r.missed.isEmpty()
-                ? "（漏了：" + joinFirst(r.missed, 3) + "）" : ""));
+                ? "（没听出来：" + joinFirst(r.missed, 3) + "）" : ""));
     }
 
     private void highlight(SpeechScore.Result r) {

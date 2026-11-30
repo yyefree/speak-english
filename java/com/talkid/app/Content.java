@@ -307,23 +307,54 @@ public class Content {
      * 不展开会出现「读对了却少一颗星」。
      */
     public static List<String> words(String sentence) {
-        String s = sentence.toLowerCase()
-                .replace("\u2019", "'")
-                .replaceAll("[^a-z' ]", " ")
-                .replaceAll("\\s+", " ")
-                .trim();
-        if (s.isEmpty()) return new ArrayList<>();
+        String s = sentence.toLowerCase().replace("\u2019", "'");
+        // 先把数字原样切出来（Vosk 常把 "eight" 输出成 "8"，直接按 [^a-z'] 过滤会把整词丢掉）
+        String[] toks = s.split("[^a-z0-9']+");
         List<String> out = new ArrayList<>();
-        for (String tok : s.split(" ")) {
+        for (String tok : toks) {
             if (tok.isEmpty()) continue;
+            if (tok.matches("\\d+")) {
+                for (String part : numberWords(Long.parseLong(tok)).split(" ")) {
+                    if (!part.isEmpty()) out.add(part);
+                }
+                continue;
+            }
             String exp = CONTRACT.get(tok);
             if (exp != null) {
-                for (String part : exp.split(" ")) out.add(part);
+                for (String part : exp.split(" ")) {
+                    if (!part.isEmpty()) out.add(part);
+                }
             } else {
                 out.add(tok);
             }
         }
         return out;
+    }
+
+    private static final String[] NUM_SMALL = {
+            "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+            "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
+            "seventeen", "eighteen", "nineteen"};
+    private static final String[] NUM_TENS = {
+            "", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"};
+
+    /** 阿拉伯数字 → 英文读法，和题库里 "eight / twenty one" 这种写法对齐 */
+    public static String numberWords(long n) {
+        if (n < 0) return "";
+        if (n < 20) return NUM_SMALL[(int) n];
+        if (n < 100) {
+            int t = (int) (n / 10), u = (int) (n % 10);
+            return NUM_TENS[t] + (u == 0 ? "" : " " + NUM_SMALL[u]);
+        }
+        if (n < 1000) {
+            long h = n / 100, rest = n % 100;
+            return NUM_SMALL[(int) h] + " hundred" + (rest == 0 ? "" : " " + numberWords(rest));
+        }
+        if (n < 1000000) {
+            long k = n / 1000, rest = n % 1000;
+            return numberWords(k) + " thousand" + (rest == 0 ? "" : " " + numberWords(rest));
+        }
+        return String.valueOf(n);
     }
 
     /** 课文里出现过的缩写 → 完整形式 */

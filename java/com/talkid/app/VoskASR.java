@@ -47,6 +47,8 @@ public class VoskASR {
     private final AtomicBoolean recording = new AtomicBoolean(false);
     private final AtomicBoolean loading = new AtomicBoolean(false);
     private volatile String lastText = "";
+    /** 一句话经常被 Vosk 切成好几段 final，必须累加，否则后面的段会覆盖前面的词 */
+    private final StringBuilder acc = new StringBuilder();
     private int recRate = SAMPLE_RATE;
     private String lastOpenErr = "";
     private long lastLevelAt = 0;
@@ -147,6 +149,8 @@ public class VoskASR {
         if (model == null || recording.get()) return;
         try {
             recognizer = new Recognizer(model, SAMPLE_RATE);
+            acc.setLength(0);
+            lastText = "";
             if (recognizer == null) {
                 listener.onError("识别器创建失败");
                 return;
@@ -257,17 +261,17 @@ public class VoskASR {
                 if (recognizer.acceptWaveForm(pcm, pcm.length)) {
                     String text = textOf(recognizer.getResult());
                     if (!text.isEmpty()) {
-                        lastPartial = text;
-                        lastText = text;
-                        final String t = text;
+                        appendSegment(text);
+                        lastPartial = "";
+                        final String t = lastText;
                         ui.post(new Runnable() { @Override public void run() { listener.onFinal(t); } });
                     }
                 } else {
                     String p = textOfPartial(recognizer.getPartialResult());
                     if (!p.isEmpty() && !p.equals(lastPartial)) {
                         lastPartial = p;
-                        lastText = p;
-                        final String t = p;
+                        lastText = acc.toString() + p;   // 已定稿的段 + 正在说的这段
+                        final String t = lastText;
                         ui.post(new Runnable() { @Override public void run() { listener.onPartial(t); } });
                     }
                 }
@@ -275,6 +279,16 @@ public class VoskASR {
                 break;
             }
         }
+    }
+
+    /** 把一段 final 追加进累积文本（去重头尾，避免同一段被重复算两次） */
+    private void appendSegment(String seg) {
+        String t = seg.trim();
+        if (t.isEmpty()) return;
+        String cur = acc.toString().trim();
+        if (cur.isEmpty()) acc.append(t);
+        else if (!cur.equals(t)) acc.append(' ').append(t);
+        lastText = acc.toString().trim();
     }
 
     private static short[] copy(short[] src, int n) {
@@ -307,7 +321,7 @@ public class VoskASR {
             try { t.join(2500); } catch (InterruptedException ignored) { }
         }
         // 线程还没退出说明 native 层仍在 acceptWaveForm，此时 close 会 use-after-free
-        if (t != null && t.isAlive()) return lastText;
+        if (t != null && t.isAlive()) return lastText;   // 还在 native 里，用已累积的
         String text = lastText;
         // x86 版 libvosk 在 getFinalResult 上有 native 断言崩溃（模拟器），该架构直接用最后一次 partial
         boolean skipFinal = false;
@@ -317,7 +331,7 @@ public class VoskASR {
         if (!skipFinal && recognizer != null) {
             try {
                 String f = textOf(recognizer.getFinalResult());
-                if (f != null && !f.isEmpty()) text = f;
+                if (f != null && !f.isEmpty()) { appendSegment(f); text = lastText; }
             } catch (Exception ignored) { }
         }
         safeRelease();
