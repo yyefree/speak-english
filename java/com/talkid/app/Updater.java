@@ -72,6 +72,19 @@ public class Updater {
     public Updater(Context c) {
         ctx = c.getApplicationContext();
         sp = ctx.getSharedPreferences("update", Context.MODE_PRIVATE);
+        cleanupStale();
+    }
+
+    /** 装完后缓存里那份包就没用了；只有版本仍高于当前（还没装成功）才留着续传 */
+    private void cleanupStale() {
+        try {
+            File f = new File(new File(ctx.getCacheDir(), "update"), "speak-english.apk");
+            if (!f.exists()) return;
+            PackageInfo pi = ctx.getPackageManager().getPackageArchiveInfo(f.getAbsolutePath(), 0);
+            int code = pi == null ? 0 : pi.versionCode;
+            if (code <= currentCode(ctx)) f.delete();
+        } catch (Throwable ignored) {
+        }
     }
 
     // ---------------- 版本信息 ----------------
